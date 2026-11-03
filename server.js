@@ -74,10 +74,20 @@ function hasQuestionImage(qId) {
   return fs.existsSync(path.resolve(`public/images/q_${qId}.png`));
 }
 
+function getQuestionImageUrl(qId) {
+  const p = path.resolve(`public/images/q_${qId}.png`);
+  try {
+    const stat = fs.statSync(p);
+    return `/images/q_${qId}.png?v=${Math.floor(stat.mtimeMs)}`;
+  } catch {
+    return null;
+  }
+}
+
 // Question payload for a running test (never includes the correct answer)
 function toTestQuestion(q, idx, lang) {
   const langData = q[lang] || q.kk || q.ru;
-  const hasImage = hasQuestionImage(q.id);
+  const imageUrl = getQuestionImageUrl(q.id);
   return {
     index: idx + 1,
     id: q.id,
@@ -87,8 +97,8 @@ function toTestQuestion(q, idx, lang) {
     kk: q.kk,
     ru: q.ru,
     en: q.en,
-    hasImage,
-    imageUrl: hasImage ? `/images/q_${q.id}.png` : null
+    hasImage: !!imageUrl,
+    imageUrl
   };
 }
 
@@ -638,7 +648,7 @@ app.post('/api/test/demo-submit', async (req, res) => {
         userSelected,
         isCorrect,
         hasImage: hasQuestionImage(q.id),
-        imageUrl: hasQuestionImage(q.id) ? `/images/q_${q.id}.png` : null
+        imageUrl: getQuestionImageUrl(q.id)
       });
     }
 
@@ -743,7 +753,7 @@ app.post('/api/test/submit', requireAuth, requireAccess, async (req, res) => {
         correctIndex: q.correct_index,
         isCorrect,
         hasImage: hasQuestionImage(q.id),
-        imageUrl: hasQuestionImage(q.id) ? `/images/q_${q.id}.png` : null
+        imageUrl: getQuestionImageUrl(q.id)
       });
     }
 
@@ -868,7 +878,7 @@ app.get('/api/study/questions', requireAuth, requireAccess, (req, res) => {
         en: q.en,
         correct_index: q.correct_index,
         hasImage: hasQuestionImage(q.id),
-        imageUrl: hasQuestionImage(q.id) ? `/images/q_${q.id}.png` : null
+        imageUrl: getQuestionImageUrl(q.id)
       };
     });
 
