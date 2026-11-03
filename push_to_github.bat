@@ -1,15 +1,12 @@
 @echo off
 chcp 65001 >nul
+cd /d "%~dp0"
 echo ====================================================
-echo   PDD ARZAN - GITHUB PUSH СКРИПТI
+echo   PDD ARZAN - GITHUB ЖӘНЕ RENDER ЖАҢАРТУ СКРИПТІ
 echo ====================================================
 echo.
-set /p REPO=GitHub репозиторий сiлтемесiн енгiзiнiз: 
-git branch -M main
-git remote remove origin 2>nul
-git remote add origin %REPO%
-echo GitHub-ка жуктелуде...
-git push -u origin main
+echo GitHub-қа жүктелуде (origin main)...
+git push origin main
 echo.
-echo Жуктелдi! Ендi Render.com сайтында New - Web Service аркылы коса аласыз.
+echo Сәтті жүктелді! Render.com (pddarzan.onrender.com) 1-2 минут ішінде автоматты түрде жаңарады.
 pause

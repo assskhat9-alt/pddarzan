@@ -1869,8 +1869,8 @@ const app = {
       let imgHtml = '';
       if (q.hasImage && q.imageUrl) {
         imgHtml = `
-          <div class="q-image-box" style="margin-bottom: 1rem; max-width: 420px;">
-            <img src="${q.imageUrl}" alt="Жол ситуациясы" onclick="app.openImageModal(this.src)">
+          <div class="q-image-box" style="margin-bottom: 1rem; max-width: 420px;" onclick="app.openImageModal('${q.imageUrl}')">
+            <img src="${q.imageUrl}" alt="Жол ситуациясы">
             <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
           </div>
         `;
@@ -2453,17 +2453,26 @@ const app = {
 
   // Modal Image Zoom
   openImageModal(src) {
+    if (!src) return;
     const modal = document.getElementById('imageModal');
     const modalImg = document.getElementById('modalImg');
+    if (!modal || !modalImg) return;
     modalImg.src = src;
     modal.classList.remove('hidden');
   },
 
   closeImageModal() {
     const modal = document.getElementById('imageModal');
-    modal.classList.add('hidden');
+    if (modal) modal.classList.add('hidden');
   }
 };
+
+// Close image zoom modal with Escape key
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    app.closeImageModal();
+  }
+});
 
 // Start application on page load
 window.addEventListener('DOMContentLoaded', () => {

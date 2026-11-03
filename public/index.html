@@ -781,8 +781,8 @@
             </div>
 
             <!-- Question Image (if any) -->
-            <div id="qImageContainer" class="q-image-box hidden">
-              <img id="qImage" src="" alt="Жол ситуациясы" onclick="app.openImageModal(this.src)">
+            <div id="qImageContainer" class="q-image-box hidden" onclick="app.openImageModal(document.getElementById('qImage').src)">
+              <img id="qImage" src="" alt="Жол ситуациясы">
               <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
             </div>
 
@@ -1039,8 +1039,8 @@
 
             <div class="trainer-body">
               <!-- Trainer Image -->
-              <div id="trainerImgBox" class="q-image-box hidden">
-                <img id="trainerImg" src="" alt="Жол ситуациясы" onclick="app.openImageModal(this.src)">
+              <div id="trainerImgBox" class="q-image-box hidden" onclick="app.openImageModal(document.getElementById('trainerImg').src)">
+                <img id="trainerImg" src="" alt="Жол ситуациясы">
                 <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
               </div>
 
@@ -1371,6 +1371,14 @@
       <div style="margin-top: 16px;">
         <button class="btn btn-secondary btn-block" onclick="app.closeAccessPeriodModal()">Болдырмау</button>
       </div>
+    </div>
+  </div>
+
+  <!-- IMAGE ZOOM MODAL -->
+  <div id="imageModal" class="modal-overlay image-zoom-modal hidden" onclick="app.closeImageModal()">
+    <div class="modal-content image-zoom-content" onclick="event.stopPropagation()">
+      <button class="modal-close-btn image-zoom-close" onclick="app.closeImageModal()" aria-label="Жабу">&times;</button>
+      <img id="modalImg" src="" alt="Жол ситуациясы (үлкейтілген)" onclick="app.closeImageModal()">
     </div>
   </div>
 
