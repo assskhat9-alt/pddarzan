@@ -145,9 +145,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="style.css?v=20261109">
+  <link rel="stylesheet" href="theme.css?v=20261109">
+  <link rel="stylesheet" href="layout.css?v=20261109">
 </head>
 <body>
 
@@ -219,9 +219,12 @@
 
         <!-- User profile / Logout -->
         <div id="navUserSection" class="user-menu hidden">
-          <div class="user-badge">
+          <div class="user-badge" onclick="app.openLegalModal('all', false)" style="cursor: pointer;" title="Профиль және құқықтық келісім мәртебесі">
             <span class="user-avatar" id="navAvatar">М</span>
-            <span class="user-name" id="navFullName">Пайдаланушы</span>
+            <div style="display:flex; flex-direction:column; min-width:0; line-height:1.2;">
+              <span class="user-name" id="navFullName">Пайдаланушы</span>
+              <span id="navTermsMiniStatus" style="font-size:0.68rem; color:#059669; font-weight:600;">✓ Келісім расталған</span>
+            </div>
           </div>
           <button class="btn-logout" onclick="app.logout()" title="Шығу">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -472,6 +475,22 @@
           </div>
         </section>
 
+        <!-- Important Disclaimer Notice (Landing Page) -->
+        <section class="disclaimer-card" aria-label="Маңызды ескерту">
+          <div class="disclaimer-header">
+            <span class="disclaimer-icon">⚠️</span>
+            <h2 class="disclaimer-title">МАҢЫЗДЫ ЕСКЕРТУ</h2>
+          </div>
+          <div class="disclaimer-body">
+            <p><strong>PDD Arzan</strong> — Қазақстан Республикасының жол жүрісі қағидаларын меңгеруге және жүргізуші куәлігін алу емтиханына дайындалуға арналған тәуелсіз онлайн-платформа.</p>
+            <p>PDD Arzan мемлекеттік орган болып табылмайды, мемлекеттік емтихан қабылдамайды және мемлекеттік органдардың ресми өкілі болып саналмайды.</p>
+            <p>Платформадағы тесттер пайдаланушылардың теориялық білімін тексеруге және өздігінен дайындалуына арналған.</p>
+            <p>Платформада көрсетілген тест нәтижелері мемлекеттік теориялық емтиханның ресми нәтижесі болып есептелмейді.</p>
+            <p>PDD Arzan платформасын пайдалану жүргізуші куәлігін алуға немесе мемлекеттік емтиханнан өтуге кепілдік бермейді.</p>
+            <p>Жол жүрісі қағидалары мен заңнамалық талаптар өзгеруі мүмкін. Пайдаланушыларға қолданыстағы нормативтік құқықтық актілерді және уәкілетті мемлекеттік органдардың ресми ақпаратын басшылыққа алу ұсынылады.</p>
+          </div>
+        </section>
+
         <footer class="lp-footer">
           <div class="lp-footer-brand">
             <strong><span class="brand-title-light">PDD</span> ARZAN</strong>
@@ -481,6 +500,10 @@
             <a href="#lpFeatures">Мүмкіндіктер</a>
             <a href="#lpPricing">Тарифтер</a>
             <a href="#lpFaq">Сұрақ-жауап</a>
+            <a href="#" onclick="app.openLegalModal('terms', false); return false;">Пайдаланушы келісімі</a>
+            <a href="#" onclick="app.openLegalModal('privacy', false); return false;">Құпиялылық саясаты</a>
+            <a href="#" onclick="app.openLegalModal('offer', false); return false;">Жария оферта</a>
+            <a href="#" onclick="app.openLegalModal('refund', false); return false;">Қайтару саясаты</a>
             <a href="#" onclick="app.openWhatsAppPurchase(); return false;">WhatsApp</a>
           </nav>
           <div class="lp-footer-copy">© 2026 PDD ARZAN</div>
@@ -572,13 +595,43 @@
           <div class="hero-text">
             <div class="welcome-chip">Қош келдіңіз!</div>
             <h1 class="hero-title" id="dashUserGreeting">Сәлеметсіз бе, Марат!</h1>
-            <div id="dashSubscriptionBadge" style="display:inline-flex; align-items:center; gap:6px; margin: 4px 0 10px 0; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600;"></div>
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin: 4px 0 10px 0;">
+              <div id="dashSubscriptionBadge" style="display:inline-flex; align-items:center; gap:6px; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600;"></div>
+              <div id="dashTermsBadge" onclick="app.openLegalModal('all', false)" style="display:inline-flex; align-items:center; gap:6px; padding: 4px 12px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; cursor: pointer;" title="Құқықтық құжаттар мен келісім мәртебесін көру"></div>
+            </div>
             <p class="hero-desc">ҚР АвтоЦОН емтихан форматындағы кездейсоқ 40 сұрақтан тұратын мини-тестке дайынсыз ба?</p>
           </div>
           <div class="hero-action">
             <button class="btn btn-emerald btn-lg" onclick="app.startNewTest()">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
               <span id="btnStartExamText">Жаңа тестті бастау (40 сұрақ)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- User Profile & Legal Agreement Status Card -->
+        <div class="profile-legal-card" id="userProfileLegalCard">
+          <div class="profile-legal-left">
+            <div class="profile-legal-avatar" id="profileCardAvatar">М</div>
+            <div class="profile-legal-info">
+              <div class="profile-legal-name-row">
+                <strong id="profileCardFullName">Пайдаланушы</strong>
+                <span class="profile-legal-username" id="profileCardUsername">@user</span>
+              </div>
+              <div class="profile-legal-status" id="profileCardTermsStatus">
+                ⏳ Құқықтық құжаттармен келісім күтілуде
+              </div>
+              <div class="profile-legal-docs-list">
+                <span class="legal-doc-chip" onclick="app.openLegalModal('terms', false)">📄 Пайдаланушы келісімі</span>
+                <span class="legal-doc-chip" onclick="app.openLegalModal('privacy', false)">🔒 Құпиялылық саясаты</span>
+                <span class="legal-doc-chip" onclick="app.openLegalModal('offer', false)">💼 Жария оферта</span>
+                <span class="legal-doc-chip" onclick="app.openLegalModal('refund', false)">💳 Ақшаны қайтару саясаты</span>
+              </div>
+            </div>
+          </div>
+          <div class="profile-legal-actions">
+            <button class="btn btn-outline btn-sm" id="btnProfileOpenLegal" onclick="app.openLegalModal('all', false)">
+              <span>📋 Келісімдерді ашу</span>
             </button>
           </div>
         </div>
@@ -690,6 +743,22 @@
             <div><strong>Суреттер</strong> — белгілер мен нақты жол ситуациялары</div>
           </div>
         </div>
+
+        <!-- Important Disclaimer Notice (Dashboard Home) -->
+        <section class="disclaimer-card disclaimer-card-dash" aria-label="Маңызды ескерту">
+          <div class="disclaimer-header">
+            <span class="disclaimer-icon">⚠️</span>
+            <h2 class="disclaimer-title">МАҢЫЗДЫ ЕСКЕРТУ</h2>
+          </div>
+          <div class="disclaimer-body">
+            <p><strong>PDD Arzan</strong> — Қазақстан Республикасының жол жүрісі қағидаларын меңгеруге және жүргізуші куәлігін алу емтиханына дайындалуға арналған тәуелсіз онлайн-платформа.</p>
+            <p>PDD Arzan мемлекеттік орган болып табылмайды, мемлекеттік емтихан қабылдамайды және мемлекеттік органдардың ресми өкілі болып саналмайды.</p>
+            <p>Платформадағы тесттер пайдаланушылардың теориялық білімін тексеруге және өздігінен дайындалуына арналған.</p>
+            <p>Платформада көрсетілген тест нәтижелері мемлекеттік теориялық емтиханның ресми нәтижесі болып есептелмейді.</p>
+            <p>PDD Arzan платформасын пайдалану жүргізуші куәлігін алуға немесе мемлекеттік емтиханнан өтуге кепілдік бермейді.</p>
+            <p>Жол жүрісі қағидалары мен заңнамалық талаптар өзгеруі мүмкін. Пайдаланушыларға қолданыстағы нормативтік құқықтық актілерді және уәкілетті мемлекеттік органдардың ресми ақпаратын басшылыққа алу ұсынылады.</p>
+          </div>
+        </section>
 
         <!-- Test History Section -->
         <div class="section-block" id="historySection">
@@ -1382,6 +1451,262 @@
     </div>
   </div>
 
-  <script src="app.js"></script>
+  <!-- LEGAL AGREEMENTS & POLICIES MODAL -->
+  <div id="legalAgreementModal" class="modal-overlay hidden" onclick="if(!app.legalModalMandatory && event.target===this)app.closeLegalModal()">
+    <div class="modal-content legal-modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" id="btnCloseLegalModal" onclick="app.closeLegalModal()" aria-label="Жабу">&times;</button>
+
+      <div class="legal-modal-header">
+        <div class="legal-modal-kicker">⚖️ PDD ARZAN — ҚҰҚЫҚТЫҚ ҚҰЖАТТАР МЕН ЕРЕЖЕЛЕР</div>
+        <h2 class="legal-modal-title">Платформаны пайдалану шарттары мен саясаттары</h2>
+        <p class="legal-modal-sub" id="legalModalSubText">Платформаны және тест режимдерін пайдалануды бастамас бұрын төмендегі құқықтық құжаттармен танысып, келісіміңізді растаңыз:</p>
+
+        <!-- Document Filter / Jump Tabs -->
+        <div class="legal-tabs" role="tablist">
+          <button type="button" class="legal-tab active" id="legalTab_all" onclick="app.switchLegalTab('all')">📚 Барлығы (4 құжат)</button>
+          <button type="button" class="legal-tab" id="legalTab_terms" onclick="app.switchLegalTab('terms')">1. Пайдаланушы келісімі</button>
+          <button type="button" class="legal-tab" id="legalTab_privacy" onclick="app.switchLegalTab('privacy')">2. Құпиялылық саясаты</button>
+          <button type="button" class="legal-tab" id="legalTab_offer" onclick="app.switchLegalTab('offer')">3. Жария оферта</button>
+          <button type="button" class="legal-tab" id="legalTab_refund" onclick="app.switchLegalTab('refund')">4. Қайтару саясаты</button>
+        </div>
+      </div>
+
+      <!-- Scrollable Legal Content -->
+      <div class="legal-modal-body" id="legalModalScrollBox">
+
+        <!-- DOCUMENT 1: Пайдаланушы келісімі -->
+        <article class="legal-doc-section" id="legalDoc_terms">
+          <div class="legal-doc-badge">1-ҚҰЖАТ · PDD ARZAN</div>
+          <h3>Пайдаланушы келісімі</h3>
+          <p class="legal-doc-meta"><strong>Соңғы жаңартылған күні:</strong> [күні]</p>
+          <p>Осы Пайдаланушы келісімі (бұдан әрі – Келісім) PDD Arzan онлайн-платформасын (бұдан әрі – Платформа) пайдаланудың тәртібі мен шарттарын белгілейді.</p>
+          <p>Платформаны пайдалану арқылы пайдаланушы осы Келісімнің талаптарымен танысқанын және оларды қабылдағанын растайды.</p>
+
+          <h4>1. Жалпы ережелер</h4>
+          <p>1.1. PDD Arzan – Қазақстан Республикасының жол жүрісі қағидаларын меңгеруге және жүргізуші куәлігін алу емтиханына дайындалуға арналған тәуелсіз онлайн-платформа.</p>
+          <p>1.2. Платформа пайдаланушыларға тест тапсырмаларын орындау, білімін тексеру және оқу нәтижелерін бақылау мүмкіндігін ұсынады.</p>
+          <p>1.3. PDD Arzan мемлекеттік орган, мамандандырылған емтихан орталығы немесе жүргізушілерді даярлайтын лицензияланған автомектеп болып табылмайды.</p>
+          <p>1.4. Платформаны пайдалану мемлекеттік емтихан тапсыру болып есептелмейді және жүргізуші куәлігін алуға құқық бермейді.</p>
+
+          <h4>2. Пайдаланушының құқықтары мен міндеттері</h4>
+          <p>2.1. Пайдаланушы:</p>
+          <ul>
+            <li>Платформаның қолжетімді функцияларын пайдалануға;</li>
+            <li>өзінің тест нәтижелерін көруге;</li>
+            <li>техникалық мәселелер бойынша қолдау қызметіне жүгінуге;</li>
+            <li>өз дербес деректерінің өңделуі туралы ақпарат алуға құқылы.</li>
+          </ul>
+          <p>2.2. Пайдаланушы:</p>
+          <ul>
+            <li>тіркелу кезінде дұрыс ақпарат беруге;</li>
+            <li>өзінің аккаунтының қауіпсіздігін қамтамасыз етуге;</li>
+            <li>Платформаны заңсыз мақсаттарда пайдаланбауға;</li>
+            <li>Платформа жұмысына кедергі келтірмеуге;</li>
+            <li>Платформаның қорғалған материалдарын рұқсатсыз көшірмеуге, таратпауға және коммерциялық мақсатта пайдаланбауға міндетті.</li>
+          </ul>
+
+          <h4>3. Платформа әкімшілігінің құқықтары мен міндеттері</h4>
+          <p>3.1. Әкімшілік Платформаның функционалын жаңартуға, өзгертуге және жетілдіруге құқылы.</p>
+          <p>3.2. Әкімшілік техникалық жұмыстарға байланысты Платформаның қолжетімділігін уақытша шектеуі мүмкін.</p>
+          <p>3.3. Әкімшілік пайдаланушылардың өтініштерін қарауға және олардың дербес деректерін заңнама талаптарына сәйкес қорғауға міндетті.</p>
+
+          <h4>4. Материалдарды пайдалану</h4>
+          <p>4.1. Платформадағы авторлық құқықпен қорғалатын дизайн, интерфейс, графикалық материалдар, бағдарламалық қамтамасыз ету және өзге де жеке әзірлемелер заңнамаға сәйкес қорғалады.</p>
+          <p>4.2. Пайдаланушы Платформа материалдарын жеке оқу мақсатында пайдалана алады.</p>
+          <p>4.3. Материалдарды жаппай көшіруге, қайта жариялауға немесе рұқсатсыз коммерциялық пайдалануға жол берілмейді.</p>
+
+          <h4>5. Жауапкершілік</h4>
+          <p>5.1. Платформа оқу және дайындық құралы ретінде ұсынылады.</p>
+          <p>5.2. Платформада алынған нәтижелер мемлекеттік емтихан нәтижесіне кепілдік бермейді.</p>
+          <p>5.3. Платформа әкімшілігі заңнамада белгіленген жауапкершіліктен бас тартпайды. Платформа қызметтерінің сапасы мен қолжетімділігіне қатысты міндеттемелер қолданыстағы заңнамаға сәйкес орындалады.</p>
+
+          <h4>6. Қорытынды ережелер</h4>
+          <p>6.1. Осы Келісім Қазақстан Республикасының қолданыстағы заңнамасына сәйкес реттеледі.</p>
+          <p>6.2. Келісімге өзгерістер енгізілген жағдайда, оның жаңартылған нұсқасы Платформада жарияланады.</p>
+          <p>6.3. Келісім бойынша сұрақтар мен өтініштер: [электрондық пошта].</p>
+          <p class="legal-doc-sign"><strong>PDD Arzan – тәуелсіз онлайн-платформа.</strong></p>
+        </article>
+
+        <!-- DOCUMENT 2: Құпиялылық саясаты -->
+        <article class="legal-doc-section" id="legalDoc_privacy">
+          <div class="legal-doc-badge">2-ҚҰЖАТ · PDD ARZAN</div>
+          <h3>Құпиялылық саясаты</h3>
+          <p class="legal-doc-meta"><strong>Соңғы жаңартылған күні:</strong> [күні]</p>
+          <p>Осы Құпиялылық саясаты пайдаланушылардың дербес деректерін жинау, өңдеу, сақтау және қорғау тәртібін анықтайды.</p>
+
+          <h4>1. Жиналатын ақпарат</h4>
+          <p>Платформа мынадай ақпараттарды жинауы мүмкін:</p>
+          <ul>
+            <li>аты немесе пайдаланушы аты;</li>
+            <li>электрондық пошта мекенжайы;</li>
+            <li>телефон нөмірі;</li>
+            <li>аккаунтқа кіру деректері;</li>
+            <li>тест нәтижелері мен статистикасы;</li>
+            <li>техникалық ақпарат және сайтты пайдалану деректері.</li>
+          </ul>
+          <p>Нақты жиналатын деректер Платформаның функцияларына байланысты болады.</p>
+
+          <h4>2. Деректерді өңдеу мақсаттары</h4>
+          <p>Дербес деректер мына мақсаттарда өңделеді:</p>
+          <ul>
+            <li>пайдаланушы аккаунтын құру;</li>
+            <li>қызмет көрсету;</li>
+            <li>тест нәтижелерін сақтау;</li>
+            <li>төлемдерді сәйкестендіру;</li>
+            <li>техникалық қолдау көрсету;</li>
+            <li>қауіпсіздікті қамтамасыз ету;</li>
+            <li>заңды талаптарды орындау.</li>
+          </ul>
+
+          <h4>3. Деректерді үшінші тұлғаларға беру</h4>
+          <p>Деректер үшінші тұлғаларға тек заңнамада көзделген негіздер болғанда немесе пайдаланушының тиісті келісімімен беріледі.</p>
+          <p>Төлем жасау үшін пайдаланылатын төлем провайдерлері өз қызметтері шеңберінде тиісті ақпаратты өңдеуі мүмкін.</p>
+
+          <h4>4. Деректерді сақтау және қорғау</h4>
+          <p>Дербес деректер Қазақстан Республикасының дербес деректер туралы заңнамасына сәйкес сақталады және қорғалады.</p>
+          <p>Платформа әкімшілігі деректердің рұқсатсыз қолжетімділігін, жоғалуын, өзгертілуін немесе таралуын болдырмау үшін тиісті ұйымдастырушылық және техникалық шараларды қолданады.</p>
+
+          <h4>5. Пайдаланушының құқықтары</h4>
+          <p>Пайдаланушы заңнамада көзделген тәртіппен:</p>
+          <ul>
+            <li>өзінің дербес деректері туралы ақпарат алуға;</li>
+            <li>деректерін нақтылауды талап етуге;</li>
+            <li>заңсыз өңдеуге қарсылық білдіруге;</li>
+            <li>деректерді бұғаттауды немесе жоюды талап етуге құқылы.</li>
+          </ul>
+
+          <h4>6. Cookie файлдары</h4>
+          <p>Платформа пайдаланушы сессиясын сақтау, сайттың жұмысын жақсарту және статистиканы талдау үшін Cookie технологияларын пайдалануы мүмкін.</p>
+
+          <h4>7. Байланыс</h4>
+          <p>Құпиялылық және дербес деректер бойынша сұрақтар: [электрондық пошта].</p>
+          <p class="legal-doc-sign"><strong>PDD Arzan пайдаланушылардың құпиялылығын құрметтейді.</strong></p>
+        </article>
+
+        <!-- DOCUMENT 3: Ақылы қызмет көрсету туралы жария оферта -->
+        <article class="legal-doc-section" id="legalDoc_offer">
+          <div class="legal-doc-badge">3-ҚҰЖАТ · PDD ARZAN</div>
+          <h3>Ақылы қызмет көрсету туралы жария оферта</h3>
+          <p class="legal-doc-meta"><strong>Соңғы жаңартылған күні:</strong> [күні]</p>
+          <p>Осы құжат PDD Arzan онлайн-платформасының ақылы қызметтерін ұсыну шарттарын белгілейтін жария оферта болып табылады.</p>
+
+          <h4>1. Оферта нысанасы</h4>
+          <p>1.1. Орындаушы пайдаланушыға Платформаның ақылы функцияларына қолжетімділік ұсынады.</p>
+          <p>1.2. Ақылы қызметтерге мыналар кіруі мүмкін:</p>
+          <ul>
+            <li>кеңейтілген тест базасына қолжетімділік;</li>
+            <li>емтихан режимі;</li>
+            <li>тест нәтижелерінің статистикасы;</li>
+            <li>қосымша оқу функциялары;</li>
+            <li>жазылым мерзіміне сәйкес басқа мүмкіндіктер.</li>
+          </ul>
+
+          <h4>2. Қызмет құны және төлем тәртібі</h4>
+          <p>2.1. Қызметтердің құны Платформада көрсетіледі.</p>
+          <p>2.2. Төлем қолжетімді төлем жүйелері арқылы жүзеге асырылады.</p>
+          <p>2.3. Төлем жасалғаннан кейін пайдаланушыға тиісті ақылы функцияларға қолжетімділік беріледі.</p>
+          <p>2.4. Төлем фактісі тиісті электрондық немесе фискалдық құжаттармен расталады.</p>
+
+          <h4>3. Қолжетімділік мерзімі</h4>
+          <p>3.1. Қолжетімділік мерзімі төлем жасалған тарифке сәйкес белгіленеді.</p>
+          <p>3.2. Жазылымның басталу және аяқталу мерзімі пайдаланушыға көрсетіледі.</p>
+          <p>3.3. Автоматты ұзарту тек пайдаланушыға бұл шарт алдын ала түсіндіріліп, тиісті келісім алынған жағдайда қолданылады.</p>
+
+          <h4>4. Қызметті қайтару және ақшаны өтеу</h4>
+          <p>4.1. Пайдаланушы ақшаны қайтару туралы өтініш бере алады.</p>
+          <p>4.2. Ақшаны қайтару мәселесі Қазақстан Республикасының тұтынушылардың құқықтарын қорғау туралы заңнамасына сәйкес қаралады.</p>
+          <p>4.3. Қызмет сапасыз көрсетілген, төленген қолжетімділік берілмеген немесе өзге де заңды негіздер туындаған жағдайда пайдаланушының заңмен белгіленген талап қою құқықтары сақталады.</p>
+          <p>4.4. Ақшаны қайтару туралы өтініш: [электрондық пошта].</p>
+
+          <h4>5. Орындаушының міндеттері</h4>
+          <p>Орындаушы:</p>
+          <ul>
+            <li>төленген қызметке қолжетімділік беруге;</li>
+            <li>тариф шарттары туралы дұрыс ақпарат ұсынуға;</li>
+            <li>пайдаланушылардың өтініштерін қарауға;</li>
+            <li>заңнамада белгіленген міндеттемелерді орындауға міндетті.</li>
+          </ul>
+
+          <h4>6. Қорытынды ережелер</h4>
+          <p>6.1. Оферта пайдаланушы оны қабылдаған сәттен бастап қолданыстағы заңнамаға сәйкес шарт жасасудың негізі болады.</p>
+          <p>6.2. Оферта Қазақстан Республикасының заңнамасымен реттеледі.</p>
+
+          <div class="legal-requisites-box">
+            <strong>Орындаушының деректемелері:</strong>
+            <p>Атауы: [ЖК атауы немесе кәсіпкердің аты-жөні]</p>
+            <p>БСН/ЖСН: [деректеме]</p>
+            <p>Мекенжайы: [мекенжай]</p>
+            <p>Электрондық пошта: [email]</p>
+            <p>Банк деректемелері: [қажет болған жағдайда]</p>
+          </div>
+        </article>
+
+        <!-- DOCUMENT 4: Ақшаны қайтару саясаты -->
+        <article class="legal-doc-section" id="legalDoc_refund">
+          <div class="legal-doc-badge">4-ҚҰЖАТ · PDD ARZAN</div>
+          <h3>Ақшаны қайтару саясаты</h3>
+
+          <h4>1. Жалпы ережелер</h4>
+          <p>Осы саясат Платформаның ақылы қызметтері үшін төленген қаражатты қайтару тәртібін белгілейді.</p>
+
+          <h4>2. Қайтару негіздері</h4>
+          <p>Пайдаланушы мына жағдайларда ақшаны қайтару туралы өтініш бере алады:</p>
+          <ul>
+            <li>төлем жасалғанымен, ақылы қызметке қолжетімділік берілмеген жағдайда;</li>
+            <li>техникалық ақау салдарынан төленген қызметті пайдалану мүмкін болмаған жағдайда;</li>
+            <li>төлем қате немесе қайталанып алынған жағдайда;</li>
+            <li>қызмет сапасыз көрсетілген жағдайда;</li>
+            <li>Қазақстан Республикасының заңнамасында көзделген өзге де жағдайларда.</li>
+          </ul>
+
+          <h4>3. Өтініш беру тәртібі</h4>
+          <p>Қайтару туралы өтініште:</p>
+          <ul>
+            <li>пайдаланушының аты-жөні;</li>
+            <li>төлем күні;</li>
+            <li>төлем сомасы;</li>
+            <li>төлемді растайтын ақпарат;</li>
+            <li>қайтару себебі көрсетілуі қажет.</li>
+          </ul>
+          <p>Өтініш мына мекенжайға жіберіледі: [электрондық пошта].</p>
+
+          <h4>4. Өтінішті қарау</h4>
+          <p>Өтініштер қолданыстағы заңнамада белгіленген мерзімдерде қаралады.</p>
+          <p>Ақшаны қайтару заңнамада көзделген негіздер мен тәртіпке сәйкес жүзеге асырылады.</p>
+
+          <h4>5. Қорытынды</h4>
+          <p>Осы саясат тұтынушының Қазақстан Республикасының заңнамасымен белгіленген құқықтарын шектемейді.</p>
+          <p class="legal-doc-sign"><strong>PDD Arzan әкімшілігі</strong></p>
+        </article>
+
+      </div>
+
+      <!-- Footer: Consent Checkbox + Confirm / Close Buttons -->
+      <div class="legal-modal-footer">
+        <div id="legalConsentControls">
+          <label class="legal-checkbox-label" for="legalAcceptCheckbox">
+            <input type="checkbox" id="legalAcceptCheckbox" onchange="app.toggleLegalConfirmBtn(this.checked)">
+            <span>Мен <strong>«Пайдаланушы келісімі»</strong>, <strong>«Құпиялылық саясаты»</strong>, <strong>«Ақылы қызмет көрсету туралы жария оферта»</strong> және <strong>«Ақшаны қайтару саясаты»</strong> құжаттарымен толық таныстым және олардың барлық шарттарымен келісетінімді растаймын.</span>
+          </label>
+          <div class="legal-modal-actions">
+            <button type="button" class="btn btn-emerald btn-lg btn-block" id="btnConfirmLegalAccept" onclick="app.confirmAcceptTerms()" disabled>
+              <span>✅ Келісемін және растаймын</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="legalAlreadyAcceptedBanner" class="legal-accepted-info hidden">
+          <div class="legal-accepted-badge">
+            <span>✅ Сіз бұл құқықтық құжаттармен келіскенсіз</span>
+            <small id="legalAcceptedDateText"></small>
+          </div>
+          <button type="button" class="btn btn-secondary" onclick="app.closeLegalModal()">Жабу</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js?v=20261109"></script>
 </body>
 </html>

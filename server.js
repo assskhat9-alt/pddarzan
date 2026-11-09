@@ -160,7 +160,9 @@ async function requireAuth(req, res, next) {
       accessExpiresAt: freshUser.access_expires_at,
       isExpired,
       phone: freshUser.phone,
-      deviceId: freshUser.device_id
+      deviceId: freshUser.device_id,
+      termsAccepted: !!freshUser.terms_accepted,
+      termsAcceptedAt: freshUser.terms_accepted_at || null
     };
     next();
   } catch (err) {
@@ -269,7 +271,9 @@ app.post('/api/auth/register', async (req, res) => {
         fullName: newUser.full_name,
         role: 'user',
         hasAccess: false,
-        phone: newUser.phone
+        phone: newUser.phone,
+        termsAccepted: false,
+        termsAcceptedAt: null
       },
       adminWhatsapp
     });
@@ -319,13 +323,30 @@ app.post('/api/auth/login', async (req, res) => {
         hasAccess: user.role === 'admin' || (user.has_access === 1 && (!user.access_expires_at || new Date(user.access_expires_at).getTime() >= Date.now())),
         accessExpiresAt: user.access_expires_at,
         isExpired: user.access_expires_at ? (new Date(user.access_expires_at).getTime() < Date.now()) : false,
-        phone: user.phone
+        phone: user.phone,
+        termsAccepted: !!user.terms_accepted,
+        termsAcceptedAt: user.terms_accepted_at || null
       },
       adminWhatsapp
     });
   } catch (err) {
     console.error('Login error:', err);
     res.status(500).json({ error: 'Кіру кезінде қате орын алды: ' + err.message });
+  }
+});
+
+// Accept legal terms & policies
+app.post('/api/auth/accept-terms', requireAuth, async (req, res) => {
+  try {
+    const termsAcceptedAt = await db.acceptUserTerms(req.user.userId);
+    res.json({
+      success: true,
+      termsAccepted: true,
+      termsAcceptedAt
+    });
+  } catch (err) {
+    console.error('Accept terms error:', err);
+    res.status(500).json({ error: 'Келісімді сақтау қатесі: ' + err.message });
   }
 });
 

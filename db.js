@@ -98,6 +98,8 @@ export async function initDb() {
     await run(`ALTER TABLE users ADD COLUMN IF NOT EXISTS device_id TEXT`);
     await run(`ALTER TABLE users ADD COLUMN IF NOT EXISTS current_token TEXT`);
     await run(`ALTER TABLE users ADD COLUMN IF NOT EXISTS last_login TIMESTAMP`);
+    await run(`ALTER TABLE users ADD COLUMN IF NOT EXISTS terms_accepted INTEGER NOT NULL DEFAULT 0`);
+    await run(`ALTER TABLE users ADD COLUMN IF NOT EXISTS terms_accepted_at TIMESTAMP`);
 
     await run(`
       CREATE TABLE IF NOT EXISTS test_attempts (
@@ -164,6 +166,12 @@ export async function initDb() {
     }
     if (!colNames.includes('access_expires_at')) {
       await run(`ALTER TABLE users ADD COLUMN access_expires_at DATETIME`);
+    }
+    if (!colNames.includes('terms_accepted')) {
+      await run(`ALTER TABLE users ADD COLUMN terms_accepted INTEGER NOT NULL DEFAULT 0`);
+    }
+    if (!colNames.includes('terms_accepted_at')) {
+      await run(`ALTER TABLE users ADD COLUMN terms_accepted_at DATETIME`);
     }
 
     await run(`
@@ -273,9 +281,18 @@ export async function findUserByUsername(username) {
 
 export async function findUserById(id) {
   return await get(
-    `SELECT id, username, full_name, role, has_access, access_expires_at, phone, device_id, current_token, last_login, created_at FROM users WHERE id = ?`,
+    `SELECT id, username, full_name, role, has_access, access_expires_at, phone, device_id, current_token, last_login, created_at, terms_accepted, terms_accepted_at FROM users WHERE id = ?`,
     [id]
   );
+}
+
+export async function acceptUserTerms(userId) {
+  const nowIso = new Date().toISOString();
+  await run(
+    `UPDATE users SET terms_accepted = 1, terms_accepted_at = ? WHERE id = ?`,
+    [nowIso, userId]
+  );
+  return nowIso;
 }
 
 export async function updateUserSession(userId, deviceId, token) {
@@ -348,7 +365,7 @@ export async function deleteUser(userId) {
 
 export async function getAllUsers() {
   return await all(
-    `SELECT id, username, full_name, role, has_access, access_expires_at, phone, device_id, last_login, created_at FROM users ORDER BY id DESC`
+    `SELECT id, username, full_name, role, has_access, access_expires_at, phone, device_id, last_login, created_at, terms_accepted, terms_accepted_at FROM users ORDER BY id DESC`
   );
 }
 
@@ -476,6 +493,7 @@ export default {
   createUser,
   findUserByUsername,
   findUserById,
+  acceptUserTerms,
   verifyPassword,
   hashPassword,
   updateUserSession,

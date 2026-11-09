@@ -780,10 +780,66 @@ const app = {
 
     const isAdmin = this.currentUser.role === 'admin';
     const roleBadge = isAdmin ? ' 👑 (Әкімші)' : '';
+    const displayName = this.currentUser.fullName || this.currentUser.username;
 
-    if (navFullName) navFullName.textContent = (this.currentUser.fullName || this.currentUser.username) + roleBadge;
-    if (navAvatar) navAvatar.textContent = (this.currentUser.fullName || this.currentUser.username)[0].toUpperCase();
-    if (dashGreeting) dashGreeting.textContent = `${this.t('welcome')}, ${this.currentUser.fullName || this.currentUser.username}!`;
+    if (navFullName) navFullName.textContent = displayName + roleBadge;
+    if (navAvatar) navAvatar.textContent = displayName[0].toUpperCase();
+    if (dashGreeting) dashGreeting.textContent = `${this.t('welcome')}, ${displayName}!`;
+
+    // Update Profile Legal Agreement Status UI
+    const accepted = this.hasAcceptedTerms();
+    const acceptedAt = this.getTermsAcceptedAt();
+    const acceptedDateFmt = acceptedAt
+      ? new Date(acceptedAt).toLocaleString('kk-KZ', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })
+      : '';
+
+    const navTermsMini = document.getElementById('navTermsMiniStatus');
+    if (navTermsMini) {
+      if (accepted) {
+        navTermsMini.textContent = '✓ Келісім расталған';
+        navTermsMini.style.color = '#059669';
+      } else {
+        navTermsMini.textContent = '⚠ Келісім күтілуде';
+        navTermsMini.style.color = '#d97706';
+      }
+    }
+
+    const dashTermsBadge = document.getElementById('dashTermsBadge');
+    if (dashTermsBadge) {
+      if (accepted) {
+        dashTermsBadge.innerHTML = `<span style="color:#ffffff;">✅ Құқықтық келісім расталған${acceptedDateFmt ? ` (${acceptedDateFmt})` : ''}</span>`;
+        dashTermsBadge.style.background = 'rgba(16, 185, 129, 0.25)';
+        dashTermsBadge.style.border = '1px solid rgba(255, 255, 255, 0.35)';
+      } else {
+        dashTermsBadge.innerHTML = `<span style="color:#fef3c7;">⚠️ Құқықтық келісімді растау қажет</span>`;
+        dashTermsBadge.style.background = 'rgba(245, 158, 11, 0.3)';
+        dashTermsBadge.style.border = '1px solid rgba(254, 243, 199, 0.5)';
+      }
+    }
+
+    const profileCardAvatar = document.getElementById('profileCardAvatar');
+    const profileCardFullName = document.getElementById('profileCardFullName');
+    const profileCardUsername = document.getElementById('profileCardUsername');
+    const profileCardTermsStatus = document.getElementById('profileCardTermsStatus');
+    const btnProfileOpenLegal = document.getElementById('btnProfileOpenLegal');
+
+    if (profileCardAvatar) profileCardAvatar.textContent = displayName[0].toUpperCase();
+    if (profileCardFullName) profileCardFullName.textContent = displayName + roleBadge;
+    if (profileCardUsername) profileCardUsername.textContent = `@${this.currentUser.username}`;
+    if (profileCardTermsStatus) {
+      if (accepted) {
+        profileCardTermsStatus.className = 'profile-legal-status status-accepted';
+        profileCardTermsStatus.innerHTML = `✅ <strong>Құқықтық құжаттармен келісілген</strong> (Пайдаланушы келісімі, Құпиялылық саясаты, Жария оферта, Қайтару саясаты)${acceptedDateFmt ? ` · <span class="profile-legal-date">${acceptedDateFmt}</span>` : ''}`;
+      } else {
+        profileCardTermsStatus.className = 'profile-legal-status status-pending';
+        profileCardTermsStatus.innerHTML = `⚠️ <strong>Құқықтық құжаттармен келісім әлі расталмаған</strong> — платформаны пайдалану үшін келісімді растаңыз.`;
+      }
+    }
+    if (btnProfileOpenLegal) {
+      btnProfileOpenLegal.innerHTML = accepted
+        ? `<span>📋 Келісімдерді оқу</span>`
+        : `<span>✍️ Танысу және растау</span>`;
+    }
 
     if (subBadge) {
       if (isAdmin) {
@@ -869,6 +925,11 @@ const app = {
 
     this.checkAndPromptActiveTest();
     await this.loadHistory();
+
+    // Prompt legal terms agreement on first entry to Personal Cabinet (Dashboard)
+    if (!this.hasAcceptedTerms()) {
+      this.openLegalModal('all', true);
+    }
   },
 
   async loadHistory() {
@@ -1054,6 +1115,8 @@ const app = {
   },
 
   resumeTest() {
+    if (!this.ensureTermsAccepted(() => this.resumeTest())) return;
+
     // If not loaded in memory, restore from localStorage
     if (!this.currentTest) {
       const saved = this.loadActiveTestState();
@@ -1145,6 +1208,8 @@ const app = {
   // ================= TEST MODE =================
 
   async startDemoTest() {
+    if (!this.ensureTermsAccepted(() => this.startDemoTest())) return;
+
     // Check if there is already an unfinished test
     if (this.currentTest || this.loadActiveTestState()) {
       if (!confirm('Сізде аяқталмаған тест бар. Оны өшіріп, демо-тестті бастағыңыз келе ме?')) {
@@ -1209,6 +1274,8 @@ const app = {
   },
 
   async startMistakesTest() {
+    if (!this.ensureTermsAccepted(() => this.startMistakesTest())) return;
+
     if (this.currentUser && this.currentUser.role !== 'admin' && !this.currentUser.hasAccess) {
       this.openPaywallModal();
       return;
@@ -1259,6 +1326,8 @@ const app = {
   },
 
   async startNewTest() {
+    if (!this.ensureTermsAccepted(() => this.startNewTest())) return;
+
     // Paywall check
     if (this.currentUser && this.currentUser.role !== 'admin' && !this.currentUser.hasAccess) {
       this.openPaywallModal();
@@ -1776,6 +1845,8 @@ const app = {
   // ================= STUDY & MEMORIZATION =================
 
   loadStudy() {
+    if (!this.ensureTermsAccepted(() => this.loadStudy())) return;
+
     if (this.currentUser && this.currentUser.role !== 'admin' && !this.currentUser.hasAccess) {
       this.openPaywallModal();
       return;
@@ -1790,6 +1861,7 @@ const app = {
   },
 
   openStudySection(mode) {
+    if (!this.ensureTermsAccepted(() => this.openStudySection(mode))) return;
     this.studyMode = mode;
     this.navigate('study');
     if (!document.getElementById('studyView').classList.contains('hidden')) this.setStudyMode(mode);
@@ -2227,10 +2299,19 @@ const app = {
         ? `<span class="badge-device">📱 Байланысқан</span>` 
         : `<span class="text-muted" style="font-size:0.75rem;">— Бос —</span>`;
 
+      const termsBadge = u.terms_accepted
+        ? `<span style="display:inline-block;margin-top:3px;font-size:0.7rem;color:#059669;font-weight:700;">✅ Келісім расталған</span>`
+        : `<span style="display:inline-block;margin-top:3px;font-size:0.7rem;color:#d97706;">⏳ Келісім күтілуде</span>`;
+
       return `
         <tr>
           <td>#${u.id}</td>
-          <td><strong>${u.full_name}</strong></td>
+          <td>
+            <div style="display:flex;flex-direction:column;">
+              <strong>${u.full_name}</strong>
+              ${termsBadge}
+            </div>
+          </td>
           <td><code>${u.username}</code></td>
           <td>${u.phone || '<span class="text-muted">—</span>'}</td>
           <td>${statusBadge}</td>
@@ -2464,6 +2545,157 @@ const app = {
   closeImageModal() {
     const modal = document.getElementById('imageModal');
     if (modal) modal.classList.add('hidden');
+  },
+
+  // ================= LEGAL AGREEMENTS & POLICIES =================
+  legalModalMandatory: false,
+  pendingTermsCallback: null,
+
+  hasAcceptedTerms() {
+    if (this.currentUser) {
+      const uid = this.currentUser.id || this.currentUser.userId;
+      if (this.currentUser.termsAccepted) return true;
+      if (uid && localStorage.getItem(`pdd_terms_accepted_${uid}`) === '1') return true;
+      return false;
+    }
+    return localStorage.getItem('pdd_terms_accepted_guest') === '1';
+  },
+
+  getTermsAcceptedAt() {
+    if (this.currentUser) {
+      const uid = this.currentUser.id || this.currentUser.userId;
+      return this.currentUser.termsAcceptedAt || (uid ? localStorage.getItem(`pdd_terms_accepted_at_${uid}`) : null);
+    }
+    return localStorage.getItem('pdd_terms_accepted_at_guest');
+  },
+
+  ensureTermsAccepted(callback) {
+    if (this.hasAcceptedTerms()) {
+      return true;
+    }
+    this.pendingTermsCallback = callback || null;
+    this.openLegalModal('all', true);
+    return false;
+  },
+
+  openLegalModal(initialTab = 'all', mandatory = false) {
+    const modal = document.getElementById('legalAgreementModal');
+    if (!modal) return;
+
+    const alreadyAccepted = this.hasAcceptedTerms();
+    this.legalModalMandatory = mandatory && !alreadyAccepted;
+
+    const btnClose = document.getElementById('btnCloseLegalModal');
+    if (btnClose) {
+      btnClose.classList.toggle('hidden', this.legalModalMandatory);
+    }
+
+    const consentControls = document.getElementById('legalConsentControls');
+    const acceptedBanner = document.getElementById('legalAlreadyAcceptedBanner');
+    const checkbox = document.getElementById('legalAcceptCheckbox');
+    const confirmBtn = document.getElementById('btnConfirmLegalAccept');
+    const acceptedDateText = document.getElementById('legalAcceptedDateText');
+
+    if (alreadyAccepted) {
+      if (consentControls) consentControls.classList.add('hidden');
+      if (acceptedBanner) acceptedBanner.classList.remove('hidden');
+      const at = this.getTermsAcceptedAt();
+      if (acceptedDateText) {
+        const dtStr = at
+          ? new Date(at).toLocaleString('kk-KZ', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' })
+          : '';
+        acceptedDateText.textContent = dtStr ? `Келісім расталған уақыты: ${dtStr}` : 'Барлық 4 құжат бойынша келісім сақталған';
+      }
+    } else {
+      if (consentControls) consentControls.classList.remove('hidden');
+      if (acceptedBanner) acceptedBanner.classList.add('hidden');
+      if (checkbox) checkbox.checked = false;
+      if (confirmBtn) confirmBtn.disabled = true;
+    }
+
+    this.switchLegalTab(initialTab || 'all');
+    modal.classList.remove('hidden');
+  },
+
+  closeLegalModal() {
+    if (this.legalModalMandatory && !this.hasAcceptedTerms()) {
+      alert('Платформаны немесе тест режимдерін пайдалану үшін құқықтық құжаттармен келісетініңізді растау қажет.');
+      return;
+    }
+    const modal = document.getElementById('legalAgreementModal');
+    if (modal) modal.classList.add('hidden');
+  },
+
+  switchLegalTab(tabKey) {
+    const tabs = ['all', 'terms', 'privacy', 'offer', 'refund'];
+    tabs.forEach(t => {
+      const btn = document.getElementById(`legalTab_${t}`);
+      if (btn) btn.classList.toggle('active', t === tabKey);
+    });
+
+    const docs = ['terms', 'privacy', 'offer', 'refund'];
+    docs.forEach(d => {
+      const el = document.getElementById(`legalDoc_${d}`);
+      if (!el) return;
+      if (tabKey === 'all' || tabKey === d) {
+        el.classList.remove('hidden');
+      } else {
+        el.classList.add('hidden');
+      }
+    });
+
+    const scrollBox = document.getElementById('legalModalScrollBox');
+    if (scrollBox) scrollBox.scrollTop = 0;
+  },
+
+  toggleLegalConfirmBtn(checked) {
+    const btn = document.getElementById('btnConfirmLegalAccept');
+    if (btn) btn.disabled = !checked;
+  },
+
+  async confirmAcceptTerms() {
+    const checkbox = document.getElementById('legalAcceptCheckbox');
+    if (checkbox && !checkbox.checked) return;
+
+    const btn = document.getElementById('btnConfirmLegalAccept');
+    if (btn) btn.disabled = true;
+
+    const nowIso = new Date().toISOString();
+
+    if (this.currentUser && this.token) {
+      try {
+        const { ok, data } = await this.apiFetch('/api/auth/accept-terms', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' }
+        });
+        const acceptedAt = (ok && data && data.termsAcceptedAt) ? data.termsAcceptedAt : nowIso;
+        this.currentUser.termsAccepted = true;
+        this.currentUser.termsAcceptedAt = acceptedAt;
+        const uid = this.currentUser.id || this.currentUser.userId;
+        if (uid) {
+          localStorage.setItem(`pdd_terms_accepted_${uid}`, '1');
+          localStorage.setItem(`pdd_terms_accepted_at_${uid}`, acceptedAt);
+        }
+      } catch (e) {
+        this.currentUser.termsAccepted = true;
+        this.currentUser.termsAcceptedAt = nowIso;
+      }
+    } else {
+      localStorage.setItem('pdd_terms_accepted_guest', '1');
+      localStorage.setItem('pdd_terms_accepted_at_guest', nowIso);
+    }
+
+    this.legalModalMandatory = false;
+    const modal = document.getElementById('legalAgreementModal');
+    if (modal) modal.classList.add('hidden');
+
+    this.updateUserUI();
+
+    if (typeof this.pendingTermsCallback === 'function') {
+      const cb = this.pendingTermsCallback;
+      this.pendingTermsCallback = null;
+      cb();
+    }
   }
 };
 
