@@ -15,6 +15,9 @@ const app = {
 
   // Time Mode: true = 40 min countdown, false = untimed stopwatch
   isTimed: localStorage.getItem('pdd_is_timed') !== 'false',
+
+  // Instant Answer & Explanation Mode: true = show right/wrong & explanation right after clicking an option
+  isInstantMode: localStorage.getItem('pdd_is_instant') === 'true',
   
   // Test State
   currentTest: null,
@@ -98,7 +101,14 @@ const app = {
       reviewSub: 'Сіздің таңдаған жауабыңыз бен ресми дұрыс нұсқалар',
       filterAll: 'Барлығы (40)',
       filterWrong: 'Тек қателер',
-      filterCorrect: 'Тек дұрыстар'
+      filterCorrect: 'Тек дұрыстар',
+      explanationTitle: 'Түсіндірме',
+      instantModeLabel: 'Жауапты көрсету режимі:',
+      btnInstantOff: '🎓 Емтихан (соңында)',
+      btnInstantOn: '💡 Бірден + Түсіндірме',
+      inTestInstantOn: '💡 Жауапты бірден көру: ҚОСУЛЫ',
+      inTestInstantOff: '💡 Жауапты бірден көру: ӨШІРУЛІ',
+      nextQuestionBtn: 'Келесі сұрақ'
     },
     ru: {
       authBadge: '🚦 ЭКЗАМЕН ПДД КАЗАХСТАНА',
@@ -161,7 +171,14 @@ const app = {
       reviewSub: 'Ваш выбранный ответ и официальные правильные варианты',
       filterAll: 'Все (40)',
       filterWrong: 'Только ошибки',
-      filterCorrect: 'Только верные'
+      filterCorrect: 'Только верные',
+      explanationTitle: 'Объяснение',
+      instantModeLabel: 'Режим показа ответов:',
+      btnInstantOff: '🎓 Экзамен (в конце)',
+      btnInstantOn: '💡 Сразу + Объяснение',
+      inTestInstantOn: '💡 Показ ответа сразу: ВКЛ',
+      inTestInstantOff: '💡 Показ ответа сразу: ВЫКЛ',
+      nextQuestionBtn: 'Следующий вопрос'
     },
     en: {
       authBadge: '🚦 KAZAKHSTAN TRAFFIC RULES',
@@ -224,7 +241,14 @@ const app = {
       reviewSub: 'Your selected answers and official correct options',
       filterAll: 'All (40)',
       filterWrong: 'Mistakes only',
-      filterCorrect: 'Correct only'
+      filterCorrect: 'Correct only',
+      explanationTitle: 'Explanation',
+      instantModeLabel: 'Answer reveal mode:',
+      btnInstantOff: '🎓 Exam (at the end)',
+      btnInstantOn: '💡 Instant + Explanation',
+      inTestInstantOn: '💡 Instant answer: ON',
+      inTestInstantOff: '💡 Instant answer: OFF',
+      nextQuestionBtn: 'Next question'
     }
   },
 
@@ -379,6 +403,47 @@ const app = {
     if (btnUntimed) btnUntimed.classList.toggle('active', !this.isTimed);
   },
 
+  setInstantMode(isInstant) {
+    this.isInstantMode = !!isInstant;
+    localStorage.setItem('pdd_is_instant', this.isInstantMode);
+    this.updateInstantModeButtons();
+  },
+
+  updateInstantModeButtons() {
+    const btnOff = document.getElementById('btnInstantModeOff');
+    const btnOn = document.getElementById('btnInstantModeOn');
+    if (btnOff) btnOff.classList.toggle('active', !this.isInstantMode);
+    if (btnOn) btnOn.classList.toggle('active', this.isInstantMode);
+
+    const toggleBtn = document.getElementById('btnToggleInstantCheck');
+    const toggleLbl = document.getElementById('lblToggleInstantCheck');
+    const activeInstant = this.currentTest ? !!this.currentTest.isInstantMode : this.isInstantMode;
+    if (toggleBtn) {
+      toggleBtn.classList.toggle('active', activeInstant);
+    }
+    if (toggleLbl) {
+      toggleLbl.textContent = activeInstant ? this.t('inTestInstantOn') : this.t('inTestInstantOff');
+    }
+  },
+
+  toggleInTestInstantMode() {
+    if (!this.currentTest) return;
+    this.currentTest.isInstantMode = !this.currentTest.isInstantMode;
+    this.isInstantMode = this.currentTest.isInstantMode;
+    localStorage.setItem('pdd_is_instant', this.isInstantMode);
+    this.updateInstantModeButtons();
+    this.renderQuestion(this.currentTest.currentIndex);
+    this.saveActiveTestState();
+  },
+
+  async startNewTestWithInstant(isInstant) {
+    this.setInstantMode(isInstant);
+    if (isInstant) {
+      this.setTimeMode(false);
+    }
+    await this.startNewTest();
+  },
+
   setExamQuestionLanguage(lang) {
     this.questionLang = lang;
     localStorage.setItem('pdd_question_lang', lang);
@@ -491,10 +556,17 @@ const app = {
     if (btnTimeModeTimed) btnTimeModeTimed.innerHTML = `<span>${t('btnTimed')}</span>`;
     const btnTimeModeUntimed = document.getElementById('btnTimeModeUntimed');
     if (btnTimeModeUntimed) btnTimeModeUntimed.innerHTML = `<span>${t('btnUntimed')}</span>`;
+    const lblInstantModePicker = document.getElementById('lblInstantModePicker');
+    if (lblInstantModePicker) lblInstantModePicker.textContent = t('instantModeLabel');
+    const btnInstantModeOff = document.getElementById('btnInstantModeOff');
+    if (btnInstantModeOff) btnInstantModeOff.innerHTML = `<span>${t('btnInstantOff')}</span>`;
+    const btnInstantModeOn = document.getElementById('btnInstantModeOn');
+    if (btnInstantModeOn) btnInstantModeOn.innerHTML = `<span>${t('btnInstantOn')}</span>`;
     const testSetupTitle = document.getElementById('testSetupTitle');
     if (testSetupTitle) testSetupTitle.textContent = t('testSetupTitle');
     const btnTestSetupBeginText = document.getElementById('btnTestSetupBeginText');
     if (btnTestSetupBeginText) btnTestSetupBeginText.textContent = t('testSetupBegin');
+    this.updateInstantModeButtons();
 
     // Exam Screen
     const badgeTestModeText = document.getElementById('badgeTestModeText');
@@ -905,6 +977,7 @@ const app = {
   async loadDashboard() {
     this.updateUserUI();
     this.updateTimeModeButtons();
+    this.updateInstantModeButtons();
     this.applyUiTranslations();
 
     // Toggle Locked Paywall Banner
@@ -1012,6 +1085,7 @@ const app = {
       userAnswers: this.currentTest.userAnswers,
       bookmarks: Array.from(this.currentTest.bookmarks),
       isTimed: this.currentTest.isTimed,
+      isInstantMode: !!this.currentTest.isInstantMode,
       isDemo: !!this.currentTest.isDemo,
       mode: this.currentTest.mode || 'exam',
       timeRemaining: this.currentTest.timeRemaining,
@@ -1131,6 +1205,7 @@ const app = {
         userAnswers: saved.userAnswers || {},
         bookmarks: new Set(saved.bookmarks || []),
         isTimed: saved.isTimed !== false,
+        isInstantMode: !!saved.isInstantMode,
         isDemo: !!saved.isDemo,
         mode: saved.mode || 'exam',
         timeRemaining: saved.timeRemaining,
@@ -1189,6 +1264,7 @@ const app = {
           userAnswers: saved.userAnswers || {},
           bookmarks: new Set(saved.bookmarks || []),
           isTimed: saved.isTimed !== false,
+          isInstantMode: !!saved.isInstantMode,
           isDemo: !!saved.isDemo,
           mode: saved.mode || 'exam',
           timeRemaining: saved.timeRemaining,
@@ -1307,6 +1383,7 @@ const app = {
         userAnswers: {},
         bookmarks: new Set(),
         isTimed: false,
+        isInstantMode: true,
         mode: 'mistakes',
         timeRemaining: 0,
         elapsedSeconds: 0,
@@ -1350,6 +1427,7 @@ const app = {
   openTestSetupModal() {
     this.updateLanguageButtons();
     this.updateTimeModeButtons();
+    this.updateInstantModeButtons();
     document.getElementById('testSetupModal').classList.remove('hidden');
   },
 
@@ -1373,6 +1451,7 @@ const app = {
         userAnswers: {},
         bookmarks: new Set(),
         isTimed: data.timed,
+        isInstantMode: !!this.isInstantMode,
         mode: 'exam',
         timeRemaining: data.timed ? 40 * 60 : 0,
         elapsedSeconds: 0,
@@ -1475,13 +1554,21 @@ const app = {
   updatePalette() {
     if (!this.currentTest) return;
     const totalQ = this.currentTest.questions.length;
+    const showInstant = !!this.currentTest.isInstantMode || this.currentTest.mode === 'mistakes';
     for (let i = 0; i < totalQ; i++) {
       const btn = document.getElementById(`palBtn_${i}`);
       if (!btn) continue;
 
+      const userAns = this.currentTest.userAnswers[i];
+      const q = this.currentTest.questions[i];
+      const correctIdx = q ? (q.correctIndex !== undefined ? q.correctIndex : q.correct_index) : undefined;
+      const isAnswered = userAns !== undefined;
+
       btn.classList.toggle('active', i === this.currentTest.currentIndex);
-      btn.classList.toggle('answered', this.currentTest.userAnswers[i] !== undefined);
+      btn.classList.toggle('answered', isAnswered);
       btn.classList.toggle('flagged', this.currentTest.bookmarks.has(i));
+      btn.classList.toggle('pal-correct', showInstant && isAnswered && correctIdx !== undefined && userAns === correctIdx);
+      btn.classList.toggle('pal-wrong', showInstant && isAnswered && correctIdx !== undefined && userAns !== correctIdx);
     }
 
     // Auto-scroll active button into view on mobile ribbon
@@ -1498,9 +1585,11 @@ const app = {
     const totalQ = this.currentTest ? this.currentTest.questions.length : 40;
 
     const langData = q[this.questionLang] || q.kk || q.ru || q;
+    const correctIndex = q.correctIndex !== undefined ? q.correctIndex : q.correct_index;
+    const showInstant = !!this.currentTest.isInstantMode || this.currentTest.mode === 'mistakes';
 
     document.getElementById('testProgressIndicator').textContent = `${this.t('questionWord')}: ${index + 1} / ${totalQ}`;
-    document.getElementById('qNumberDisplay').textContent = `${this.t('questionWord')} № ${index + 1}`;
+    document.getElementById('qNumberDisplay').textContent = `${this.t('questionWord')} ${index + 1}/${totalQ}`;
 
     const isBookmarked = this.currentTest.bookmarks.has(index);
     const bookmarkBtn = document.getElementById('bookmarkBtn');
@@ -1522,24 +1611,70 @@ const app = {
     optionsList.innerHTML = '';
     const selectedOpt = this.currentTest.userAnswers[index];
     const currentOptions = langData.options || q.options;
+    const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
 
     currentOptions.forEach((optText, optIdx) => {
       const isSelected = selectedOpt === optIdx;
       const optEl = document.createElement('div');
-      optEl.className = `option-item ${isSelected ? 'selected' : ''}`;
+      let optClasses = 'option-item';
+
+      if (showInstant && selectedOpt !== undefined && correctIndex !== undefined) {
+        if (optIdx === correctIndex) {
+          optClasses += ' instant-correct';
+        } else if (isSelected) {
+          optClasses += ' instant-wrong';
+        }
+      } else if (isSelected) {
+        optClasses += ' selected';
+      }
+
+      optEl.className = optClasses;
       optEl.onclick = () => this.selectOption(optIdx);
 
+      const letterLabel = letters[optIdx] ? `${letters[optIdx]}.` : `${optIdx + 1}.`;
+
       optEl.innerHTML = `
-        <div class="opt-index">${optIdx + 1}</div>
+        <div class="opt-index">${letterLabel}</div>
         <div class="opt-text">${optText}</div>
       `;
       optionsList.appendChild(optEl);
     });
 
+    // Instant Explanation Box (shown right below options when answered in instant mode)
+    const expBox = document.getElementById('qInstantExplanationBox');
+    const expTitle = document.getElementById('qInstantExpTitle');
+    const expText = document.getElementById('qInstantExpText');
+    const expNextLbl = document.getElementById('lblInstantNextBtn');
+
+    if (expBox) {
+      if (showInstant && selectedOpt !== undefined) {
+        const explanationStr = langData.explanation || q.explanation || (q.kk && q.kk.explanation) || '';
+        const titleByLang = this.questionLang === 'ru' ? 'Объяснение' : (this.questionLang === 'en' ? 'Explanation' : 'Түсіндірме');
+        const nextBtnByLang = index < totalQ - 1
+          ? (this.questionLang === 'ru' ? 'Следующий вопрос' : (this.questionLang === 'en' ? 'Next question' : 'Келесі сұрақ'))
+          : (this.questionLang === 'ru' ? 'Завершить тест' : (this.questionLang === 'en' ? 'Finish test' : 'Тестті аяқтау'));
+
+        if (expTitle) expTitle.textContent = titleByLang;
+        if (expText) expText.textContent = explanationStr;
+        if (expNextLbl) expNextLbl.textContent = nextBtnByLang;
+        expBox.classList.remove('hidden');
+      } else {
+        expBox.classList.add('hidden');
+      }
+    }
+
     const ansStatus = document.getElementById('qAnswerStatus');
     if (selectedOpt !== undefined) {
-      ansStatus.textContent = `${this.t('answered')} (${selectedOpt + 1})`;
-      ansStatus.style.color = '#059669';
+      if (showInstant && correctIndex !== undefined) {
+        const isRight = selectedOpt === correctIndex;
+        ansStatus.textContent = isRight
+          ? (this.questionLang === 'ru' ? `✓ Правильно (${letters[selectedOpt] || selectedOpt + 1})` : `✓ Дұрыс жауап (${letters[selectedOpt] || selectedOpt + 1})`)
+          : (this.questionLang === 'ru' ? `✗ Неверно (Правильный: ${letters[correctIndex] || correctIndex + 1})` : `✗ Қате (Дұрыс жауап: ${letters[correctIndex] || correctIndex + 1})`);
+        ansStatus.style.color = isRight ? '#059669' : '#dc2626';
+      } else {
+        ansStatus.textContent = `${this.t('answered')} (${letters[selectedOpt] || selectedOpt + 1})`;
+        ansStatus.style.color = '#059669';
+      }
     } else {
       ansStatus.textContent = this.t('unanswered');
       ansStatus.style.color = '#7a7594';
@@ -1550,6 +1685,7 @@ const app = {
 
     this.updatePalette();
     this.updateLanguageButtons();
+    this.updateInstantModeButtons();
   },
 
   selectOption(optionIndex) {
@@ -1583,6 +1719,16 @@ const app = {
     if (!this.currentTest || this.currentTest.currentIndex >= totalQ - 1) return;
     this.renderQuestion(this.currentTest.currentIndex + 1);
     this.saveActiveTestState();
+  },
+
+  nextQuestionOrFinish() {
+    if (!this.currentTest) return;
+    const totalQ = this.currentTest.questions.length;
+    if (this.currentTest.currentIndex < totalQ - 1) {
+      this.nextQuestion();
+    } else {
+      this.confirmFinishTest();
+    }
   },
 
   confirmFinishTest() {
@@ -1783,6 +1929,9 @@ const app = {
       const langData = item[this.questionLang] || item.kk || item.ru || item;
       const questionText = langData.question;
       const currentOptions = langData.options || item.options;
+      const explanationText = langData.explanation || item.explanation || (item.kk && item.kk.explanation) || '';
+      const expTitle = this.questionLang === 'ru' ? 'Объяснение (ПДД РК)' : (this.questionLang === 'en' ? 'Explanation (KZ Traffic Rules)' : 'Түсіндірме (ҚР ЖЖҚ)');
+      const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
 
       const optionsHtml = currentOptions.map((optText, optIdx) => {
         const isSelected = item.userSelected === optIdx;
@@ -1798,14 +1947,23 @@ const app = {
           tagHtml = `<span class="review-opt-tag">${app.t('yourAnswer')} ✗</span>`;
         }
 
+        const letterLabel = letters[optIdx] ? `${letters[optIdx]}.` : `${optIdx + 1}`;
+
         return `
           <div class="${optClass}">
-            <span class="opt-index">${optIdx + 1}</span>
+            <span class="opt-index">${letterLabel}</span>
             <span class="opt-text">${optText}</span>
             ${tagHtml}
           </div>
         `;
       }).join('');
+
+      const explanationHtml = explanationText ? `
+        <div class="review-explanation-box">
+          <div class="review-exp-title">💡 ${expTitle}</div>
+          <div class="review-exp-text">${explanationText}</div>
+        </div>
+      ` : '';
 
       card.innerHTML = `
         <div class="review-item-header">
@@ -1819,6 +1977,7 @@ const app = {
         <div class="review-options">
           ${optionsHtml}
         </div>
+        ${explanationHtml}
       `;
 
       container.appendChild(card);
@@ -1951,19 +2110,30 @@ const app = {
       const langData = q[this.questionLang] || q.kk || q.ru || q;
       const questionText = langData.question;
       const questionOptions = langData.options || q.options;
+      const explanationText = langData.explanation || q.explanation || (q.kk && q.kk.explanation) || '';
+      const expTitle = this.questionLang === 'ru' ? 'Объяснение (ПДД РК)' : (this.questionLang === 'en' ? 'Explanation (KZ Traffic Rules)' : 'Түсіндірме (ҚР ЖЖҚ)');
+      const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
 
       const optionsHtml = questionOptions.map((optText, optIdx) => {
         const isCorrect = optIdx === q.correct_index;
         const showCorrect = this.showCorrectAnswers && isCorrect;
+        const letterLabel = letters[optIdx] ? `${letters[optIdx]}.` : `${optIdx + 1}`;
 
         return `
           <div class="study-opt ${showCorrect ? 'is-correct' : ''}">
-            <span class="opt-index">${optIdx + 1}</span>
+            <span class="opt-index">${letterLabel}</span>
             <span class="opt-text">${optText}</span>
             ${showCorrect ? `<span class="study-correct-tag">${this.t('correctAnswer')} ✓</span>` : ''}
           </div>
         `;
       }).join('');
+
+      const explanationHtml = (this.showCorrectAnswers && explanationText) ? `
+        <div class="review-explanation-box" style="margin-top: 0.85rem;">
+          <div class="review-exp-title">💡 ${expTitle}</div>
+          <div class="review-exp-text">${explanationText}</div>
+        </div>
+      ` : '';
 
       card.innerHTML = `
         <div class="study-card-header">
@@ -1977,6 +2147,7 @@ const app = {
         <div class="study-options">
           ${optionsHtml}
         </div>
+        ${explanationHtml}
       `;
 
       container.appendChild(card);
@@ -2192,12 +2363,17 @@ const app = {
 
     const feedbackBox = document.getElementById('trainerFeedback');
     feedbackBox.classList.remove('hidden');
+    const explanationText = langData.explanation || this.trainerData.explanation || (this.trainerData.kk && this.trainerData.kk.explanation) || '';
+    const expTitle = this.questionLang === 'ru' ? 'Объяснение' : (this.questionLang === 'en' ? 'Explanation' : 'Түсіндірме');
+    const expBlock = explanationText
+      ? `<div style="margin-top:0.65rem;padding-top:0.65rem;border-top:1px solid rgba(0,0,0,0.08);font-weight:400;line-height:1.55;"><strong>💡 ${expTitle}:</strong> ${explanationText}</div>`
+      : '';
     if (isCorrect) {
       feedbackBox.className = 'trainer-feedback correct';
-      feedbackBox.innerHTML = '🎉 <strong>Дұрыс!</strong> Сіз сұрақтың дұрыс жауабын таптыңыз.';
+      feedbackBox.innerHTML = `<div>🎉 <strong>Дұрыс!</strong> Сіз сұрақтың дұрыс жауабын таптыңыз.</div>${expBlock}`;
     } else {
       feedbackBox.className = 'trainer-feedback wrong';
-      feedbackBox.innerHTML = `❌ <strong>Қате!</strong> Дұрыс жауап: <strong>№ ${correctIndex + 1}</strong> (${currentOptions[correctIndex]}).`;
+      feedbackBox.innerHTML = `<div>❌ <strong>Қате!</strong> Дұрыс жауап: <strong>№ ${correctIndex + 1}</strong> (${currentOptions[correctIndex]}).</div>${expBlock}`;
     }
   },
 

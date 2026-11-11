@@ -145,9 +145,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261109">
-  <link rel="stylesheet" href="theme.css?v=20261109">
-  <link rel="stylesheet" href="layout.css?v=20261109">
+  <link rel="stylesheet" href="style.css?v=20261111">
+  <link rel="stylesheet" href="theme.css?v=20261111">
+  <link rel="stylesheet" href="layout.css?v=20261111">
 </head>
 <body>
 
@@ -601,10 +601,13 @@
             </div>
             <p class="hero-desc">ҚР АвтоЦОН емтихан форматындағы кездейсоқ 40 сұрақтан тұратын мини-тестке дайынсыз ба?</p>
           </div>
-          <div class="hero-action">
+          <div class="hero-action" style="display:flex; flex-direction:column; gap:10px; align-items:stretch;">
             <button class="btn btn-emerald btn-lg" onclick="app.startNewTest()">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
               <span id="btnStartExamText">Жаңа тестті бастау (40 сұрақ)</span>
+            </button>
+            <button class="btn btn-lg" style="background:rgba(255,255,255,0.2); color:#ffffff; border:1px solid rgba(255,255,255,0.45); font-weight:700; display:flex; align-items:center; justify-content:center; gap:8px;" onclick="app.startNewTestWithInstant(true)">
+              <span>💡 Түсіндірмемен тест (40 сұрақ — жауабы бірден)</span>
             </button>
           </div>
         </div>
@@ -825,6 +828,9 @@
           </div>
 
           <div class="test-actions-bar">
+            <button class="btn btn-outline btn-sm" id="btnToggleInstantCheck" onclick="app.toggleInTestInstantMode()" title="Белгілеген сәтте дұрыс жауап пен түсіндірмені бірден көрсету">
+              <span id="lblToggleInstantCheck">💡 Жауапты бірден көру: ӨШІРУЛІ</span>
+            </button>
             <button class="btn btn-warning btn-sm" id="btnPauseTest" onclick="app.pauseTest()" title="Уақытты тоқтату (Пауза)">
               <span>⏸️ Үзіліс</span>
             </button>
@@ -863,6 +869,18 @@
             <!-- Options List -->
             <div class="q-options" id="qOptionsList">
               <!-- Dynamically populated options -->
+            </div>
+
+            <!-- Instant Explanation Block (shown immediately after selecting an answer when Instant Check mode is active) -->
+            <div id="qInstantExplanationBox" class="instant-explanation-box hidden">
+              <div class="instant-exp-title" id="qInstantExpTitle">Түсіндірме</div>
+              <div class="instant-exp-text" id="qInstantExpText"></div>
+              <div class="instant-exp-actions">
+                <button type="button" class="btn btn-instant-next" id="btnInstantNextQ" onclick="app.nextQuestionOrFinish()">
+                  <span>▶</span>
+                  <span id="lblInstantNextBtn">Келесі сұрақ</span>
+                </button>
+              </div>
             </div>
 
             <!-- Card Bottom Navigation -->
@@ -1377,6 +1395,18 @@
         </div>
       </div>
 
+      <div class="test-setup-group">
+        <span class="test-lang-label" id="lblAnswerRevealPicker">Жауап пен түсіндірмені көрсету режимі:</span>
+        <div class="test-time-btns">
+          <button class="test-time-btn active" id="btnInstantModeOff" onclick="app.setInstantMode(false)" title="Нағыз емтихан: жауаптар мен түсіндірме тест соңында шығады">
+            <span>🎓 Тест соңында (Нағыз емтихан)</span>
+          </button>
+          <button class="test-time-btn" id="btnInstantModeOn" onclick="app.setInstantMode(true)" title="Белгілеген сәтте жауабын және ҚР ЖЖҚ түсіндірмесін бірден көрсету">
+            <span>💡 Әр сұрақтан кейін бірден (Түсіндірмемен)</span>
+          </button>
+        </div>
+      </div>
+
       <button class="btn btn-emerald btn-lg btn-block" id="btnTestSetupBegin" onclick="app.confirmStartTest()">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
         <span id="btnTestSetupBeginText">Тестті бастау</span>
@@ -1707,6 +1737,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261109"></script>
+  <script src="app.js?v=20261111"></script>
 </body>
 </html>

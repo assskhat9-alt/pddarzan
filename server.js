@@ -84,7 +84,7 @@ function getQuestionImageUrl(qId) {
   }
 }
 
-// Question payload for a running test (never includes the correct answer)
+// Question payload for a running test
 function toTestQuestion(q, idx, lang) {
   const langData = q[lang] || q.kk || q.ru;
   const imageUrl = getQuestionImageUrl(q.id);
@@ -94,6 +94,8 @@ function toTestQuestion(q, idx, lang) {
     number: q.number,
     question: langData.question,
     options: langData.options,
+    explanation: langData.explanation || '',
+    correctIndex: q.correct_index,
     kk: q.kk,
     ru: q.ru,
     en: q.en,
@@ -662,6 +664,7 @@ app.post('/api/test/demo-submit', async (req, res) => {
         number: q.number,
         question: langData.question,
         options: langData.options,
+        explanation: langData.explanation || '',
         kk: q.kk,
         ru: q.ru,
         en: q.en,
@@ -767,6 +770,7 @@ app.post('/api/test/submit', requireAuth, requireAccess, async (req, res) => {
         number: q.number,
         question: langData.question,
         options: langData.options,
+        explanation: langData.explanation || '',
         kk: q.kk,
         ru: q.ru,
         en: q.en,
@@ -836,6 +840,19 @@ app.get('/api/history/:id', requireAuth, async (req, res) => {
     const attempt = await db.getTestAttemptById(req.params.id, req.user.userId);
     if (!attempt) {
       return res.status(404).json({ error: 'Нәтиже табылмады' });
+    }
+    if (Array.isArray(attempt.answers)) {
+      attempt.answers = attempt.answers.map(a => {
+        const q = questionMap.get(a.questionId || a.id);
+        if (!q) return a;
+        return {
+          ...a,
+          explanation: (q.kk && q.kk.explanation) || '',
+          kk: q.kk,
+          ru: q.ru,
+          en: q.en
+        };
+      });
     }
     res.json(attempt);
   } catch (err) {
