@@ -1603,6 +1603,28 @@ const app = {
     return !!(this.sceneIds && qId && this.sceneIds.has(+qId));
   },
 
+  // A 3D slot for card lists (study, review): it takes the picture's place and mounts the player only
+  // while on screen, so a page of 20-40 cards never holds more than a few WebGL contexts.
+  sceneSlotHtml(qId, answered) {
+    return `<div class="q-scene-box lazy-scene" data-scene-q="${+qId}" data-ans="${answered ? 1 : 0}"></div>`;
+  },
+
+  mountLazyScenes(container) {
+    if (!container) return;
+    if (!this.sceneObserver) {
+      this.sceneObserver = new IntersectionObserver((entries) => {
+        entries.forEach(({ target: box, isIntersecting }) => {
+          if (isIntersecting && !box.firstChild) {
+            box.innerHTML = `<iframe src="/scenes/embed.html?q=${+box.dataset.sceneQ}" title="3D видео-сұрақ" allow="fullscreen"></iframe>`;
+          } else if (!isIntersecting && box.firstChild) {
+            box.innerHTML = '';
+          }
+        });
+      }, { rootMargin: '150px 0px' });
+    }
+    container.querySelectorAll('.lazy-scene').forEach(box => this.sceneObserver.observe(box));
+  },
+
   // Shows the 3D video question in place of the picture when one exists. Returns true if shown.
   showScene(boxId, imgBoxId, qId, answered) {
     const box = document.getElementById(boxId);
@@ -1971,6 +1993,10 @@ const app = {
     const container = document.getElementById('reviewQuestionsList');
     container.innerHTML = '';
 
+    if (!this.sceneIds && this.sceneIdsPromise) {
+      this.sceneIdsPromise.then(() => { if (this.sceneIds) this.renderReviewList(); });
+    }
+
     let items = this.lastResult.answers;
     if (this.reviewFilter === 'wrong') {
       items = items.filter(a => !a.isCorrect);
@@ -1988,7 +2014,10 @@ const app = {
       card.className = `review-item ${item.isCorrect ? 'is-correct' : 'is-wrong'}`;
 
       let imgHtml = '';
-      if (item.hasImage && item.imageUrl) {
+      const sceneQ = item.questionId || item.id;
+      if (this.hasScene(sceneQ)) {
+        imgHtml = this.sceneSlotHtml(sceneQ, true);
+      } else if (item.hasImage && item.imageUrl) {
         imgHtml = `<img src="${item.imageUrl}" class="review-img" onclick="app.openImageModal(this.src)" alt="Жол ситуациясы">`;
       }
 
@@ -2048,6 +2077,7 @@ const app = {
 
       container.appendChild(card);
     });
+    this.mountLazyScenes(container);
   },
 
   async viewPastAttempt(attemptId) {
@@ -2153,6 +2183,9 @@ const app = {
   renderStudyCards(items) {
     const container = document.getElementById('studyCardsContainer');
     container.innerHTML = '';
+    if (!this.sceneIds && this.sceneIdsPromise) {
+      this.sceneIdsPromise.then(() => { if (this.sceneIds) this.renderStudyCards(items); });
+    }
 
     if (!items || items.length === 0) {
       container.innerHTML = '<div class="text-center py-4 text-muted">Сұрақтар табылмады.</div>';
@@ -2164,16 +2197,15 @@ const app = {
       card.className = 'study-card';
 
       let imgHtml = '';
-      if (q.hasImage && q.imageUrl) {
+      if (this.hasScene(q.id)) {
+        imgHtml = this.sceneSlotHtml(q.id, this.showCorrectAnswers);
+      } else if (q.hasImage && q.imageUrl) {
         imgHtml = `
           <div class="q-image-box" style="margin-bottom: 1rem; max-width: 420px;" onclick="app.openImageModal('${q.imageUrl}')">
             <img src="${q.imageUrl}" alt="Жол ситуациясы">
             <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
           </div>
         `;
-      }
-      if (this.hasScene(q.id)) {
-        imgHtml += `<button type="button" class="btn btn-secondary" style="margin:-0.5rem 0 1rem;" onclick="app.openTrainerForQuestion(${+q.id})">▶ 3D видео-сұрақ</button>`;
       }
 
       const langData = q[this.questionLang] || q.kk || q.ru || q;
@@ -2221,6 +2253,7 @@ const app = {
 
       container.appendChild(card);
     });
+    this.mountLazyScenes(container);
   },
 
   renderStudyPagination(totalPages, currentPage) {

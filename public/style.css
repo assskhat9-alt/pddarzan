@@ -3087,3 +3087,10 @@ body {
 
 
 
+
+/* 3D scene in study / review cards (takes the picture's place) */
+.study-card .q-scene-box,
+.review-item .q-scene-box {
+  max-width: 560px;
+  margin: 0 0 1rem;
+}
