@@ -403,6 +403,32 @@ export function driveScene(cfg) {
         for (let i = 0; i < 90; i++) rock(side * (4.4 + rnd() * 3.5), rnd() * 3.2, pr.z0 + 8 + rnd() * (pr.z1 - pr.z0 - 16), 0.8 + rnd() * 1.3);
         continue;
       }
+      if (pr.type === 'playground') {                // children's playground { x, z, rotY }: towers with roofs, slides, swings, fence
+        const g = new THREE.Group();
+        g.position.set(pr.x, 0, pr.z); g.rotation.y = pr.rotY || 0; g.scale.setScalar(pr.scale || 1); scene.add(g);
+        const box = (w, h, d, c, x, y, z, rx = 0) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat.std(c, 0.6)); m.position.set(x, y, z); m.rotation.x = rx; m.castShadow = true; g.add(m); return m; };
+        const post = (x, z, h, c) => box(0.12, h, 0.12, c, x, h / 2, z);
+        const base = new THREE.Mesh(new THREE.PlaneGeometry(18, 11), mat.std(0x9c5a4a, 0.95));
+        base.rotation.x = -Math.PI / 2; base.position.y = 0.04; base.receiveShadow = true; g.add(base);
+        const tower = (x, z, roof) => {
+          for (const dx of [-0.8, 0.8]) for (const dz of [-0.8, 0.8]) post(x + dx, z + dz, 3.1, 0x2f7fd0);
+          box(1.8, 0.12, 1.8, 0xd9a441, x, 1.4, z);
+          for (const s of [-1, 1]) box(1.8, 0.5, 0.06, 0xe23b2e, x, 1.75, z + s * 0.88);
+          const r = new THREE.Mesh(new THREE.ConeGeometry(1.5, 1.3, 4), mat.std(roof, 0.55));
+          r.position.set(x, 3.75, z); r.rotation.y = Math.PI / 4; r.castShadow = true; g.add(r);
+        };
+        tower(-4.5, 0, 0xe23b2e); tower(1.5, -1.2, 0xf2c200); tower(6, 0.5, 0xe23b2e);
+        box(1.0, 0.1, 3.6, 0xf2c200, -4.5, 0.75, 2.6, 0.42);   // slides
+        box(1.0, 0.1, 3.6, 0xf2c200, 6, 0.75, 3.1, 0.42);
+        box(4.4, 0.35, 0.6, 0x2f7fd0, -1.5, 1.45, -0.6);       // bridge between towers
+        for (const x of [-7.4, -5.6]) { post(x, -3.6, 2.4, 0xe23b2e); }   // swings
+        box(2.1, 0.12, 0.12, 0xe23b2e, -6.5, 2.4, -3.6);
+        box(0.5, 0.06, 0.25, 0x333333, -6.5, 0.55, -3.6);
+        box(2.6, 0.3, 2.6, 0xe9d8a6, 3.5, 0.15, -3.8);         // sandbox
+        for (const s of [-1, 1]) box(18, 0.5, 0.05, 0x3f8f3a, 0, 0.25, s * 5.5);   // low fence
+        for (const s of [-1, 1]) box(0.05, 0.5, 11, 0x3f8f3a, s * 9, 0.25, 0);
+        continue;
+      }
       if (pr.type === 'gas') {                       // filling station beside the road: paved yard, canopy, pumps { x, z, side }
         const s = pr.side || 1;
         const yard = new THREE.Mesh(new THREE.PlaneGeometry(14, 22), mat.std(0x55585e, 0.95));

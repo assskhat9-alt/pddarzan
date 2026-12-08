@@ -26,7 +26,7 @@ function flat(w, d, material, x, z, y = 0.03) {
 export function addJunction(scene, {
   main = { lanes: 1, laneW: 3.5, center: 'dashed' },
   cross = { lanes: 1, laneW: 3.5, center: 'dashed' },
-  zebra = true, tram = false, crossTram = false, extent = 320, sidewalk = 5, buildings = true, trees = true, lamps = true, sidewalks = true, stopLines = true, mainSurface = 'asphalt', noRight = false, seed = 3
+  zebra = true, tram = false, crossTram = false, extent = 320, sidewalk = 5, buildings = true, trees = true, lamps = true, sidewalks = true, stopLines = true, mainSurface = 'asphalt', noRight = false, noAhead = false, seed = 3
 } = {}) {
   const WM = main.lanes * main.laneW, WC = cross.lanes * cross.laneW;
   const group = new THREE.Group();
@@ -43,6 +43,9 @@ export function addJunction(scene, {
     const dm = new THREE.MeshStandardMaterial({ map: t, color: 0xb59a76, roughness: 1 });
     group.add(flat(WM * 2 + 0.6, extent - WC - 0.3, dm, 0, (extent + WC + 0.3) / 2, 0.02));
     group.add(flat(WM * 2 + 0.6, WC * 2 + 0.6, asph(WM * 2, WC * 2), 0, 0, 0.021));
+  } else if (noAhead) {                        // T-junction: the main road ends at the side street
+    const L = extent + WC + 0.3;
+    group.add(flat(WM * 2 + 0.6, L, asph(WM * 2, L), 0, (extent - WC - 0.3) / 2, 0.02));
   } else group.add(flat(WM * 2 + 0.6, extent * 2, asph(WM * 2, extent * 2), 0, 0, 0.02));
   for (const s of noRight ? [-1] : [-1, 1]) group.add(flat(extent - WM - 0.3, WC * 2 + 0.6, asph(extent, WC * 2), s * (WM + 0.3 + (extent - WM - 0.3) / 2), 0, 0.02));
 
@@ -63,6 +66,7 @@ export function addJunction(scene, {
   const armMarkings = (axis, R, W) => {
     for (const sign of [-1, 1]) {
       if (noRight && axis === 'x' && sign === 1) continue;     // T-junction: no right arm
+      if (noAhead && axis === 'z' && sign === -1) continue;    // T-junction: no arm ahead
       // centre line
       if (R.center === 'double') { lineAlong(axis, sign, -0.12, armStart, extent); lineAlong(axis, sign, 0.12, armStart, extent); }
       else if (R.center === 'solid') lineAlong(axis, sign, 0, armStart, extent);
@@ -138,7 +142,13 @@ export function addJunction(scene, {
   pav.repeat.set(1 / 2.2, 1 / 2.2);
   const pavMat = new THREE.MeshStandardMaterial({ map: pav, roughness: 0.95 });
   if (sidewalks && noRight) addSidewalk(group, { x0: WM + 0.3, x1: WM + 0.3 + SW, zFrom: extent, zTo: -extent, kerbSide: 'left' });
-  if (sidewalks) for (const sx of noRight ? [-1] : [-1, 1]) for (const sz of [-1, 1]) {
+  if (sidewalks && noAhead) {                   // one straight sidewalk along the far side of the side street
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(extent * 2, H, SW), pavMat);
+    slab.position.set(0, H / 2, -(WC + 0.3 + SW / 2));
+    slab.receiveShadow = true;
+    group.add(slab);
+  }
+  if (sidewalks) for (const sx of noRight ? [-1] : [-1, 1]) for (const sz of noAhead ? [1] : [-1, 1]) {
     const pts = [];
     const P = (x, z) => pts.push(new THREE.Vector2(sx * x, -sz * z));   // shape y = −world z
     P(WM + 0.3, extent);
@@ -174,7 +184,7 @@ export function addJunction(scene, {
       scene.add(g);
     }
   }
-  if (lamps) for (let z = edgeC + 12; z < extent; z += 30) for (const sz of [-1, 1]) for (const sx of [-1, 1]) {
+  if (lamps) for (let z = edgeC + 12; z < extent; z += 30) for (const sz of noAhead ? [1] : [-1, 1]) for (const sx of [-1, 1]) {
     const l = makeStreetLamp({ dir: -sx });
     l.position.set(sx * (WM + 0.9), H, sz * z);
     group.add(l);

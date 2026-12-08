@@ -75,17 +75,41 @@ const DRAW = {
     return 'square';
   },
   // 1.23 Children (warning)
-  '5.38': (g) => {                        // Residential zone
+  '5.38': (g) => {                        // Residential zone: car + block of flats on top, adult + child with a ball below
     g.fillStyle = BLUE; g.fillRect(70, 8, 372, 496);
-    g.fillStyle = WHITE; g.fillRect(84, 22, 344, 468);
-    g.fillStyle = BLUE; g.fillRect(96, 34, 320, 444);
+    g.fillStyle = WHITE; g.fillRect(82, 20, 348, 472);
+    g.fillStyle = BLUE; g.fillRect(94, 32, 324, 448);
     g.fillStyle = WHITE;
-    g.fillRect(130, 80, 130, 120); g.beginPath(); g.moveTo(120, 84); g.lineTo(195, 40); g.lineTo(270, 84); g.fill();  // house
-    g.beginPath(); g.arc(320, 270, 22, 0, Math.PI * 2); g.fill();                                                    // child
-    g.fillRect(308, 296, 24, 80);
-    g.beginPath(); g.arc(170, 300, 26, 0, Math.PI * 2); g.fill();                                                    // adult
-    g.fillRect(155, 330, 30, 110);
-    g.beginPath(); g.arc(370, 420, 22, 0, Math.PI * 2); g.fill();                                                    // ball
+    // car (top left)
+    g.beginPath(); g.moveTo(112, 170); g.lineTo(112, 140); g.lineTo(134, 136); g.lineTo(152, 104); g.lineTo(212, 104);
+    g.lineTo(232, 136); g.lineTo(250, 140); g.lineTo(250, 170); g.closePath(); g.fill();
+    g.fillStyle = BLUE; g.fillRect(158, 112, 22, 22); g.fillRect(186, 112, 22, 22);
+    g.beginPath(); g.arc(140, 172, 14, 0, Math.PI * 2); g.arc(222, 172, 14, 0, Math.PI * 2); g.fill();
+    g.fillStyle = WHITE; g.beginPath(); g.arc(140, 172, 9, 0, Math.PI * 2); g.fill(); g.beginPath(); g.arc(222, 172, 9, 0, Math.PI * 2); g.fill();
+    // block of flats (top right): white tower with a grid of blue windows
+    g.fillStyle = WHITE; g.fillRect(286, 52, 110, 152);
+    g.fillStyle = BLUE;
+    for (let r = 0; r < 5; r++) for (let c = 0; c < 3; c++) g.fillRect(298 + c * 34, 62 + r * 28, 20, 18);
+    g.fillStyle = WHITE;
+    // ground line
+    g.fillRect(104, 214, 304, 8);
+    // walking adult (bottom left)
+    g.beginPath(); g.arc(172, 262, 20, 0, Math.PI * 2); g.fill();
+    g.lineCap = 'round'; g.strokeStyle = WHITE;
+    const limb = (w, pts) => { g.lineWidth = w; g.beginPath(); g.moveTo(pts[0], pts[1]); for (let n = 2; n < pts.length; n += 2) g.lineTo(pts[n], pts[n + 1]); g.stroke(); };
+    limb(30, [168, 292, 160, 372]);                  // body
+    limb(16, [166, 302, 134, 344, 128, 372]);        // back arm
+    limb(16, [170, 302, 200, 338, 214, 360]);        // front arm
+    limb(20, [160, 370, 130, 420, 116, 456]);        // back leg
+    limb(20, [162, 370, 190, 414, 206, 456]);        // front leg
+    // child kicking a ball (bottom right)
+    g.beginPath(); g.arc(330, 300, 16, 0, Math.PI * 2); g.fill();
+    limb(24, [326, 324, 318, 384]);
+    limb(12, [322, 332, 296, 360]);
+    limb(12, [326, 332, 354, 352]);
+    limb(15, [316, 382, 298, 424, 292, 456]);
+    limb(15, [320, 382, 348, 410, 372, 412]);
+    g.beginPath(); g.arc(392, 440, 16, 0, Math.PI * 2); g.fill();   // ball
     return 'rect';
   },
   // 5.8.1 Lane directions (3 lanes: left-turn+U, straight, straight)
