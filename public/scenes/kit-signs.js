@@ -18,6 +18,25 @@ function arrow(g, x, y, len, dir, w = 22, color = BLACK, head = 46) {
   g.restore();
 }
 
+// 7.13 "main road direction" plate: thin lines = the whole junction, thick = the main road through it.
+// arms: 'up' | 'down' | 'left' | 'right' (down = our approach). Lines are bold so the plate reads from afar.
+function plate713(g, a, b) {
+  g.fillStyle = WHITE; g.fillRect(8, 100, 496, 312);
+  g.strokeStyle = BLACK; g.lineWidth = 10; g.strokeRect(15, 107, 482, 298);
+  const cx = 256, cy = 256, thin = 24, thick = 58, T = 116, L = 198;
+  g.fillStyle = BLACK;
+  g.fillRect(cx - thin / 2, cy - T, thin, 2 * T);    // thin cross: the junction
+  g.fillRect(cx - L, cy - thin / 2, 2 * L, thin);
+  const arm = (d) => {
+    if (d === 'down') g.fillRect(cx - thick / 2, cy - thick / 2, thick, T + thick / 2);
+    if (d === 'up') g.fillRect(cx - thick / 2, cy - T, thick, T + thick / 2);
+    if (d === 'left') g.fillRect(cx - L, cy - thick / 2, L + thick / 2, thick);
+    if (d === 'right') g.fillRect(cx - thick / 2, cy - thick / 2, L + thick / 2, thick);
+  };
+  arm(a); arm(b);
+  return 'rect';
+}
+
 // drawing functions on a 512×512 canvas; return shape: 'circle' | 'diamond' | 'triangle' | 'square' | 'rect' | 'invtriangle'
 const DRAW = {
   // 2.1 Main road
@@ -88,14 +107,7 @@ const DRAW = {
   },
   // 7.13 Main road direction plate (main road turns left)
   '7.13-left': (g) => {
-    g.fillStyle = WHITE; g.fillRect(8, 108, 496, 296);
-    g.strokeStyle = BLACK; g.lineWidth = 8; g.strokeRect(14, 114, 484, 284);
-    g.fillStyle = BLACK;
-    g.fillRect(250, 140, 14, 240);                     // secondary straight line (thin)
-    g.fillRect(140, 250, 250, 14);
-    g.fillRect(240, 250, 30, 140);                     // main road: from bottom ...
-    g.fillRect(120, 236, 150, 30);                     // ... turning left
-    return 'rect';
+    return plate713(g, 'down', 'left');
   },
   // 3.24 Speed limit — '3.24-70' etc.
   '3.24': (g, v = '60') => {
@@ -311,30 +323,15 @@ const DRAW = {
   },
   // 7.13 Main road direction plate (main road from us turns right)
   '7.13-right': (g) => {
-    g.fillStyle = WHITE; g.fillRect(8, 108, 496, 296);
-    g.strokeStyle = BLACK; g.lineWidth = 8; g.strokeRect(14, 114, 484, 284);
-    g.fillStyle = BLACK;
-    g.fillRect(250, 140, 14, 240); g.fillRect(122, 250, 250, 14);
-    g.fillRect(242, 250, 30, 140); g.fillRect(242, 236, 150, 30);
-    return 'rect';
+    return plate713(g, 'down', 'right');
   },
   // 7.13 main road goes from the left to the right, we come from below (secondary): main = left + right... variant: main road from left turning towards us
   '7.13-left-up': (g) => {
-    g.fillStyle = WHITE; g.fillRect(8, 108, 496, 296);
-    g.strokeStyle = BLACK; g.lineWidth = 8; g.strokeRect(14, 114, 484, 284);
-    g.fillStyle = BLACK;
-    g.fillRect(250, 140, 14, 240); g.fillRect(122, 250, 250, 14);
-    g.fillRect(242, 250, 30, 140); g.fillRect(120, 236, 150, 30);
-    return 'rect';
+    return plate713(g, 'down', 'left');
   },
   // 7.13 main road runs from the oncoming side (top) to the right; we are on the secondary road
   '7.13-up-right': (g) => {
-    g.fillStyle = WHITE; g.fillRect(8, 108, 496, 296);
-    g.strokeStyle = BLACK; g.lineWidth = 8; g.strokeRect(14, 114, 484, 284);
-    g.fillStyle = BLACK;
-    g.fillRect(250, 140, 14, 240); g.fillRect(122, 250, 250, 14);
-    g.fillRect(242, 140, 30, 126); g.fillRect(242, 236, 150, 30);
-    return 'rect';
+    return plate713(g, 'up', 'right');
   },
   // plate: road with a contraflow bus lane (bus arrow down on the left, our arrow up)
   'buslane': (g) => {
@@ -734,9 +731,22 @@ const DRAW = {
   },
   // plain text plate, e.g. '70 м'
   'text': (g, s = '') => {
-    g.fillStyle = WHITE; g.fillRect(96, 176, 320, 160);
-    g.strokeStyle = BLACK; g.lineWidth = 10; g.strokeRect(104, 184, 304, 144);
-    g.fillStyle = BLACK; g.font = '800 96px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, 256, 262);
+    // plate width follows the text (never wider than the sign), font shrinks to fit
+    let fs = 110;
+    g.font = `800 ${fs}px Arial`;
+    const tw = s === '↔' ? 230 : g.measureText(s).width;
+    if (tw > 420) { fs = Math.floor(fs * 420 / tw); g.font = `800 ${fs}px Arial`; }
+    const w = Math.max(250, Math.min(496, Math.min(tw, 420) + 76));
+    const x0 = 256 - w / 2;
+    g.fillStyle = WHITE; g.fillRect(x0, 172, w, 168);
+    g.strokeStyle = BLACK; g.lineWidth = 10; g.strokeRect(x0 + 8, 180, w - 16, 152);
+    g.fillStyle = BLACK;
+    if (s === '↔') {                                   // drawn arrows: the glyph is too thin to read
+      arrow(g, 196, 256, 140, 'left', 22, BLACK, 50);
+      arrow(g, 316, 256, 140, 'right', 22, BLACK, 50);
+    } else {
+      g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, 256, 262);
+    }
     return 'rect';
   },
   // 5.15.x reversible lane indicator over the road (blue with up/down arrow)
@@ -786,11 +796,11 @@ export function makeSign(code, { arg, plates = [], size = 0.75, poleH = 2.3, ove
   const g = new THREE.Group();
   const grey = mat.std(0x9aa0a6, 0.45, 0.6);
   const all = [{ code, arg }, ...plates.map(p => (typeof p === 'string' ? { code: p } : p))];
-  let y = poleH + size * 0.5 + (all.length - 1) * size * 0.62;
-  const top = y + size * 0.5;
+  let y = poleH + size * 0.5 + (all.length - 1) * size * 0.62 + (all.length > 1 ? size * 0.12 : 0);
+  const top = y + size * 0.42;
   if (!overhead) {
     const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, top, 8), grey);
-    pole.position.y = top / 2;
+    pole.position.set(0, top / 2, -0.06);            // behind the sign faces (they sit at z 0.02-0.03), never through them
     pole.castShadow = true;
     g.add(pole);
   }
@@ -806,7 +816,7 @@ export function makeSign(code, { arg, plates = [], size = 0.75, poleH = 2.3, ove
     back.rotation.y = Math.PI;
     back.position.set(0, y, 0.02);
     g.add(back);
-    y -= size * (isPlate ? 0.62 : 0.68);
+    y -= size * (isPlate ? 0.62 : 0.74);
     front.castShadow = true;
   }
   return g;
