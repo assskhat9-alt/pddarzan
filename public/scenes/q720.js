@@ -6,7 +6,7 @@ export const build = driveScene({
   duration: 7, answerDuration: 7,
   signs: [{ code: '5.2', x: 10.2, z: -42, size: 2.4 }],
   arrows: [{ path: [[5.6, -27], [5.6, -14]], color: 'yellow' }],
-  me: { path: [[1.6, 170], [1.6, -900]], intro: [[0, 0], [7, 150]], answer: [[0, 150], [7, 270]] },
+  me: { path: [[1.6, 170], [1.6, -900]], intro: [[0, 0], [7, 172]], answer: [[0, 172], [7, 270]] },
   actors: [
     { kind: 'car', color: 0xd62828, path: [[5.6, 0], [5.6, -400]], intro: [[0, 30]], answer: [[0, 30], [1.5, 29.6], [3, 28.8], [3.5, 28.8]], blink: 'hazard' },
     { kind: 'suv', color: 0xd62828, lights: true, path: [[-5.6, -400], [-5.6, 400]], intro: [[0, 240], [7, 370]], answer: [[0, 370], [7, 510]] },

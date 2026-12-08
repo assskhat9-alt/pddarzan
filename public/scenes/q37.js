@@ -11,6 +11,6 @@ export const build = driveScene({
     { x: 9.4, z: 16, rotY: -Math.PI / 2, look: { top: 0xe07a5f, h: 1.62 } },
     { x: 9.0, z: 14, rotY: -Math.PI / 2, look: { top: 0x81b29a } }
   ],
-  me: { path: [[4.9, 110], [4.9, -400]], intro: [[0, 0], [7, 70]], answer: [[0, 70], [7, 120]] },
+  me: { path: [[4.9, 110], [4.9, -400]], intro: [[0, 0], [7, 77.6]], answer: [[0, 77.6], [7, 120]] },
   badges: [{ ok: false, pos: [7.2, 3.8, 18], from: 0.4, to: 3.5, size: 1.3 }]
 });

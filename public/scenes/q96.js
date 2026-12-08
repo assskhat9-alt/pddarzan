@@ -9,7 +9,7 @@ export const build = driveScene({
   peds: [{ x: 5.4, z: -27, rotY: 0.4, look: { top: 0x111111, bottom: 0x2b2b30 } }],
   me: {
     path: [[1.4, 70], [1.4, 8], [3.5, -10], [3.9, -18], [3.9, -24]],
-    intro: [[0, 0], [7, 58]], answer: [[0, 58], [2.5, 72], [4.5, 76.5], [8, 76.6]],
+    intro: [[0, 0], [7, 69]], answer: [[0, 69], [2.5, 72], [4.5, 76.5], [8, 76.6]],
     blink: { intro: [[4.5, 'right']], answer: [[0, 'right'], [5, null]] }
   },
   badges: [{ ok: true, pos: [4.2, 2.8, -26], from: 4.6, size: 1.1 }]

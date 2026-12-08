@@ -6,7 +6,7 @@ export const build = driveScene({
   world: { type: 'multilane', lanes: ['up', 'up', 'median', 'down', 'down'], laneW: 3.75, seed: 59 },
   duration: 7, answerDuration: 7,
   gantries: [{ z: -20, x0: 0, x1: 9.5, items: [{ x: 5.6, code: '5.1', size: 2.6 }] }],
-  me: { path: [[5.3, 120], [5.3, -900]], intro: [[0, 0], [7, 116]], answer: [[0, 116], [3, 138], [7, 160]] },
+  me: { path: [[5.3, 120], [5.3, -900]], intro: [[0, 0], [7, 126]], answer: [[0, 126], [3, 138], [7, 160]] },
   actors: [
     { kind: 'coach', color: 0xeef1f4, path: [[8.7, -10], [8.7, -900]], intro: [[0, 0]], answer: [[0, 0]], blink: 'right' },
     { kind: 'car', color: 0xd62828, path: [[8.4, -40], [8.4, -900]], intro: [[0, 0]], answer: [[0, 0]], blink: 'right' }

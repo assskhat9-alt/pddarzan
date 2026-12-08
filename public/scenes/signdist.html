@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Sign distance check</title>
+<meta name="robots" content="noindex">
+<style>body{font:13px monospace;background:#111;color:#ddd;margin:12px}iframe{width:160px;height:90px;border:0;position:fixed;right:0;bottom:0;opacity:.2}</style></head>
+<body><h3>Key sign at the end of the question clip</h3><pre id="out"></pre><div id="frames"></div>
+<script>
+// For each scene (pilot.html?q=ID&debug): the signs facing us during the question clip; the "key" sign is the one
+// that gets biggest on screen. Reports its distance from the driver's eye at the END of the question clip and,
+// when it is farther than ~11 m, how far along our path the clip could end instead (target 9 m) without the
+// car's front crossing the stop line, without turning away and with the sign still well inside the picture.
+// Marat (2026-12-08): the sign must be close at that moment, like in the exam picture.
+// ?q=1,2,3 (or ?all=1 for every scene in list.json) &v= to restart; results in window.__sd.rows.
+const P = new URLSearchParams(location.search);
+const out = document.getElementById('out');
+window.__sd = { done: false, rows: [] };
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+const FRONT = 2.4, TARGET = 9, FAR = 11;
+async function measure(f, id) {
+  const stamp = 'sd=' + Date.now() + Math.random().toString(36).slice(2, 6); f.src = 'pilot.html?q=' + id + '&debug&' + stamp;
+  let w;
+  for (let i = 0; i < 100; i++) { await sleep(150); w = f.contentWindow; try { if (w && w.location.search.includes(stamp) && w.__pdd && w.__pdd.sc) break; } catch (e) {} }
+  if (!w || !w.__pdd || !w.location.search.includes(stamp)) return { id, err: 'not loaded' };
+  const { scene, driver, sc, THREE } = w.__pdd;
+  if (sc.camera) return { id, third: true };
+  const cam = w.__pdd.cam();
+  const faces = []; scene.traverse(o => { if (o.isMesh && o.userData.signFace) faces.push(o); });
+  if (!faces.length) return { id, signs: 0 };
+  const upd = () => { scene.updateMatrixWorld(true); cam.updateMatrixWorld(true); };
+  const view = (o) => {
+    const box = new THREE.Box3().setFromObject(o), c = box.getCenter(new THREE.Vector3());
+    const camP = cam.getWorldPosition(new THREE.Vector3());
+    const nrm = o.getWorldDirection(new THREE.Vector3());
+    if (nrm.dot(camP.clone().sub(c)) <= 0) return null;                 // back side: not for us
+    const p = c.clone().project(cam);
+    const d = Math.hypot(c.x - camP.x, c.z - camP.z);
+    if (p.z > 1 || p.z < -1 || Math.abs(p.x) > 1 || Math.abs(p.y) > 1) return { px: 0, d, inView: false, sx: p.x };
+    const top = new THREE.Vector3(c.x, box.max.y, c.z).project(cam), bot = new THREE.Vector3(c.x, box.min.y, c.z).project(cam);
+    return { px: Math.abs(top.y - bot.y) / 2 * 540, d, inView: true, sx: p.x, sy: p.y };
+  };
+  const best = new Map();
+  const T = sc.duration;
+  for (let t = 0; t <= T + 1e-6; t += 0.25) {
+    sc.update(t, 0.25, 'intro', t); upd();
+    for (const o of faces) { const v = view(o); if (v && v.inView) best.set(o, Math.max(best.get(o) || 0, v.px)); }
+  }
+  if (!best.size) return { id, signs: faces.length, facing: 0 };
+  const key = [...best].sort((a, b) => b[1] - a[1])[0][0];
+  sc.update(T, 0.25, 'intro', T); upd();
+  const e = view(key) || { px: 0, d: -1, inView: false };
+  const r = { id, code: key.userData.signFace, endD: +e.d.toFixed(1), endPx: Math.round(e.px), inView: e.inView, maxPx: Math.round(best.get(key)),
+    eye: [+driver.rig.position.x.toFixed(1), +driver.rig.position.z.toFixed(1)], sign: [+key.parent.position.x.toFixed(1), +key.parent.position.z.toFixed(1)] };
+  const me = sc.me;
+  if (!me || !(e.d > FAR)) return r;
+  // ---- how far could the question clip go?
+  const D = me.intro.d(T), a0 = me.path.at(D);
+  const fwd = (p) => ({ x: -Math.sin(p.yaw), z: -Math.cos(p.yaw) });
+  const front = (p) => { const f = fwd(p); return { x: p.x + f.x * FRONT, z: p.z + f.z * FRONT }; };
+  const W = sc.geo && sc.geo.W, junction = sc.geo && sc.geo.world && sc.geo.world.type === 'junction' && W && W.stopZ;
+  const f0 = fwd(a0), axis = Math.abs(f0.z) >= Math.abs(f0.x) ? 'z' : 'x';
+  const along = (p) => axis === 'z' ? p.z : p.x;
+  const side0 = Math.sign(along(front(a0)));
+  if (junction && Math.abs(along(front(a0))) < W.stopZ) { r.why = 'already past stop line'; return r; }
+  const pedPos = (sc.peds || []).filter(p => p.m).map(p => p.m.position.clone());
+  let bestD = D, why = 'max shift';
+  for (let d = D + 0.2; d <= D + 22; d += 0.2) {
+    const p = me.path.at(d), fr = front(p);
+    if (Math.abs(p.yaw - a0.yaw) > 0.12) { why = 'path turns'; break; }
+    if (junction && (Math.sign(along(fr)) !== side0 || Math.abs(along(fr)) < W.stopZ + 0.3)) { why = 'stop line'; break; }
+    if (pedPos.some(q => Math.hypot(q.x - fr.x, q.z - fr.z) < 3.5)) { why = 'pedestrian'; break; }
+    driver.rig.position.set(p.x, 0, p.z); driver.rig.rotation.y = p.yaw; upd();
+    const v = view(key);
+    if (!v || !v.inView || Math.abs(v.sx) > 0.82 || Math.abs(v.sy) > 0.8) { why = 'sign leaves view'; break; }
+    bestD = d;
+    if (v.d <= TARGET) { why = 'target'; break; }
+  }
+  const p = me.path.at(bestD); driver.rig.position.set(p.x, 0, p.z); driver.rig.rotation.y = p.yaw; upd();
+  const v = view(key);
+  Object.assign(r, { D: +D.toFixed(2), newD: +bestD.toFixed(1), newEnd: v ? +v.d.toFixed(1) : null, newPx: v ? Math.round(v.px) : null, why });
+  return r;
+}
+(async () => {
+  let ids = (P.get('q') || '').split(',').filter(Boolean);
+  if (P.get('all')) ids = (await (await fetch('list.json?x=' + Date.now())).json()).map(String);
+  const KEY = 'sd:' + location.search, saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+  window.__sd.rows.push(...saved); out.textContent = saved.map(r => JSON.stringify(r)).join(String.fromCharCode(10)) + (saved.length ? String.fromCharCode(10) : '');
+  const doneIds = new Set(saved.map(r => r.id));
+  const N = +(P.get('par') || 4), queue = ids.filter(id => !doneIds.has(id));
+  const res = {};
+  await Promise.all(Array.from({ length: N }, async () => {
+    const f = document.createElement('iframe'); document.getElementById('frames').appendChild(f);
+    while (queue.length) {
+      const id = queue.shift();
+      let r; try { r = await measure(f, id); } catch (e) { r = { id, err: e.message.slice(0, 60) }; }
+      window.__sd.rows.push(r); localStorage.setItem(KEY, JSON.stringify(window.__sd.rows));
+      out.textContent += JSON.stringify(r) + '\n';
+    }
+  }));
+  window.__sd.done = true; out.textContent += 'DONE\n';
+})();
+</script></body></html>

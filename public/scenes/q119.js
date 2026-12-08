@@ -6,7 +6,7 @@ export const build = driveScene({
   world: { type: 'multilane', lanes: ['up', 'down'], laneW: 3.6, center: 'dashed', seed: 119 },
   duration: 7, answerDuration: 7,
   signs: [{ code: 'text', arg: 'ЖЕЗДЫ', x: 5.6, z: -40, size: 1.4 }],
-  me: { path: [[1.45, 110], [1.45, -900]], intro: [[0, 0], [7, 104]], answer: [[0, 104], [3, 114], [7, 118]] },
+  me: { path: [[1.45, 110], [1.45, -900]], intro: [[0, 0], [7, 125.8]], answer: [[0, 125.8], [3, 135.8], [7, 139.8]] },
   actors: [
     { kind: 'moto', color: 0x1d3f8f, path: [[-4.0, -14], [-4.6, -18]], intro: [[0, 0]], answer: [[0, 0]] },
     { kind: 'moto', color: 0x6a040f, path: [[-4.4, -11], [-5.0, -15]], intro: [[0, 0]], answer: [[0, 0]] },

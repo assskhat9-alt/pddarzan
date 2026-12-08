@@ -10,7 +10,7 @@ export const build = driveScene({
   ghosts: [{ kind: 'car', x: 5.7, z: 10, label: 'A', labelDz: 3 }, { kind: 'car', x: 5.7, z: -20, label: 'B', labelDz: 3 }],
   me: {
     path: [[4.9, 90], [4.9, 30], [5.6, 0], [5.7, -18], [5.7, -22]],
-    intro: [[0, 0], [7, 66]], answer: [[0, 66], [3, 88], [6, 104], [8, 108]],
+    intro: [[0, 0], [7, 87.8]], answer: [[0, 87.8], [3, 97.18], [6, 104], [8, 108]],
     blink: { intro: [[4, 'right']], answer: [[0, 'right'], [6, null]] }
   },
   badges: [{ ok: false, pos: [5.6, 1.8, 10], from: 0.3, to: 3, size: 1.1 }, { ok: true, pos: [5.6, 1.8, -20], from: 0.3, size: 1.1 }]

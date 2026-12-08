@@ -10,6 +10,6 @@ export const build = driveScene({
     { path: [[1.2, 22], [0.4, 8], [-1.6, -10], [-2.8, -22], [-2.9, -28]], label: 'B', labelAt: [-4.2, -27], color: 'blue' },
     { path: [[1.8, 22], [2.2, 12], [3.0, 5], [3.1, 1]], label: 'C', labelAt: [4.4, 2], color: 'blue' }
   ],
-  me: { path: [[1.45, 70], [1.45, 20], [3.0, 6], [3.1, -2], [3.1, -6]], intro: [[0, 0], [7, 44]], answer: [[0, 44], [3, 66], [6, 74], [8, 74.5]], blink: { intro: [[4, 'right']], answer: [[0, 'right'], [6, 'hazard']] } },
+  me: { path: [[1.45, 70], [1.45, 20], [3.0, 6], [3.1, -2], [3.1, -6]], intro: [[0, 0], [7, 57.8]], answer: [[0, 57.8], [3, 66], [6, 74], [8, 74.5]], blink: { intro: [[4, 'right']], answer: [[0, 'right'], [6, 'hazard']] } },
   badges: [{ ok: true, pos: [-2.9, 2.0, 1], from: 0.4, to: 5, size: 0.9 }, { ok: false, pos: [-2.9, 2.2, -28], from: 0.4, to: 5, size: 1.0 }, { ok: true, pos: [3.1, 2.0, 1], from: 0.4, to: 5, size: 0.9 }]
 });

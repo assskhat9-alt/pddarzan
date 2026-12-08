@@ -8,7 +8,7 @@ export const build = driveScene({
   signs: [{ code: '5.8.min60', x: 8.6, z: -6, size: 1.2 }],
   me: {
     path: [[1.4, 90], [1.4, 14], [4.9, -12], [4.9, -900]],
-    intro: [[0, 0], [7, 70]], answer: [[0, 70], [4, 104], [8, 138]],
+    intro: [[0, 0], [7, 82.6]], answer: [[0, 82.6], [4, 104], [8, 138]],
     blink: { intro: [[4.5, 'right']], answer: [[0, 'right'], [3.5, null]] }
   },
   actors: [

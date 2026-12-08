@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset="utf-8"><title>Gap check</title>
-<style>body{font:13px monospace;background:#111;color:#ddd;margin:12px}iframe{width:640px;height:420px;border:0;position:fixed;right:0;bottom:0;opacity:.3}</style></head>
-<body><h3>Vehicle gap check</h3><pre id="out"></pre><iframe id="f"></iframe>
+<style>body{font:13px monospace;background:#111;color:#ddd;margin:12px}iframe{width:160px;height:105px;display:inline-block;border:0;position:fixed;right:0;bottom:0;opacity:.3}</style></head>
+<body><h3>Vehicle gap check</h3><pre id="out"></pre><div id="frames"></div>
 <script>
 // Loads every scene in pilot.html?debug, steps both clips and reports vehicle pairs closer than the margin.
 // Vehicles = scene children with userData.spin (not ghosts) + our own car (driver rig footprint).
@@ -10,7 +10,7 @@ let saved = []; try { saved = JSON.parse(localStorage.getItem(KEY) || '[]'); } c
 const doneIds = new Set(saved.map(r => r.id));
 const IDS = ALL.filter(id => !doneIds.has(id));
 const M_ME = 2.0, M_AA = 1.0;             // required clear distance: to our car / between others
-const out = document.getElementById('out'), f = document.getElementById('f');
+const out = document.getElementById('out');
 window.__gap = { done: false, rows: [] };
 for (const r of saved) { window.__gap.rows.push(...r.rows); }
 function rect(cx, cz, yaw, L, W) {        // corners of a footprint; local forward = −Z
@@ -30,11 +30,11 @@ function overlap(A, B) {                  // SAT for two convex quads
   return true;
 }
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-async function check(id) {
-  f.src = 'pilot.html?q=' + id + '&debug';
+async function check(id, f) {
+  const stamp = 'ck' + Date.now(); f.src = 'pilot.html?q=' + id + '&debug&' + stamp;
   let w;
-  for (let i = 0; i < 60; i++) { await sleep(200); w = f.contentWindow; if (w && w.__pdd && w.__pdd.sc) break; }
-  if (!w || !w.__pdd) return [id + ': NOT LOADED'];
+  for (let i = 0; i < 60; i++) { await sleep(200); w = f.contentWindow; try { if (w && w.location.search.includes(stamp) && w.__pdd && w.__pdd.sc) break; } catch (e) {} }
+  if (!w || !w.__pdd || !w.location.search.includes(stamp)) return [id + ': NOT LOADED'];
   const { scene, driver, sc } = w.__pdd;
   const movers = scene.children.filter(o => o.userData && o.userData.spin && !o.userData.ghost);
   const hits = new Map();
@@ -112,12 +112,16 @@ async function check(id) {
 }
 (async () => {
   out.textContent = window.__gap.rows.join(String.fromCharCode(10)) + (saved.length ? ' [resumed after ' + saved.length + ']' + String.fromCharCode(10) : '');
-  for (const id of IDS) {
-    let rows; try { rows = await check(id); } catch (e) { rows = [id + ': SKIP (' + e.message.slice(0, 40) + ')']; }
+  const queue = IDS.slice(), PAR = +(new URLSearchParams(location.search).get('par') || 1);
+  await Promise.all(Array.from({ length: PAR }, async () => {
+  const f = document.createElement('iframe'); document.getElementById('frames').appendChild(f);
+  while (queue.length) { const id = queue.shift();
+    let rows; try { rows = await check(id, f); } catch (e) { rows = [id + ': SKIP (' + e.message.slice(0, 40) + ')']; }
     window.__gap.rows.push(...rows);
     saved.push({ id, rows }); try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
     out.textContent += (rows.length ? rows.join('\n') : id + ': ok') + '\n';
   }
+  }));
   window.__gap.done = true; out.textContent += 'DONE\n';
 })();
 </script></body></html>

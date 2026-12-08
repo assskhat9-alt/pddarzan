@@ -7,7 +7,7 @@ export const build = driveScene({
   world: { type: 'junction', seed: 99 },
   duration: 7, answerDuration: 10,
   signs: [{ code: '2.4', plates: ['7.13-right'], x: 4.6, z: 11.5 }],
-  me: { path: [[1.4, 60], [1.4, -300]], intro: [[0, 0], [3.5, 20], [7, 36]], answer: [[0, 36], [2, 46.6], [6.6, 47.1], [8, 53.5], [10, 69.5]] },
+  me: { path: [[1.4, 60], [1.4, -300]], intro: [[0, 0], [3.5, 20], [7, 40.2]], answer: [[0, 40.2], [2, 46.6], [6.6, 47.1], [8, 53.5], [10, 69.5]] },
   actors: [
     { kind: 'semi', color: 0xd9d9d9, cab: 0x22313f, lights: true, path: [[-1.75, -150], [-1.75, -12], [-1.2, -4], [1.6, 0.9], [12, 1.75], [150, 1.75]],
       intro: [[0, 100], [7, 128]], answer: [[0, 128], [3, 148], [6, 175]], blink: 'left' },

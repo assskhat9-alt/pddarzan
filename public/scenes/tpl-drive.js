@@ -832,7 +832,7 @@ export function driveScene(cfg) {
     return {
       duration: T,
       answerDuration: cfg.answerDuration || 8,
-      camera, focus,
+      camera, focus, me, peds: cfg.peds || [],
       geo: { world: cfg.world || { type: 'junction' }, W, props: cfg.props || [] },
       reset() { pitch = 0; driver.setPitch(0); },
       startAnswer() { pitch = 0; this.answerDuration = cfg.answerDuration || 8; },

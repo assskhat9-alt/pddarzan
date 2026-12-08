@@ -8,7 +8,7 @@ export const build = driveScene({
   arrows: [{ path: [[1.4, 38], [1.4, 30], [-1.2, 10], [-2.6, 0], [-2.6, -3]], color: 'green' }],
   me: {
     path: [[1.4, 80], [1.4, 30], [-1.2, 10], [-2.6, 0], [-2.6, -4]],
-    intro: [[0, 0], [7, 46]], answer: [[0, 46], [3, 62], [5.5, 74], [8, 74.1]], blink: { intro: [[3, 'left']], answer: [[0, 'left'], [5.5, null]] }
+    intro: [[0, 0], [7, 63.4]], answer: [[0, 63.4], [3, 69.46], [5.5, 74], [8, 74.1]], blink: { intro: [[3, 'left']], answer: [[0, 'left'], [5.5, null]] }
   },
   badges: [{ ok: true, pos: [-2.6, 2.6, -8], from: 5, size: 1.0 }]
 });

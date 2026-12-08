@@ -8,7 +8,7 @@ export const build = driveScene({
   ghosts: [{ kind: 'car', x: 3.1, z: -26, label: '', labelDz: 3 }],
   arrows: [{ path: [[1.45, 4], [1.45, -12], [3.1, -22], [3.1, -26]], color: 'yellow' }],
   me: {
-    path: [[1.45, 80], [1.45, 20], [2.4, 6], [3.1, -14], [3.1, -18]], intro: [[0, 0], [7, 64]], answer: [[0, 64], [5, 90], [6.5, 94]],
+    path: [[1.45, 80], [1.45, 20], [2.4, 6], [3.1, -14], [3.1, -18]], intro: [[0, 0], [7, 75.6]], answer: [[0, 75.6], [5, 90], [6.5, 94]],
     blink: { intro: [[4, 'right']], answer: [[0, 'right'], [4.5, 'hazard']] }
   },
   labels: [{ text: 'авариялық сигнал', pos: [2, 3.0, -30], answer: true, from: 4.5, size: 1.4 }]

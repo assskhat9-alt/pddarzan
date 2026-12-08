@@ -11,7 +11,7 @@ export const build = driveScene({
     { path: [[1.75, 19], [1.75, -15]], label: 'C', labelAt: [2.4, -17], color: 'yellow' },
     { path: [[1.75, 19], [2.1, 11], [4.5, 6.4], [9, 5.25], [13, 5.25]], label: 'D', labelAt: [14.4, 4.4], color: 'yellow' }
   ],
-  me: { path: [[1.75, 66], [1.75, -400]], intro: [[0, 0], [7, 40]], answer: [[0, 40], [3, 58], [8, 100]] },
+  me: { path: [[1.75, 66], [1.75, -400]], intro: [[0, 0], [7, 45.2]], answer: [[0, 45.2], [3, 58], [8, 100]] },
   actors: [{ kind: 'car', color: 0xc9ccd1, path: [[-1.75, -300], [-1.75, 300]], intro: [[0, 200], [7, 252]], answer: [[0, 252], [8, 252.4]] }],
   badges: [{ ok: false, pos: [12, 2.4, 5.25], from: 0.3, to: 3.5, size: 1.1 }]
 });

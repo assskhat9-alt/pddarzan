@@ -6,6 +6,6 @@ export const build = driveScene({
   duration: 7, answerDuration: 8,
   gantries: [{ z: 2, x0: -0.5, x1: 8.4, items: [{ x: 3.5, code: '5.8.1', size: 2.6 }] }],
   lights: [{ x: 8.4, z: 9.8, arrow: true, intro: 'green', arrowIntro: false, answer: 'green', arrowAnswer: false }],
-  me: { path: [[1.75, 66], [1.75, -300]], intro: [[0, 0], [7, 40]], answer: [[0, 40], [3, 58], [8, 90]] },
+  me: { path: [[1.75, 66], [1.75, -300]], intro: [[0, 0], [7, 50]], answer: [[0, 50], [3, 58], [8, 90]] },
   badges: [{ ok: true, pos: [1.75, 2.8, -15], from: 0.3, to: 4, size: 1.0 }, { ok: true, pos: [-9, 2.4, -1.75], from: 0.3, to: 4, size: 1.0 }]
 });

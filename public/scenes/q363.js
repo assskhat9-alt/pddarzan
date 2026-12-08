@@ -7,7 +7,7 @@ export const build = driveScene({
   gantries: [{ z: -2, x0: -5.6, x1: 7.6, items: [{ x: 0, code: '5.8.1.three', size: 2.6 }] }],
   peds: [{ x: 5.6, z: -9, rotY: Math.PI / 2, look: { top: 0xd1495b, bottom: 0xd1495b } }],
   labels: [{ text: 'автобус жолағы', pos: [3.6, 3.4, -10], phase: 'both', size: 0.9 }],
-  me: { path: [[0, 80], [0, -400]], intro: [[0, 0], [7, 62]], answer: [[0, 62], [7, 78]] },
+  me: { path: [[0, 80], [0, -400]], intro: [[0, 0], [7, 68]], answer: [[0, 68], [7, 78]] },
   actors: [
     { kind: 'hatch', color: 0xd62828, path: [[3.6, -8], [3.6, -300]], intro: [[0, 0]], answer: [[0, 0]], blink: 'hazard' },
     { kind: 'taxi', color: 0xf2c230, path: [[-3.6, -6], [-3.6, 300]], intro: [[0, 0]], answer: [[0, 0]] }
