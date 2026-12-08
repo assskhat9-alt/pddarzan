@@ -37,6 +37,36 @@ function plate713(g, a, b) {
   return 'rect';
 }
 
+// arrow polygon: tip at (x, tipY), tail at tailY; shaft half-width sh, head half-width hw, head length hl
+function arrowPoly(g, x, tipY, tailY, sh, hw, hl, color) {
+  const d = tailY > tipY ? 1 : -1;
+  g.fillStyle = color; g.beginPath();
+  g.moveTo(x, tipY);
+  g.lineTo(x + hw, tipY + d * hl); g.lineTo(x + sh, tipY + d * hl);
+  g.lineTo(x + sh, tailY); g.lineTo(x - sh, tailY);
+  g.lineTo(x - sh, tipY + d * hl); g.lineTo(x - hw, tipY + d * hl);
+  g.closePath(); g.fill();
+}
+
+// curved arrow: stroke a path, then a triangular head at (x, y) pointing at angle ang (0 = up, clockwise)
+function headTri(g, px, py, ex, ey, len, halfW, color) {   // head on a line that arrives at (ex, ey) from (px, py)
+  const L = Math.hypot(ex - px, ey - py) || 1, dx = (ex - px) / L, dy = (ey - py) / L;
+  g.fillStyle = color; g.beginPath();
+  g.moveTo(ex + dx * len, ey + dy * len);
+  g.lineTo(ex - dy * halfW, ey + dx * halfW); g.lineTo(ex + dy * halfW, ey - dx * halfW);
+  g.closePath(); g.fill();
+}
+function strokePath(g, w, color, fn) {
+  g.save(); g.strokeStyle = color; g.lineWidth = w; g.lineCap = 'butt'; g.lineJoin = 'round'; g.beginPath(); fn(); g.stroke(); g.restore();
+}
+function dashes(g, x, y0, y1, color, w = 12, dash = 34, gap = 26) {
+  g.fillStyle = color; for (let y = y1 - dash; y >= y0; y -= dash + gap) g.fillRect(x - w / 2, y, w, dash);
+}
+function bluePanel(g, x0 = 8, y0 = 8, x1 = 504, y1 = 504) {
+  g.fillStyle = WHITE; g.beginPath(); g.roundRect(x0 - 4, y0 - 4, x1 - x0 + 8, y1 - y0 + 8, 22); g.fill();
+  g.fillStyle = BLUE; g.beginPath(); g.roundRect(x0 + 6, y0 + 6, x1 - x0 - 12, y1 - y0 - 12, 16); g.fill();
+}
+
 // drawing functions on a 512×512 canvas; return shape: 'circle' | 'diamond' | 'triangle' | 'square' | 'rect' | 'invtriangle'
 const DRAW = {
   // 2.1 Main road
@@ -62,16 +92,21 @@ const DRAW = {
   },
   // 2.6 Priority of oncoming traffic (red arrow up, black arrow down, red ring)
   '2.6': (g) => {
-    ring(g);                                         // black arrow (oncoming) down on the left, red (ours) up on the right
-    arrow(g, 212, 236, 290, 'down', 44, BLACK, 104);
-    arrow(g, 300, 276, 290, 'up', 44, RED, 104);
+    ring(g);
+    g.save(); g.beginPath(); g.arc(256, 256, 186, 0, Math.PI * 2); g.clip();
+    arrowPoly(g, 214, 330, 40, 21, 50, 84, BLACK);
+    arrowPoly(g, 298, 244, 470, 13, 39, 68, RED);
+    g.restore();
     return 'circle';
   },
   // 2.7 Priority over oncoming traffic (blue square, white arrow up, red arrow down)
   '2.7': (g) => {
-    g.fillStyle = BLUE; g.fillRect(8, 8, 496, 496);
-    arrow(g, 196, 246, 340, 'up', 50, WHITE, 116);
-    arrow(g, 316, 266, 340, 'down', 50, RED, 116);
+    g.fillStyle = WHITE; g.beginPath(); g.roundRect(4, 4, 504, 504, 22); g.fill();
+    g.fillStyle = BLUE; g.beginPath(); g.roundRect(14, 14, 484, 484, 16); g.fill();
+    g.save(); g.beginPath(); g.roundRect(14, 14, 484, 484, 16); g.clip();
+    arrowPoly(g, 212, 226, 0, 15, 42, 72, RED);
+    arrowPoly(g, 284, 168, 512, 31, 68, 112, WHITE);
+    g.restore();
     return 'square';
   },
   // 1.23 Children (warning)
@@ -179,8 +214,8 @@ const DRAW = {
     g.save(); g.translate(256, 256);
     for (const a of [Math.PI / 4, -Math.PI / 4]) {
       g.save(); g.rotate(a);
-      g.fillStyle = RED; g.fillRect(-240, -46, 480, 92);
-      g.fillStyle = WHITE; for (let i = -2; i <= 2; i += 2) g.fillRect(i * 48 - 24 + 24, -36, 72, 72);
+      g.fillStyle = WHITE; g.strokeStyle = RED; g.lineWidth = 16;
+      g.beginPath(); g.roundRect(-236, -44, 472, 88, 8); g.fill(); g.stroke();
       g.restore();
     }
     g.restore();
@@ -339,11 +374,12 @@ const DRAW = {
   },
   // 5.15.6 End of lane (right lane ends)
   '5.15.6': (g) => {
-    g.fillStyle = BLUE; g.fillRect(58, 8, 396, 496);
-    arrow(g, 180, 256, 380, 'up', 34, WHITE, 70);
-    g.strokeStyle = WHITE; g.lineWidth = 34;
-    g.beginPath(); g.moveTo(330, 450); g.lineTo(330, 300); g.quadraticCurveTo(330, 230, 250, 180); g.stroke();
-    return 'rect';
+    bluePanel(g);
+    arrowPoly(g, 166, 70, 504, 20, 50, 92, WHITE);
+    strokePath(g, 40, WHITE, () => { g.moveTo(356, 504); g.lineTo(356, 250); g.quadraticCurveTo(356, 170, 300, 130); });
+    headTri(g, 356, 170, 300, 130, 86, 50, WHITE);
+    dashes(g, 262, 290, 490, WHITE);
+    return 'square';
   },
   // 7.13 Main road direction plate (main road from us turns right)
   '7.13-right': (g) => {
@@ -389,11 +425,7 @@ const DRAW = {
   },
   // 1.13 steep descent: the slope falls from left to right
   '1.13': (g) => {
-    warn(g);
-    g.fillStyle = BLACK; g.beginPath(); g.moveTo(402, 400); g.lineTo(112, 400); g.lineTo(112, 250); g.closePath(); g.fill();
-    g.font = '800 64px Arial'; g.textAlign = 'center';
-    g.save(); g.translate(262, 300); g.rotate(0.45); g.fillText('12%', 0, 0); g.restore();
-    return 'triangle';
+    warn(g); g.save(); g.beginPath(); g.moveTo(256, 110); g.lineTo(424, 420); g.lineTo(88, 420); g.closePath(); g.clip(); g.fillStyle = BLACK; g.beginPath(); g.moveTo(40, 282); g.lineTo(470, 436); g.lineTo(40, 436); g.closePath(); g.fill(); g.restore(); g.fillStyle = BLACK; g.font = '800 62px Arial'; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.save(); g.translate(226, 318); g.rotate(0.34); g.fillText('12%', 0, 0); g.restore(); return 'triangle';
   },
   // 1.20 pedestrian crossing ahead (warning)
   '1.20': (g) => {
@@ -546,9 +578,15 @@ const DRAW = {
   },
   // 5.3 road for motor vehicles
   '5.3': (g) => {
-    g.fillStyle = BLUE; g.fillRect(108, 8, 296, 496);
-    g.fillStyle = WHITE; g.beginPath(); g.moveTo(180, 300); g.lineTo(190, 235); g.lineTo(220, 170); g.lineTo(292, 170); g.lineTo(322, 235); g.lineTo(332, 300); g.closePath(); g.fill();
-    g.fillRect(190, 300, 36, 40); g.fillRect(286, 300, 36, 40);
+    bluePanel(g, 100, 8, 412, 504);
+    g.fillStyle = WHITE;
+    g.beginPath(); g.moveTo(192, 214); g.lineTo(212, 150); g.lineTo(300, 150); g.lineTo(320, 214); g.closePath(); g.fill();   // cabin
+    g.beginPath(); g.roundRect(166, 206, 180, 104, 22); g.fill();                                                          // body
+    g.fillRect(178, 300, 40, 40); g.fillRect(294, 300, 40, 40);                                                            // wheels
+    g.fillStyle = BLUE;
+    g.beginPath(); g.moveTo(208, 206); g.lineTo(222, 164); g.lineTo(290, 164); g.lineTo(304, 206); g.closePath(); g.fill(); // windscreen
+    g.beginPath(); g.arc(196, 248, 15, 0, Math.PI * 2); g.fill(); g.beginPath(); g.arc(316, 248, 15, 0, Math.PI * 2); g.fill();
+    g.fillRect(226, 270, 60, 12);
     return 'rect';
   },
   // 3.13-3.15 size limits: red ring with a value (arg like '3,5 м')
@@ -631,11 +669,7 @@ const DRAW = {
   },
   // 1.14 Steep climb (12 %)
   '1.14': (g) => {
-    warn(g);
-    g.fillStyle = BLACK; g.beginPath(); g.moveTo(110, 400); g.lineTo(400, 400); g.lineTo(400, 250); g.closePath(); g.fill();
-    g.fillStyle = BLACK; g.font = '800 64px Arial'; g.textAlign = 'center';
-    g.save(); g.translate(250, 300); g.rotate(-0.45); g.fillText('12%', 0, 0); g.restore();
-    return 'triangle';
+    warn(g); g.save(); g.beginPath(); g.moveTo(256, 110); g.lineTo(424, 420); g.lineTo(88, 420); g.closePath(); g.clip(); g.fillStyle = BLACK; g.beginPath(); g.moveTo(472, 282); g.lineTo(42, 436); g.lineTo(472, 436); g.closePath(); g.fill(); g.restore(); g.fillStyle = BLACK; g.font = '800 62px Arial'; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.save(); g.translate(286, 318); g.rotate(-0.34); g.fillText('12%', 0, 0); g.restore(); return 'triangle';
   },
   // 1.34 Traffic jam (warning: three cars)
   '1.34': (g) => {
@@ -736,9 +770,11 @@ const DRAW = {
   },
   // 5.5 One-way road
   '5.5': (g) => {
-    g.fillStyle = BLUE; g.fillRect(8, 8, 496, 496);
-    g.fillStyle = WHITE; g.fillRect(150, 40, 212, 432);
-    arrow(g, 256, 256, 380, 'up', 60, BLUE, 110);
+    g.fillStyle = WHITE; g.beginPath(); g.roundRect(4, 4, 504, 504, 22); g.fill();
+    g.fillStyle = BLUE; g.beginPath(); g.roundRect(14, 14, 484, 484, 16); g.fill();
+    g.save(); g.beginPath(); g.roundRect(14, 14, 484, 484, 16); g.clip();
+    arrowPoly(g, 256, 112, 512, 56, 128, 196, WHITE);
+    g.restore();
     return 'square';
   },
   // 4.7 Minimum speed (blue disc with number)
@@ -919,4 +955,4 @@ export function drawSignCanvas(code, arg) {
 }
 export function signCodes() { return Object.keys(DRAW); }
 /** Lets extra modules (kit-signs-more.js) add sign drawings; they get the same helpers. */
-export function registerSigns(make) { Object.assign(DRAW, make({ arrow, warn, ring, car, RED, BLUE, YEL, WHITE, BLACK })); }
+export function registerSigns(make) { Object.assign(DRAW, make({ arrow, warn, ring, car, RED, BLUE, YEL, WHITE, BLACK, arrowPoly, headTri, strokePath, dashes, bluePanel })); }
