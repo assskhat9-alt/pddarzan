@@ -13,7 +13,8 @@ export function mopedTurnScene(opts) {
   const {
     main = { lanes: 1, laneW: 3.5, center: 'dashed' },
     cross = { lanes: 1, laneW: 3.5, center: 'dashed' },
-    tram = false, lane = 0, answer = 'straight', mopedOffset = -0.9, seed = 3
+    tram = false, lane = 0, answer = 'straight', mopedOffset = -0.9, seed = 3,
+    arrow = false                                   // our lights have a green right-arrow extra section, lit
   } = opts;
 
   return function build({ scene, driver }) {
@@ -25,17 +26,17 @@ export function mopedTurnScene(opts) {
 
     // traffic lights: ours green (near right + far left), cross street red
     const lights = [];
-    const tl = (x, z, rotY) => {
-      const l = makeTrafficLight();
+    const tl = (x, z, rotY, withArrow = false) => {
+      const l = makeTrafficLight({ arrow: withArrow });
       l.group.position.set(x, J.H, z);
       l.group.rotation.y = rotY;
       scene.add(l.group);
       lights.push(l);
       return l;
     };
-    const ours = [tl(J.WM + 1.3, J.stopZ + 0.6, 0), tl(-J.WM - 1.3, -J.WC - 2.5, 0)];
+    const ours = [tl(J.WM + 1.3, J.stopZ + 0.6, 0, arrow), tl(-J.WM - 1.3, -J.WC - 2.5, 0, arrow)];
     const theirs = [tl(J.stopZ + 0.6, -J.WC - 1.3, Math.PI / 2), tl(-J.stopZ - 0.6, J.WC + 1.3, -Math.PI / 2)];
-    ours.forEach(l => l.set('green'));
+    ours.forEach(l => l.set('green', arrow));
     theirs.forEach(l => l.set('red'));
 
     // cross traffic waiting at red, an oncoming car far away, pedestrians on the corners

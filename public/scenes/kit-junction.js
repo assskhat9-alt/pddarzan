@@ -214,8 +214,20 @@ export function makeTrafficLight({ poleH = 3.3, arrow = false } = {}) {
   const glowTex = {};
   const mk = (name, y, color, x = 0, parent = head) => {
     const lm = new THREE.MeshStandardMaterial({ color: 0x1a1a1a, emissive: color, emissiveIntensity: 0, roughness: 0.25 });
-    const lens = new THREE.Mesh(new THREE.CircleGeometry(0.11, 20), lm);
-    lens.position.set(x, y, 0.135);
+    let lens;
+    if (name === 'arrow') {
+      const dark = new THREE.Mesh(new THREE.CircleGeometry(0.11, 20), mat.std(0x0b0b0b, 0.4));
+      dark.position.set(x, y, 0.134);
+      parent.add(dark);
+      const s = new THREE.Shape();
+      s.moveTo(-0.08, 0.022); s.lineTo(0.015, 0.022); s.lineTo(0.015, 0.065); s.lineTo(0.085, 0);
+      s.lineTo(0.015, -0.065); s.lineTo(0.015, -0.022); s.lineTo(-0.08, -0.022); s.closePath();
+      lens = new THREE.Mesh(new THREE.ShapeGeometry(s), lm);
+      lens.position.set(x, y, 0.136);
+    } else {
+      lens = new THREE.Mesh(new THREE.CircleGeometry(0.11, 20), lm);
+      lens.position.set(x, y, 0.135);
+    }
     parent.add(lens);
     const visor = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.14, 16, 1, true, -Math.PI / 2, Math.PI), mat.std(0x101010, 0.6));
     visor.rotation.x = Math.PI / 2;
