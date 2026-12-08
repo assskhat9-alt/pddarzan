@@ -14,7 +14,8 @@ export function mopedTurnScene(opts) {
     main = { lanes: 1, laneW: 3.5, center: 'dashed' },
     cross = { lanes: 1, laneW: 3.5, center: 'dashed' },
     tram = false, lane = 0, answer = 'straight', mopedOffset = -0.9, seed = 3,
-    arrow = false                                   // our lights have a green right-arrow extra section, lit
+    arrow = false,                                  // our lights have a green right-arrow extra section, lit
+    signals = true                                  // false: unregulated junction, no lights and no cars waiting at red
   } = opts;
 
   return function build({ scene, driver }) {
@@ -34,20 +35,22 @@ export function mopedTurnScene(opts) {
       lights.push(l);
       return l;
     };
-    const ours = [tl(J.WM + 1.3, J.stopZ + 0.6, 0, arrow), tl(-J.WM - 1.3, -J.WC - 2.5, 0, arrow)];
-    const theirs = [tl(J.stopZ + 0.6, -J.WC - 1.3, Math.PI / 2), tl(-J.stopZ - 0.6, J.WC + 1.3, -Math.PI / 2)];
-    ours.forEach(l => l.set('green', arrow));
-    theirs.forEach(l => l.set('red'));
+    if (signals) {
+      const ours = [tl(J.WM + 1.3, J.stopZ + 0.6, 0, arrow), tl(-J.WM - 1.3, -J.WC - 2.5, 0, arrow)];
+      const theirs = [tl(J.stopZ + 0.6, -J.WC - 1.3, Math.PI / 2), tl(-J.stopZ - 0.6, J.WC + 1.3, -Math.PI / 2)];
+      ours.forEach(l => l.set('green', arrow));
+      theirs.forEach(l => l.set('red'));
+    }
 
     // cross traffic waiting at red, an oncoming car far away, pedestrians on the corners
     const w1 = makeCar(0x34495e, { lights: true });
     w1.rotation.y = Math.PI / 2;                     // heading −X, comes from +X, keeps to z < 0
     w1.position.set(J.stopZ + 3, 0, -cross.laneW / 2);
-    scene.add(w1);
+    if (signals) scene.add(w1);
     const w2 = makeCar(0xd0d3d6, { lights: true });
     w2.rotation.y = -Math.PI / 2;
     w2.position.set(-J.stopZ - 3, 0, cross.laneW / 2);
-    scene.add(w2);
+    if (signals) scene.add(w2);
     const peds = [
       makePedestrian({ top: 0x3d5a80 }), makePedestrian({ top: 0xb5523b, h: 1.64 }), makePedestrian({ top: 0x6d6875, h: 1.7 })
     ];

@@ -3,5 +3,6 @@ import { mopedTurnScene } from './tpl-moped-turn.js';
 export const build = mopedTurnScene({
   main: { lanes: 1, laneW: 3.6, center: 'dashed' },
   cross: { lanes: 1, laneW: 3.5, center: 'dashed' },
-  tram: false, answer: 'left', mopedOffset: -1.0, seed: 41
+  tram: false, answer: 'left', mopedOffset: -1.0, seed: 41,
+  signals: false                                    // unregulated junction: no traffic lights in the picture
 });
