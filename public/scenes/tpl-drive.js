@@ -107,6 +107,24 @@ function buildWorld(scene, w) {
         }
       }
     }
+    if (w.narrow) {
+      const [z0, z1] = w.narrow, bw = w.width || 4.2, L = Math.abs(z0 - z1);
+      const gt = tex.grass ? tex.grass() : null;
+      const gm = gt ? new THREE.MeshStandardMaterial({ map: gt, roughness: 1 }) : mat.std(0x5f8f3e, 1);
+      if (gt) gt.repeat.set(1, L / 4);
+      for (const sx of [-1, 1]) {
+        const cov = new THREE.Mesh(new THREE.PlaneGeometry(half + 2.4 - bw / 2, L), gm);
+        cov.rotation.x = -Math.PI / 2;
+        cov.position.set(sx * (bw / 2 + (half + 2.4 - bw / 2) / 2), 0.045, (z0 + z1) / 2);
+        cov.receiveShadow = true;
+        scene.add(cov);
+      }
+      const a = tex.asphalt(); a.repeat.set(1, L / 6);  // plain asphalt strip, no markings
+      const top = new THREE.Mesh(new THREE.PlaneGeometry(bw, L), new THREE.MeshStandardMaterial({ map: a, roughness: 0.9 }));
+      top.rotation.x = -Math.PI / 2;
+      top.position.set(0, 0.047, (z0 + z1) / 2);
+      scene.add(top);
+    }
     addTrees(scene, { count: 700, seed: w.seed || 7, keepOut: (x, z) => Math.abs(x) < 9 || (w.bridge && z < w.bridge[0] + 6 && z > w.bridge[1] - 6 && Math.abs(x) < 40) });
     return { H: 0 };
   }

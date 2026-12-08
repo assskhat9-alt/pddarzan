@@ -62,16 +62,16 @@ const DRAW = {
   },
   // 2.6 Priority of oncoming traffic (red arrow up, black arrow down, red ring)
   '2.6': (g) => {
-    ring(g);
-    arrow(g, 210, 256, 300, 'down', 34, BLACK, 70);
-    arrow(g, 302, 256, 300, 'up', 34, RED, 70);
+    ring(g);                                         // black arrow (oncoming) down on the left, red (ours) up on the right
+    arrow(g, 212, 236, 290, 'down', 44, BLACK, 104);
+    arrow(g, 300, 276, 290, 'up', 44, RED, 104);
     return 'circle';
   },
   // 2.7 Priority over oncoming traffic (blue square, white arrow up, red arrow down)
   '2.7': (g) => {
     g.fillStyle = BLUE; g.fillRect(8, 8, 496, 496);
-    arrow(g, 200, 256, 330, 'up', 38, WHITE, 80);
-    arrow(g, 318, 256, 330, 'down', 38, RED, 80);
+    arrow(g, 196, 246, 340, 'up', 50, WHITE, 116);
+    arrow(g, 316, 266, 340, 'down', 50, RED, 116);
     return 'square';
   },
   // 1.23 Children (warning)
