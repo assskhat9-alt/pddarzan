@@ -1,0 +1,34 @@
+{
+ "id": 600,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Трамвайды басқара отырып Сізге қай бағыттарда қозғалысты \tжалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек солға",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 30-тармағы: «Т» тәрізді бағдаршамның төменгі сигналы жоғарғы оң жақтағысымен бірге трамвайға оңға жүруге рұқсат береді. Басқа жоғарғы сигналдар сөніп тұр, сондықтан тек оңға жүруге болады."
+ },
+ "ru": {
+  "question": "При \tуправлении \tтрамваем \tв \tкаких \tнаправлениях \tВам \tразрешается \tпродолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только налево",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Пункт 30 ПДД РК: нижний сигнал «Т»-образного светофора вместе с верхним правым разрешает трамваю движение направо. Другие верхние сигналы выключены, поэтому можно ехать только направо."
+ },
+ "en": {
+  "question": "When driving a tram, in which directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only to the left",
+   "Prohibited in all directions."
+  ],
+  "explanation": "Rule 30: the bottom light of the T-shaped signal together with the upper right light permits the tram to turn right. The other upper lights are off, so it may only turn right."
+ }
+}

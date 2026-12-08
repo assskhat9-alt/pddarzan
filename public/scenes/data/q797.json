@@ -1,0 +1,28 @@
+{
+ "id": 797,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сіз реттеушінің сигналдары мен бұйрықтарын олар бағдаршам сигналдарына қайшы келсе де орындауға міндеттісіз бе?",
+  "options": [
+   "Міндетті",
+   "Міндетті емес."
+  ],
+  "explanation": "ЖЖҚ 38-тармағы: жүргізушілер мен жаяу жүргіншілер реттеушінің сигналдарының талаптары мен өкімдерін, тіпті олар бағдаршам сигналдарына, жол белгілерінің немесе жол таңбасының талаптарына қайшы келсе де орындайды."
+ },
+ "ru": {
+  "question": "Обязаны ли Вы исполнять сигналы и распоряжения регулировщика, даже если они противоречат сигналам светофора?",
+  "options": [
+   "Обязаны",
+   "Не обязаны."
+  ],
+  "explanation": "Пункт 38 ПДД РК: водители и пешеходы выполняют требования сигналов и распоряжения регулировщика, даже если они противоречат сигналам светофора, требованиям дорожных знаков или разметки."
+ },
+ "en": {
+  "question": "Are you obligated to execute signals and orders of the traffic controller, even if they contradict traffic signals?",
+  "options": [
+   "Obliged",
+   "Not obliged."
+  ],
+  "explanation": "Rule 38: drivers and pedestrians obey the traffic controller’s signals and instructions even if they contradict traffic lights, road signs or markings."
+ }
+}

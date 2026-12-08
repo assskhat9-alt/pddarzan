@@ -1,0 +1,31 @@
+{
+ "id": 710,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сіз жаяу жүргіншілердің қайсысына жол бересіз?",
+  "options": [
+   "Тұрған трамвайға бара жатқан жаяу жүргіншіге",
+   "Тұрған трамвайдан келе жатқан жаяу жүргіншіге",
+   "Екі жаяу жүргіншіге де жол беріңіздер."
+  ],
+  "explanation": "ЖЖҚ 111-тармағы: жүргізуші, егер отырғызу және түсіру жүру бөлігінен жүргізілсе, аялдамада тұрған маршруттық көлік құралына қарай немесе одан (есік жағынан) келе жатқан жаяу жүргіншілерге жол береді. Сондықтан екі жаяу жүргіншіні де өткізу керек."
+ },
+ "ru": {
+  "question": "Кому из пешеходов Вы уступите дорогу?",
+  "options": [
+   "Пешеходу, идущему к стоящему трамваю",
+   "Пешеходу, идущему от стоящего трамвая",
+   "Уступите обоим пешеходам."
+  ],
+  "explanation": "Пункт 111 ПДД РК: водитель уступает дорогу пешеходам, идущим к стоящему на остановке маршрутному транспортному средству или от него (со стороны дверей), если посадка и высадка производятся с проезжей части. Поэтому нужно пропустить обоих пешеходов."
+ },
+ "en": {
+  "question": "Which pedestrians will you give way to?",
+  "options": [
+   "To the pedestrian walking to the standing tram",
+   "To the pedestrian walking from the standing tram",
+   "Give way to both pedestrians."
+  ],
+  "explanation": "Rule 111: the driver gives way to pedestrians walking to or from a route vehicle standing at a stop (on the door side) if boarding and alighting take place from the carriageway. So you must let both pedestrians pass."
+ }
+}

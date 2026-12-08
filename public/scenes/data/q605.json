@@ -1,0 +1,37 @@
+{
+ "id": 605,
+ "correctIndex": 4,
+ "kk": {
+  "question": "Трамвайды басқара отырып Сізге қай бағыттарда қозғалысты \tжалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек солға",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеушінің қолдары төмен түсірілген, ол трамвайға кеудесімен тұр. ЖЖҚ 33-тармағы бойынша мұндай қалыпта кеуде мен арқа жағынан барлық көлік құралдары мен жаяу жүргіншілердің жүруіне тыйым салынған."
+ },
+ "ru": {
+  "question": "При \tуправлении \tтрамваем \tв \tкаких \tнаправлениях \tВам \tразрешается \tпродолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только налево",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Руки регулировщика опущены, и он стоит к трамваю грудью. По пункту 33 ПДД РК со стороны груди и спины при таком положении движение всех транспортных средств и пешеходов запрещено."
+ },
+ "en": {
+  "question": "When driving a tram, in which directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only to the left",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller’s arms are down and the controller is facing the tram. Under Rule 33, in this position all vehicles and pedestrians facing the controller’s chest or back are stopped."
+ }
+}

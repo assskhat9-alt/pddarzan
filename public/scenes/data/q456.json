@@ -1,0 +1,28 @@
+{
+ "id": 456,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіз трамвайға жол беру керексіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Трамвай жолы жүру бөлігін жол қиылысынан тыс жерде кесіп өтеді. ЖЖҚ 125-тармағы: трамвай жолы жүру бөлігін кесіп өтетін жол қиылысынан тыс жерлерде трамвай (деподан шығатын жағдайдан басқа) рельссіз көлік құралдарынан басым болады. 2.1 белгісі мұны өзгертпейді, сондықтан трамвайды өткізу керек."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении должны ли Вы уступить дорогу трамваю?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Трамвайные пути пересекают проезжую часть вне перекрёстка. Пункт 125 ПДД РК: вне перекрёстков, где трамвайные пути пересекают проезжую часть, трамвай имеет преимущество перед безрельсовыми транспортными средствами (кроме выезда из депо). Знак 2.1 этого не меняет, поэтому трамвай нужно пропустить."
+ },
+ "en": {
+  "question": "When driving in the forward direction, are you obliged to give way to the tram?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "The tram tracks cross the road outside an intersection. Rule 125: outside intersections, where tram tracks cross the carriageway, the tram has priority over trackless vehicles (except when leaving a depot). Sign 2.1 does not change this, so you must let the tram pass."
+ }
+}

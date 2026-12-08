@@ -1,0 +1,28 @@
+{
+ "id": 409,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіз трамвайға жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Реттеуші Сіз оның бүйірі жағында болатындай тұр — Сізге тура және оңға жүруге рұқсат етіледі (ЖЖҚ 33-тармағы). Трамвай реттеушінің кеуде немесе арқа жағынан жақындап келеді, ал бұл жақтардан жүруге тыйым салынған. Реттеушінің сигналдары басым (38-тармақ), сондықтан трамвай тұр және оған жол берудің қажеті жоқ."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении уступите ли Вы дорогу трамваю?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Регулировщик стоит так, что Вы находитесь со стороны его бока — Вам разрешено движение прямо и направо (п. 33 ПДД РК). Трамвай приближается со стороны груди или спины регулировщика, а с этих сторон движение запрещено. Сигналы регулировщика имеют приоритет (п. 38), поэтому трамвай стоит, и уступать ему не нужно."
+ },
+ "en": {
+  "question": "When driving in the forward direction, will you give way to the tram?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "The traffic controller stands with you at the controller’s side, so you may go straight and right (Rule 33). The tram approaches from the controller’s front or back, and movement from those sides is prohibited. The controller’s signals take priority (Rule 38), so the tram waits and you need not give way to it."
+ }
+}

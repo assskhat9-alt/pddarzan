@@ -1,0 +1,34 @@
+{
+ "id": 512,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек солға",
+   "Тек тура, солға немесе кері бағытта",
+   "Тек солға немесе кері бағытта",
+   "Барлық бағыттарда рұқсат етіледі."
+  ],
+  "explanation": "Жасыл сигнал жанып тұр, ал 5.8.1 белгісі Сіздің жолағыңыздан тура және солға жүруге рұқсат етілгенін көрсетеді. Шеткі сол жақ жолақтан солға бұрылуға рұқсат беретін белгілер кері бұрылуға да рұқсат береді. Сондықтан тура, солға жүруге немесе кері бұрылуға болады, ал бұл жолақтан оңға бұрылуға болмайды (ЖЖҚ 52-тармағы)."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только налево",
+   "Только прямо, налево или в обратном направлении",
+   "Только налево или в обратном направлении",
+   "Разрешается во всех направлениях."
+  ],
+  "explanation": "Горит зелёный сигнал, а знак 5.8.1 показывает, что с Вашей полосы разрешено движение прямо и налево. Знаки, разрешающие поворот налево из крайней левой полосы, разрешают и разворот. Поэтому можно ехать прямо, налево или развернуться, а повернуть направо из этой полосы нельзя (п. 52 ПДД РК)."
+ },
+ "en": {
+  "question": "In which direction are you allowed to continue driving?",
+  "options": [
+   "Only to the left",
+   "Only in the forward direction, to the left or in the opposite direction",
+   "Only to the left or in the opposite direction",
+   "Allowed in all directions."
+  ],
+  "explanation": "The light is green, and sign 5.8.1 shows that straight ahead and left are permitted from your lane. Signs permitting a left turn from the extreme left lane also permit a U-turn. So you may go straight, left or make a U-turn, but not turn right from this lane (Rule 52)."
+ }
+}

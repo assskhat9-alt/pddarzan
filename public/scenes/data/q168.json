@@ -1,0 +1,31 @@
+{
+ "id": 168,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге жолаушыларды отырғызу үшін көпірде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Жолаушыларды отырғызу және түсіру үшін ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 3-тармақшасы осы бағытта жүруге арналған үш жолақтан аз болса, көпірлерде, жол өткелдерінде және эстакадаларда тоқтауға тыйым салады. Бұл көпірде Сіздің бағытыңызда үш жолақтан аз, сондықтан тіпті жолаушыны отырғызу үшін де тоқтауға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам остановка на мосту для посадки пассажира?",
+  "options": [
+   "Разрешается",
+   "Разрешается только для посадки и высадки пассажиров",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 87, пп. 3 ПДД РК запрещает остановку на мостах, путепроводах и эстакадах, если для движения в данном направлении имеется менее трёх полос. На этом мосту в Вашем направлении меньше трёх полос, поэтому остановиться даже для посадки пассажира нельзя."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to stop at the bridge for a passenger pick up?",
+  "options": [
+   "Allowed",
+   "Allowed, only for passengers pick up and drop off",
+   "Prohibited."
+  ],
+  "explanation": "Rule 87(3) bans stopping on bridges, overpasses and flyovers if there are fewer than three lanes in that direction. This bridge has fewer than three lanes in your direction, so you may not stop even to pick up a passenger."
+ }
+}

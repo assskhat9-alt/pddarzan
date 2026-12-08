@@ -1,0 +1,31 @@
+{
+ "id": 102,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда тура бағыттағы қозғалыс кезінде Сіз:",
+  "options": [
+   "Автобусты оң жағынан басып озыңыз",
+   "Автобустың жүру бөлігін босатқан кезін күтіңіз",
+   "Аталған әрекеттер екі жағдайда да дұрыс."
+  ],
+  "explanation": "ЖЖҚ 78-тармағы: солға бұрылу сигналын беріп, маневрге кіріскен көлік құралын басып озу оң жақтан жүргізіледі. Автобус солға бұрылып жатыр, сондықтан орын жеткілікті болса, оны оң жақтан басып озуға болады. Оның жүру бөлігін босатқанын күту де дұрыс."
+ },
+ "ru": {
+  "question": "В данной ситуации, при движении прямо, Вы:",
+  "options": [
+   "Обгоните автобус справа",
+   "Дождётесь, когда автобус освободит проезжую часть",
+   "Указанные действия являются правильными в обоих случаях."
+  ],
+  "explanation": "Пункт 78 ПДД РК: обгон транспортного средства, водитель которого подал сигнал поворота налево и приступил к манёвру, производится с правой стороны. Автобус поворачивает налево, поэтому его можно обогнать справа, если для этого достаточно места. Дождаться, когда он освободит проезжую часть, тоже правильно."
+ },
+ "en": {
+  "question": "In this situation, when moving forward, you:",
+  "options": [
+   "Overtake the bus on the right",
+   "Wait until the bus clears the carriageway",
+   "The actions are correct in both cases."
+  ],
+  "explanation": "Rule 78: a vehicle whose driver has signalled a left turn and begun the manoeuvre is overtaken on the right. The bus is turning left, so you may pass it on the right if there is room. Waiting for it to clear the road is also correct."
+ }
+}

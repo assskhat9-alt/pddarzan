@@ -1,0 +1,123 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Gap check</title>
+<style>body{font:13px monospace;background:#111;color:#ddd;margin:12px}iframe{width:640px;height:420px;border:0;position:fixed;right:0;bottom:0;opacity:.3}</style></head>
+<body><h3>Vehicle gap check</h3><pre id="out"></pre><iframe id="f"></iframe>
+<script>
+// Loads every scene in pilot.html?debug, steps both clips and reports vehicle pairs closer than the margin.
+// Vehicles = scene children with userData.spin (not ghosts) + our own car (driver rig footprint).
+const ALL = (new URLSearchParams(location.search).get('q') || '').split(',').filter(Boolean);
+const KEY = 'gap:' + location.search;   // change ?v= to start a fresh run
+let saved = []; try { saved = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) {}
+const doneIds = new Set(saved.map(r => r.id));
+const IDS = ALL.filter(id => !doneIds.has(id));
+const M_ME = 2.0, M_AA = 1.0;             // required clear distance: to our car / between others
+const out = document.getElementById('out'), f = document.getElementById('f');
+window.__gap = { done: false, rows: [] };
+for (const r of saved) { window.__gap.rows.push(...r.rows); }
+function rect(cx, cz, yaw, L, W) {        // corners of a footprint; local forward = −Z
+  const c = Math.cos(yaw), s = Math.sin(yaw), pts = [];
+  for (const [lx, lz] of [[-W / 2, -L / 2], [W / 2, -L / 2], [W / 2, L / 2], [-W / 2, L / 2]])
+    pts.push([cx + lx * c + lz * s, cz - lx * s + lz * c]);
+  return pts;
+}
+function overlap(A, B) {                  // SAT for two convex quads
+  for (const P of [A, B]) for (let i = 0; i < 4; i++) {
+    const [x1, z1] = P[i], [x2, z2] = P[(i + 1) % 4], nx = z2 - z1, nz = x1 - x2;
+    let a0 = 1e9, a1 = -1e9, b0 = 1e9, b1 = -1e9;
+    for (const [x, z] of A) { const d = x * nx + z * nz; a0 = Math.min(a0, d); a1 = Math.max(a1, d); }
+    for (const [x, z] of B) { const d = x * nx + z * nz; b0 = Math.min(b0, d); b1 = Math.max(b1, d); }
+    if (a1 < b0 || b1 < a0) return false;
+  }
+  return true;
+}
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+async function check(id) {
+  f.src = 'pilot.html?q=' + id + '&debug';
+  let w;
+  for (let i = 0; i < 60; i++) { await sleep(200); w = f.contentWindow; if (w && w.__pdd && w.__pdd.sc) break; }
+  if (!w || !w.__pdd) return [id + ': NOT LOADED'];
+  const { scene, driver, sc } = w.__pdd;
+  const movers = scene.children.filter(o => o.userData && o.userData.spin && !o.userData.ghost);
+  const hits = new Map();
+  const faces = []; scene.traverse(o => { if (o.isMesh && o.userData.signFace) faces.push(o); });
+  const cam = w.__pdd.cam(), THREE = w.__pdd.THREE, signMax = new Map();
+  const inRig = (o) => { for (let p = o; p; p = p.parent) if (p === driver.rig) return true; return false; };
+  const camP0 = () => cam.getWorldPosition(new THREE.Vector3());
+  const signPx = (o) => {             // on-screen height of the sign face in px for a 540 px tall view
+    const box = new THREE.Box3().setFromObject(o), c = box.getCenter(new THREE.Vector3());
+    const nrm = o.getWorldDirection(new THREE.Vector3()), camP = cam.getWorldPosition(new THREE.Vector3());
+    if (nrm.dot(camP.sub(c)) <= 0) return -1;   // we see its back: a sign for the other direction
+    const p = c.clone().project(cam);
+    if (p.z > 1 || p.z < -1 || Math.abs(p.x) > 0.98 || Math.abs(p.y) > 0.98) return 0;
+    const top = new THREE.Vector3(c.x, box.max.y, c.z).project(cam), bot = new THREE.Vector3(c.x, box.min.y, c.z).project(cam);
+    const ray = new THREE.Raycaster(camP0(), c.clone().sub(camP0()).normalize()); ray.camera = cam;
+    const hit = ray.intersectObjects(scene.children, true).find(h => !inRig(h.object) && h.object.visible !== false && !h.object.isSprite && !(h.object.material && h.object.material.transparent && h.object.material.opacity < 0.5));
+    if (hit && hit.object !== o && hit.object.parent !== o.parent && hit.distance < c.distanceTo(camP0()) - 0.3) return 0;   // hidden behind something
+    return Math.abs(top.y - bot.y) / 2 * 540;
+  };
+  const geo = sc.geo || null, world = geo ? geo.world : null;
+  const J = world && world.type === 'junction' ? geo.W : null;
+  const zebraOn = J ? world.zebra !== false : false;
+  const bands = [];                       // forbidden stopping areas: [x0, x1, z0, z1, name]
+  if (J && (zebraOn || world.stopLines !== false)) {
+    const WM = J.WM, WC = J.WC, S = J.stopZ;
+    bands.push([-WM, WM, WC + 0.3, S, 'past stop line/zebra'], [-WM, WM, -S, -WC - 0.3, 'past stop line/zebra (far arm)']);
+    bands.push([WM + 0.3, S, -WC, WC, 'zebra (right arm)'], [-S, -WM - 0.3, -WC, WC, 'zebra (left arm)']);
+  }
+  for (const p of (geo && geo.props) || []) if (p.type === 'zebra') bands.push([p.x0, p.x1, p.z - (p.w || 4) / 2, p.z + (p.w || 4) / 2, 'mid-block zebra']);
+  const prev = new Map();
+  const inBand = (P) => { for (const b of bands) for (const [x, z] of P) if (x > b[0] && x < b[1] && z > b[2] && z < b[3]) return b[4]; return null; };
+  for (const phase of ['intro', 'answer']) {
+    const D = phase === 'intro' ? sc.duration : (sc.answerDuration || 8);
+    for (let t = 0; t <= D + 1e-6; t += 0.2) {
+      sc.update(t, 0.2, phase, t);
+      if (phase === 'intro' && faces.length) {
+        scene.updateMatrixWorld(true); cam.updateMatrixWorld(true);
+        for (const o of faces) { const k = o.userData.signFace + '@' + o.parent.position.x.toFixed(1) + ',' + o.parent.position.z.toFixed(1); const v = signPx(o); if (v >= 0) signMax.set(k, Math.max(signMax.get(k) || 0, v)); }
+      }
+      const items = movers.filter(o => o.visible).map((o, i) => ({ n: 'a' + movers.indexOf(o) + ':' + (o.userData.kind || ''), r: rect(o.position.x, o.position.z, o.rotation.y, (o.userData.length || 4.5), (o.userData.width || 1.8)), me: false }));
+      if (!sc.camera && driver.rig) {
+        const R = driver.rig, y = R.rotation.y, c = Math.cos(y), s = Math.sin(y);
+        const lx = 0.35, lz = -0.75;    // our car centre relative to the eye
+        items.push({ n: 'ME', r: rect(R.position.x + lx * c + lz * s, R.position.z - lx * s + lz * c, y, 4.7, 1.8), me: true });
+      }
+      for (const it of items) {
+        const cx = it.r.reduce((a, p) => a + p[0], 0) / 4, cz = it.r.reduce((a, p) => a + p[1], 0) / 4;
+        const pv = prev.get(it.n); prev.set(it.n, [cx, cz, t, phase]);
+        if (!pv || pv[3] !== phase || Math.hypot(cx - pv[0], cz - pv[1]) > 0.06) continue;   // moving
+        const b = inBand(it.r); if (!b) continue;
+        const key = 'STOP ' + it.n + ' ' + b;
+        const h = hits.get(key) || { from: phase[0] + t.toFixed(1), to: '', real: true, stop: true };
+        h.to = phase[0] + t.toFixed(1); hits.set(key, h);
+      }
+      for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+        const A = items[i], B = items[j], m = (A.me || B.me) ? M_ME : M_AA;
+        const Ai = A.r, Bi = B.r;
+        // inflate B by m via testing overlap of B against A grown by m (approx: scale around centre)
+        const grow = (P, g) => { const cx = P.reduce((s, p) => s + p[0], 0) / 4, cz = P.reduce((s, p) => s + p[1], 0) / 4;
+          return P.map(([x, z]) => { const dx = x - cx, dz = z - cz, l = Math.hypot(dx, dz) || 1; return [x + dx / l * g, z + dz / l * g]; }); };
+        if (overlap(grow(Ai, m / 2), grow(Bi, m / 2))) {
+          const key = A.n + '~' + B.n, real = overlap(Ai, Bi);
+          const h = hits.get(key) || { from: phase[0] + t.toFixed(1), to: '', real: false };
+          h.to = phase[0] + t.toFixed(1); h.real = h.real || real; hits.set(key, h);
+        }
+      }
+    }
+  }
+  sc.update(sc.duration, 0.2, 'intro', sc.duration); scene.updateMatrixWorld(true); cam.updateMatrixWorld(true);
+  const unseen = movers.filter(o => o.visible).filter(o => { const p = o.position.clone(); p.y += 1; p.project(cam); return p.z > 1 || Math.abs(p.x) > 1 || Math.abs(p.y) > 1; })
+    .map(o => id + ': OUT OF VIEW at question end a' + movers.indexOf(o) + ':' + o.userData.kind + ' @' + o.position.x.toFixed(0) + ',' + o.position.z.toFixed(0) + '  ~~');
+  const eyeEnd = driver.rig ? driver.rig.position.x.toFixed(1) + ',' + driver.rig.position.z.toFixed(1) : '?';
+  const small = [...signMax].filter(([k, px]) => px < 30).map(([k, px]) => id + ': SIGN ' + k + ' max ' + px.toFixed(0) + 'px  eyeEnd ' + eyeEnd + (sc.camera ? ' (3rd person)' : '') + '  ## TOO SMALL');
+  return unseen.concat(small).concat([...hits].map(([k, h]) => id + ': ' + k + ' ' + h.from + '→' + h.to + (h.stop ? '  !! STOPPED IN ZONE' : h.real ? '  ** OVERLAP **' : '  close')));
+}
+(async () => {
+  out.textContent = window.__gap.rows.join(String.fromCharCode(10)) + (saved.length ? ' [resumed after ' + saved.length + ']' + String.fromCharCode(10) : '');
+  for (const id of IDS) {
+    let rows; try { rows = await check(id); } catch (e) { rows = [id + ': SKIP (' + e.message.slice(0, 40) + ')']; }
+    window.__gap.rows.push(...rows);
+    saved.push({ id, rows }); try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    out.textContent += (rows.length ? rows.join('\n') : id + ': ok') + '\n';
+  }
+  window.__gap.done = true; out.textContent += 'DONE\n';
+})();
+</script></body></html>

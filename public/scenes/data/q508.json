@@ -1,0 +1,28 @@
+{
+ "id": 508,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Оңға бұрылған кезде, Сіз автобусқа жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "2.5 «Тоқтамай жүруге тыйым салынады» белгісі стоп-сызықтың алдында тоқтап, қиылысатын жолмен жүріп келе жатқан көлік құралдарына жол беруді талап етеді. Автобус Сіз келе жатқан жолда, оның жолы Сіздің оңға бұрылуыңызбен қиылыспайды, сондықтан емтихан жауабы бойынша оған жол берудің қажеті жоқ."
+ },
+ "ru": {
+  "question": "При повороте направо уступите ли Вы дорогу автобусу?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Знак 2.5 «Движение без остановки запрещено» требует остановиться перед стоп-линией и уступить дорогу транспортным средствам, движущимся по пересекаемой дороге. Автобус находится на дороге, по которой Вы едете, и его путь не пересекается с Вашим поворотом направо, поэтому по экзаменационному ответу уступать ему не нужно."
+ },
+ "en": {
+  "question": "When turning right, will you give way to the bus?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Sign 2.5 “No passing without stopping” requires stopping at the stop line and giving way to vehicles on the crossing road. The bus is on the road you are travelling along and its path does not cross your right turn, so according to the exam answer you need not give way to it."
+ }
+}

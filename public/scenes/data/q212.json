@@ -1,0 +1,31 @@
+{
+ "id": 212,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген траекторияның қайсысы бойынша Сізге солға бұрылуға рұқсат етіледі?",
+  "options": [
+   "Тек А траекториясы бойынша",
+   "Тек В траекториясы бойынша",
+   "Көрсетілген екі траекториялар бойынша."
+  ],
+  "explanation": "ЖЖҚ 53-тармағы: бұрылыс жүру бөліктерінің қиылысынан шыққан кезде көлік құралы қарсы жүру жағында болмайтындай етіп жасалады. «А» траекториясы қиылысатын жолдың сол жақ, қарсы жағына апарады, ал «В» траекториясы талапқа сай оң жағына апарады."
+ },
+ "ru": {
+  "question": "В данной ситуации по какой из указанных траекторий Вам разрешается повернуть налево?",
+  "options": [
+   "Только по траектории «А»",
+   "Только по траектории «В»",
+   "По обеим указанным траекториям."
+  ],
+  "explanation": "Пункт 53 ПДД РК: поворот осуществляется так, чтобы при выезде с пересечения проезжих частей транспортное средство не оказалось на стороне встречного движения. Траектория «А» уводит на левую, встречную сторону пересекаемой дороги, а траектория «В» — на правую, как и требуется."
+ },
+ "en": {
+  "question": "In this situation, along which of the indicated routes are you allowed to turn left?",
+  "options": [
+   "Only along the route - A",
+   "Only along the route - B",
+   "Along both routes."
+  ],
+  "explanation": "Rule 53: a turn is made so that the vehicle does not end up on the oncoming side when leaving the intersection. Trajectory “A” leads to the left, oncoming side of the other road, while trajectory “B” leads to the right side, as required."
+ }
+}

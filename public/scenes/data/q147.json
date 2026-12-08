@@ -1,0 +1,28 @@
+{
+ "id": 147,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, тура бағыттағы қозғалыста, Сіз",
+  "options": [
+   "Жеңіл автомобильге жол беріңіз",
+   "Бірінші болып жүріңіз."
+  ],
+  "explanation": "Басымдық белгілері жоқ, бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді. Жеңіл автомобиль Сізге сол жақтан жақындап келеді, ал ол үшін Сіз оң жақтағы кедергісіз, сондықтан ол Сізге жол береді және Сіз бірінші өтесіз."
+ },
+ "ru": {
+  "question": "В данной ситуации, при движении в прямом направлении, Вы:",
+  "options": [
+   "Уступите дорогу легковому автомобилю",
+   "Проедете первым."
+  ],
+  "explanation": "Знаков приоритета нет, это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: водитель уступает дорогу транспортным средствам, приближающимся справа. Легковой автомобиль приближается к Вам слева, а для него Вы — помеха справа, поэтому он уступает Вам, и Вы проезжаете первым."
+ },
+ "en": {
+  "question": "In this situation, when driving in the forward direction, you:",
+  "options": [
+   "Give way to the motor-car",
+   "Pass first."
+  ],
+  "explanation": "There are no priority signs, so this is an intersection of equal roads. Rule 103: the driver gives way to vehicles approaching from the right. The car approaches you from the left and you are on its right, so it gives way to you and you go first."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 6,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Икемді тіркеумен сүйреу кезінде тіркеп сүйрейтін және тіркеліп сүйрелетін көлік құралдарының арасында қандай қашықтық қамтамасыз етілуі тиіс?",
+  "options": [
+   "3 м шегінде",
+   "4-6 м шегінде",
+   "7-8 м шегінде."
+  ],
+  "explanation": "ЖЖҚ 143-тармағы: иілгіш тіркемемен сүйреткенде сүйретуші мен сүйретілетін көлік құралдарының арасы төрт-алты метр шегінде болуы тиіс. Қашықтық аз болса тежеген кезде қауіпті, көп болса арқан салбырап, нашар көрінеді."
+ },
+ "ru": {
+  "question": "При буксировке на гибкой сцепке какое расстояние должно быть обеспечено между буксирующим и буксируемым транспортными средствами?",
+  "options": [
+   "В пределах 3 м",
+   "В пределах 4 - 6 м",
+   "В пределах 7 - 8 м."
+  ],
+  "explanation": "Пункт 143 ПДД РК: при буксировке на гибкой сцепке расстояние между буксирующим и буксируемым транспортными средствами должно быть в пределах четырёх–шести метров. Меньшее расстояние опасно при торможении, большее — трос провисает и плохо виден."
+ },
+ "en": {
+  "question": "What distance should be provided between towing and towed vehicles, when towing a vehicle on a flexible hitch?",
+  "options": [
+   "within 3 m",
+   "within 4 - 6 m",
+   "within 7 - 8 m."
+  ],
+  "explanation": "Rule 143: when towing with a flexible tow line, the distance between the towing and towed vehicles must be four to six metres. A shorter gap is dangerous when braking; a longer one lets the rope sag and makes it hard to see."
+ }
+}

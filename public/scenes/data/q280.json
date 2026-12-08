@@ -1,0 +1,28 @@
+{
+ "id": 280,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге оңға бұрылуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созып, Сізге кеудесімен тұр. ЖЖҚ 33-тармағы бойынша кеуде жағынан барлық көлік құралдарына тек оңға жүруге рұқсат етіледі, сондықтан оңға бұрылуға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам поворот направо?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд и стоит к Вам грудью. По пункту 33 ПДД РК со стороны груди всем транспортным средствам разрешено движение только направо, поэтому поворачивать направо можно."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to turn right?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward and is facing you. Under Rule 33, from the controller’s front all vehicles may only turn right, so you may turn right."
+ }
+}

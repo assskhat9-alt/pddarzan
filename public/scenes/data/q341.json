@@ -1,0 +1,31 @@
+{
+ "id": 341,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сіз \tелді \tмекеннен \tтыс \tжерде \tжүк \tкөлігін \tозғаннан \tкейін \tқай \tжолақ \tбойынша қозғалысты жалғастырасыз?",
+  "options": [
+   "Шеткі оң жолақта",
+   "Кез келген жолақ бойынша",
+   "Сол жақ жолақта."
+  ],
+  "explanation": "ЖЖҚ 63-тармағы: елді мекендерден тыс жерде жүргізушілер көлік құралдарын жүру бөлігінің оң жиегіне жақын жүргізеді және оң жақ жолақтар бос болғанда сол жақтарын алмайды. Жүк көлігін озып болған соң, шеткі оң жақ жолаққа қайту керек."
+ },
+ "ru": {
+  "question": "По какой полосе Вы продолжите движение после опережения грузового автомобиля вне населенного пункта?",
+  "options": [
+   "По крайней правой полосе",
+   "По любой полосе",
+   "По левой полосе."
+  ],
+  "explanation": "Пункт 63 ПДД РК: вне населённых пунктов водители ведут транспортные средства ближе к правому краю проезжей части и не занимают левые полосы при свободных правых. Закончив опережение грузовика, нужно вернуться в крайнюю правую полосу."
+ },
+ "en": {
+  "question": "Along which lane will you continue driving after the overtaking a heavy goods vehicle outside the populated area?",
+  "options": [
+   "Along the right-hand lane",
+   "Along any of the lanes",
+   "Along the left-hand lane."
+  ],
+  "explanation": "Rule 63: outside built-up areas drivers keep close to the right edge and do not use the left lanes while the right ones are free. After passing the truck you must return to the far right lane."
+ }
+}

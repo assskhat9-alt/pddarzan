@@ -1,0 +1,28 @@
+{
+ "id": 214,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, солға бұрылған кезде Сіз:",
+  "options": [
+   "Қиылысты бірінші болып өтесіз",
+   "Жүк автомобиліне жол беріңіз."
+  ],
+  "explanation": "7.13 тақтайшасы бар 2.1 белгісі басты жолдың оңға, жүк көлігіне қарай бұрылатынын, ал солға екінші дәрежелі жол кететінін көрсетеді. Солға бұрылғанда Сіз басты жолдан шығасыз, ал жүк көлігі басты жолмен келеді. Басты жолдағы жүргізушілер өзара маңызы бірдей жолдар қағидасын басшылыққа алады (ЖЖҚ 102-тармағы): жүк көлігі оң жақтан жақындап келеді, сондықтан жолды Сіз бересіз."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте налево, Вы:",
+  "options": [
+   "Проедете перекрёсток первым",
+   "Уступите дорогу грузовому автомобилю."
+  ],
+  "explanation": "Знак 2.1 с табличкой 7.13 показывает, что главная дорога поворачивает направо, к грузовику, а налево уходит второстепенная. Поворачивая налево, Вы съезжаете с главной дороги, а грузовик едет по главной. Между водителями на главной дороге действуют правила равнозначных дорог (п. 102 ПДД РК): грузовик приближается справа, поэтому уступаете Вы."
+ },
+ "en": {
+  "question": "In this situation, when turning left, you give way:",
+  "options": [
+   "Be the first to cross the intersection",
+   "Give way to the heavy goods vehicle."
+  ],
+  "explanation": "Sign 2.1 with plate 7.13 shows that the main road turns right towards the truck, while the secondary road goes left. Turning left, you leave the main road, and the truck is on the main road. Drivers on the main road follow the equal-roads rule among themselves (Rule 102): the truck approaches from the right, so you give way."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 173,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қай бағытта жүруді жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура және солға",
+   "Тек тура, солға және кері бағытта."
+  ],
+  "explanation": "Сіздің жолағыңыздағы 1.18 жол таңбасы тура және солға жүруге рұқсат береді. Кері бұрылуға тек шеткі сол жақ жолақтағы солға бұрылу бағыттауышы ғана рұқсат береді, ал Сіздің жолағыңыз шеткі сол жақ емес. Сондықтан тек тура немесе солға жүруге болады."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или налево",
+   "Только прямо, налево и в обратном направлении."
+  ],
+  "explanation": "Разметка 1.18 на Вашей полосе разрешает движение прямо и налево. Разворот разрешает только стрелка поворота налево из крайней левой полосы, а Ваша полоса не крайняя левая. Поэтому можно ехать только прямо или налево."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction and to the left",
+   "Only in the forward direction, to the left and in the opposite direction."
+  ],
+  "explanation": "Marking 1.18 in your lane permits straight ahead and left. Only a left-turn arrow in the extreme left lane also permits a U-turn, and your lane is not the extreme left one. So you may only go straight or left."
+ }
+}

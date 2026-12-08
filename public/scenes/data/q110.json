@@ -1,0 +1,34 @@
+{
+ "id": 110,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Аталған көлік құралдарының жүргізушілерінің тұрақтың белгіленген Ережелерін кім бұзады?",
+  "options": [
+   "Мотоцикл және жеңіл автомобиль жүргізушілері",
+   "Жүк автомобилінің жүргізушісі",
+   "Барлығы бұзады",
+   "Ешкім бұзбайды."
+  ],
+  "explanation": "ЖЖҚ 85-тармағы: тротуардың шетіне оған толық немесе ішінара кіріп тұраққа қоюға тек жеңіл автомобильдерге, мотоциклдерге, мопедтерге және велосипедтерге рұқсат етіледі. Мотоцикл мен жеңіл автомобиль дұрыс тұр, ал жүк автомобилі тротуарға шығып, тұрақ қағидасын бұзып тұр."
+ },
+ "ru": {
+  "question": "Кто из указанных водителей транспортных средств нарушает установленные правила стоянки?",
+  "options": [
+   "Водители мотоцикла и легкового автомобиля",
+   "Водитель грузового автомобиля",
+   "Все нарушают",
+   "Никто не нарушает."
+  ],
+  "explanation": "Пункт 85 ПДД РК: стоянка на краю тротуара с полным или частичным заездом на него разрешается только легковым автомобилям, мотоциклам, мопедам и велосипедам. Мотоцикл и легковой автомобиль стоят правильно, а грузовой автомобиль заехал на тротуар и нарушает правила стоянки."
+ },
+ "en": {
+  "question": "Which of these vehicle drivers violate the parking rules?",
+  "options": [
+   "Motorcycle and motor-car drivers",
+   "A heavy goods vehicle driver",
+   "Everyone violates",
+   "Nobody violates."
+  ],
+  "explanation": "Rule 85: parking on the edge of the sidewalk with full or partial mounting is allowed only for cars, motorcycles, mopeds and bicycles. The motorcycle and the car are parked correctly, but the truck has driven onto the sidewalk and is breaking the parking rules."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 344,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге жолаушыны отырғызу үшін тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 4-тармақшасы тұтас жол таңбасына немесе жүру бөлігінің қарсы жиегіне дейінгі қашықтық 3 м-ден аз болса, тоқтауға тыйым салады. Мұнда 3 м, яғни одан кем емес қашықтық қалады және басқа тыйым жоқ. Сондықтан жолаушыны отырғызу үшін тоқтауға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам остановка для посадки пассажира?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 87, пп. 4 ПДД РК запрещает остановку, если расстояние до сплошной линии разметки или противоположного края проезжей части менее 3 м. Здесь остаётся 3 м, то есть не меньше, и других запретов нет. Поэтому остановиться для посадки пассажира можно."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to stop for a passenger pick up?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 87(4) bans stopping if the distance to a solid line or the opposite edge of the road is less than 3 m. Here 3 m remains, which is not less, and there are no other restrictions. So you may stop to pick up a passenger."
+ }
+}

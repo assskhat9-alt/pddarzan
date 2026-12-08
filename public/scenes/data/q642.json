@@ -1,0 +1,28 @@
+{
+ "id": 642,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Тура бағытта қозғалғанда, Сіз жол қиылысын өтесіз:",
+  "options": [
+   "Бірінші",
+   "Екінші."
+  ],
+  "explanation": "Бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: мұндай қиылыста трамвай жүру бағытына қарамастан рельссіз көлік құралдарынан басым болады. Сондықтан алдымен трамвай өтеді, ал Сіз екінші боласыз."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении Вы проедете перекрёсток:",
+  "options": [
+   "Первым",
+   "Вторым."
+  ],
+  "explanation": "Это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: на таком перекрёстке трамвай имеет преимущество перед безрельсовыми транспортными средствами независимо от направления его движения. Поэтому сначала проезжает трамвай, а Вы — вторым."
+ },
+ "en": {
+  "question": "When driving in the forward direction, you will pass the intersection:",
+  "options": [
+   "First",
+   "Second."
+  ],
+  "explanation": "This is an intersection of equal roads. Rule 103: at such an intersection a tram has priority over trackless vehicles whatever its direction. So the tram goes first and you go second."
+ }
+}

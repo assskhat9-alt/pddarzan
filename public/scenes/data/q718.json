@@ -1,0 +1,28 @@
+{
+ "id": 718,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, бағдаршамның жасыл сигналы қосылған кезде, Сіз:",
+  "options": [
+   "Ескерту дыбыстық сигнал беру арқылы қозғалысты бастаңыз",
+   "Жаяу жүргіншілерге жол беріп, қозғалысты бастаңыз."
+  ],
+  "explanation": "Рұқсат беретін сигнал қосылғанда жүргізуші осы бағыттың жүру бөлігінен өтуді аяқтамаған жаяу жүргіншілерге жол береді (ЖЖҚ 99, 108-тармақтары). Жаяу жүргіншілер әлі өткелде, сондықтан оларды өткізгеннен кейін ғана қозғалуға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации, при включении зеленого сигнала светофора, Вы:",
+  "options": [
+   "Начнёте движение, подав предупредительный звуковой сигнал",
+   "Начнёте движение, уступив дорогу пешеходам."
+  ],
+  "explanation": "При включении разрешающего сигнала водитель уступает дорогу пешеходам, не закончившим переход проезжей части данного направления (пп. 99, 108 ПДД РК). Пешеходы ещё на переходе, поэтому трогаться можно, только пропустив их."
+ },
+ "en": {
+  "question": "In this situation, when the green signal of the traffic light is switched on, you:",
+  "options": [
+   "Start driving with a warning beep",
+   "Start driving after giving way to pedestrians."
+  ],
+  "explanation": "When the light turns green, the driver gives way to pedestrians still crossing in that direction (Rules 99 and 108). The pedestrians are still on the crossing, so you may move off only after letting them pass."
+ }
+}

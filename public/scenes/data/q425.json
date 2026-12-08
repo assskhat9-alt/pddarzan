@@ -1,0 +1,28 @@
+{
+ "id": 425,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге солға бұрылуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Реттеуші Сізге кеудесімен немесе арқасымен тұр, ал бұл жақтардан барлық көлік құралдарының жүруіне тыйым салынған (ЖЖҚ 33-тармағы). Реттеушінің сигналдары бағдаршам сигналдарынан басым (38-тармақ), сондықтан солға бұрылуға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить поворот налево?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Регулировщик стоит к Вам грудью или спиной, а с этих сторон движение всех транспортных средств запрещено (п. 33 ПДД РК). Сигналы регулировщика имеют приоритет над сигналами светофора (п. 38), поэтому повернуть налево нельзя."
+ },
+ "en": {
+  "question": "Are you allowed to turn left?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "The traffic controller is facing you with chest or back, and from these sides all vehicles are prohibited from moving (Rule 33). The controller’s signals take priority over traffic lights (Rule 38), so you may not turn left."
+ }
+}

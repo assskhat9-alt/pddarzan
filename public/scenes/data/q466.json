@@ -1,0 +1,28 @@
+{
+ "id": 466,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Автобусты басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Сіз басты жолмен келе жатырсыз (2.1 белгісі), ол тура өтеді. ЖЖҚ 81-тармағының 2-тармақшасы реттелмейтін жол қиылыстарында тек бағытын өзгертетін басты жолмен немесе басты болып табылмайтын жолмен жүргенде басып озуға тыйым салады. Сондықтан автобусты басып озуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам совершить обгон автобуса?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Вы едете по главной дороге (знак 2.1), и она идёт прямо. Пункт 81, пп. 2 ПДД РК запрещает обгон на нерегулируемых перекрёстках только при движении по главной дороге, меняющей направление, или по дороге, не являющейся главной. Поэтому обгон автобуса разрешается."
+ },
+ "en": {
+  "question": "Are you allowed to overtake the bus?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "You are on the main road (sign 2.1), which goes straight on. Rule 81(2) bans overtaking at unregulated intersections only when driving on a main road that changes direction or on a road that is not the main one. So overtaking the bus is allowed."
+ }
+}

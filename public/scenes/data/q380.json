@@ -1,0 +1,31 @@
+{
+ "id": 380,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге жеңіл көлікті жүргізгенде тракторды басып озуға рұқсат етіле ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер трактордың жылдамдығы 30 км/сағ кем болса, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.22 белгісі тек жүк автомобильдеріне қатысты және жеңіл автомобильді шектемейді. Бірақ жолдың ортасында 1.1 тұтас сызығы салынған, ал оны кесіп өтуге тыйым салынған. Мұнда қарсы жолаққа шығып басып озу мүмкін емес, сондықтан оған тыйым салынады."
+ },
+ "ru": {
+  "question": "Разрешается \tли \tВам \tсовершить \tобгон \tтрактора \tпри \tуправлении \tлегковым автомобилем?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если скорость трактора менее 30 км/час",
+   "Запрещается."
+  ],
+  "explanation": "Знак 3.22 касается только грузовых автомобилей и легковой автомобиль не ограничивает. Но посередине дороги нанесена сплошная линия 1.1, а пересекать её запрещено. Обгон с выездом на встречную полосу здесь невозможен, поэтому он запрещён."
+ },
+ "en": {
+  "question": "Are you allowed to overtake the tractor when driving a motor-car?",
+  "options": [
+   "Allowed",
+   "Allowed if the tractor speed is less than 30 km/h",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.22 applies only to trucks and does not restrict a car. But a solid line 1.1 runs down the middle of the road, and it may not be crossed. Overtaking into the oncoming lane is impossible here, so it is prohibited."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 277,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Келесі қашықтықтардың қайсысы бүйірлік аралық деп саналады?",
+  "options": [
+   "Тек А",
+   "Тек В",
+   "Тек C."
+  ],
+  "explanation": "ЖЖҚ 69-тармағы алда жүріп келе жатқан көлік құралына дейінгі арақашықтықты және қажетті бүйір аралықты сақтауға міндеттейді. Бүйір аралық — қатар жүріп келе жатқан көлік құралдарының бүйір жақтарының арасындағы қашықтық, яғни «В» кесіндісі. «А» және «С» кесінділері — алдағы автомобильдерге дейінгі арақашықтықтар."
+ },
+ "ru": {
+  "question": "Какое из указанных расстояний считается боковым интервалом?",
+  "options": [
+   "Только «А»",
+   "Только «В»",
+   "Только «С»."
+  ],
+  "explanation": "Пункт 69 ПДД РК обязывает соблюдать дистанцию до движущегося впереди транспортного средства и необходимый боковой интервал. Боковой интервал — это расстояние между боковыми сторонами транспортных средств, движущихся рядом, — отрезок «В». Отрезки «А» и «С» — это дистанции до впереди идущих автомобилей."
+ },
+ "en": {
+  "question": "Which of the following distances to be considered a lateral separation?",
+  "options": [
+   "Only - A",
+   "Only - B",
+   "Only - C."
+  ],
+  "explanation": "Rule 69 requires keeping a distance to the vehicle ahead and the necessary side clearance. Side clearance is the distance between the sides of vehicles travelling alongside each other — segment “B”. Segments “A” and “C” are distances to the cars ahead."
+ }
+}

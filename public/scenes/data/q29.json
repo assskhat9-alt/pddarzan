@@ -1,0 +1,31 @@
+{
+ "id": 29,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда Сіз жеңіл автомобильге жол беруге міндеттісіз бе?",
+  "options": [
+   "Міндеттісіз",
+   "Иә, міндеттісіз, себебі ол оң жағынан жақындап келеді",
+   "Міндетті емессіз."
+  ],
+  "explanation": "Мұнда басымдық белгілері де, екпін алу жолағы да жоқ, ал Сіздің автомобиліңіз бен оң жақтан кіріп келе жатқан автомобильдің траекториялары қиылысады. ЖЖҚ 56-тармағы: траекториялар қиылысып, өту кезектілігі Қағидалармен белгіленбеген жағдайда, көлік құралы өзіне оң жақтан жақындап келе жатқан жүргізуші жол береді. Сондықтан жолды Сіз бересіз."
+ },
+ "ru": {
+  "question": "В данной ситуации обязаны ли Вы уступить дорогу легковому автомобилю?",
+  "options": [
+   "Обязаны",
+   "Да, обязаны, так как он приближается с правой стороны",
+   "Не обязаны."
+  ],
+  "explanation": "Здесь нет знаков приоритета и полосы разгона, а траектории Вашего автомобиля и автомобиля, въезжающего справа, пересекаются. Пункт 56 ПДД РК: если траектории пересекаются, а очередность проезда Правилами не определена, дорогу уступает водитель, к которому транспортное средство приближается справа. Поэтому уступаете Вы."
+ },
+ "en": {
+  "question": "In this situation, are you obliged to give way to the motor-car?",
+  "options": [
+   "Are obliged",
+   "Yes, obligated, as he approaches from the right side",
+   "Not required."
+  ],
+  "explanation": "There are no priority signs or acceleration lane here, and your path crosses that of the car entering from the right. Rule 56: when paths cross and the order is not set by the Rules, the driver who has the other vehicle approaching from the right gives way. So you give way."
+ }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D видео-сұрақ — PDD ARZAN</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #6c47ff; --accent-soft: #efeaff; --ink: #1b1736; --sub: #4a4566; --muted: #7a7594;
+    --bg: #f5f4fb; --card: #fff; --border: #e7e3f5;
+    --ok: #16a34a; --ok-soft: #dcfce7; --bad: #dc2626; --bad-soft: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 20px 16px 40px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  .brand { font-family: Montserrat, sans-serif; font-weight: 800; font-size: 18px; color: var(--accent); }
+  .lang { display: flex; background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 3px; }
+  .lang button { border: 0; background: none; padding: 6px 12px; border-radius: 999px; font: 600 13px Inter, sans-serif; color: var(--sub); cursor: pointer; }
+  .lang button.on { background: var(--accent); color: #fff; }
+  .num { text-align: center; color: var(--muted); font-size: 15px; margin: 6px 0 4px; }
+  h1 { font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(19px, 2.4vw, 28px); line-height: 1.25; text-align: center; margin: 0 auto 18px; max-width: 900px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+  .stage { position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #cfe0ee; box-shadow: 0 16px 40px rgba(27,23,54,.12); }
+  .wm { position: absolute; left: 14px; bottom: 10px; font: 800 14px Montserrat, sans-serif; color: rgba(255,255,255,.55); letter-spacing: .04em; pointer-events: none; text-shadow: 0 1px 2px rgba(0,0,0,.3); }
+  .badge { position: absolute; right: 12px; top: 12px; background: rgba(27,23,54,.6); color: #fff; font: 600 12px Inter, sans-serif; padding: 5px 10px; border-radius: 999px; pointer-events: none; }
+  .opts { display: flex; flex-direction: column; gap: 12px; }
+  .opt { text-align: left; border: 1.5px solid var(--border); background: var(--card); border-radius: 14px; padding: 16px 18px; font: 500 15.5px/1.4 Inter, sans-serif; color: var(--ink); cursor: pointer; box-shadow: 0 1px 2px rgba(27,23,54,.05); transition: border-color .15s, background .15s, transform .1s; }
+  .opt b { margin-right: 6px; }
+  .opt:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .opt:active:not(:disabled) { transform: scale(.99); }
+  .opt:disabled { cursor: default; }
+  .opt.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .opt.bad { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .expl { display: none; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
+  .expl.show { display: block; }
+  .expl h3 { margin: 0 0 8px; font: 700 15px Montserrat, sans-serif; }
+  .expl p { margin: 0; color: var(--sub); font-size: 14.5px; line-height: 1.55; }
+  .row { display: flex; gap: 10px; margin-top: 4px; }
+  .btn { border: 0; background: var(--accent); color: #fff; font: 600 14px Inter, sans-serif; padding: 11px 16px; border-radius: 12px; cursor: pointer; }
+  .btn.ghost { background: var(--accent-soft); color: var(--accent); }
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; gap: 14px; }
+    .stage { border-radius: 14px; }
+    .wrap { padding-top: 12px; }
+  }
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="index.html" style="text-decoration:none">← PDD ARZAN</a>
+    <div class="lang" id="lang">
+      <button data-l="kk" class="on">KZ</button><button data-l="ru">RU</button><button data-l="en">EN</button>
+    </div>
+  </div>
+  <div class="num" id="num"></div>
+  <h1 id="q"></h1>
+  <div class="grid">
+    <div class="stage" id="stage">
+      <div class="wm">PDD ARZAN</div>
+      <div class="badge" id="badge">3D</div>
+    </div>
+    <div class="opts">
+      <div id="opts" class="opts"></div>
+      <div class="expl" id="expl"><h3 id="explTitle"></h3><p id="explText"></p></div>
+      <div class="row">
+        <button class="btn ghost" id="reset" style="display:none"></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module">
+  import { mountScene } from './kit.js';
+  // ?q=1 → q1.js, default q313.js
+  const qid = (new URLSearchParams(location.search).get('q') || '313').replace(/\D/g, '') || '313';
+  const mod = await import(`./q${qid}.js`);
+  const { build } = mod;
+  // texts come from the module or from data/q<ID>.json (generated by scripts/scenes-data.js)
+  const question = mod.question || await fetch(`./data/q${qid}.json`).then(r => r.json());
+
+  const T = {
+    kk: { num: 'Сұрақ', expl: 'Түсіндірме', replay: '↻ Қайта ойнату', reset: 'Қайта жауап беру', unit: 'км/сағ' },
+    ru: { num: 'Вопрос', expl: 'Объяснение', replay: '↻ Повторить', reset: 'Ответить заново', unit: 'км/ч' },
+    en: { num: 'Question', expl: 'Explanation', replay: '↻ Replay', reset: 'Answer again', unit: 'km/h' }
+  };
+  let lang = 'kk', answered = -1;
+  const $ = (id) => document.getElementById(id);
+  const player = mountScene($('stage'), build);
+
+  function render() {
+    const d = question[lang], t = T[lang];
+    $('num').textContent = `${t.num} ${question.id}`;
+    $('q').textContent = d.question;
+    $('reset').textContent = t.reset;
+    $('explTitle').textContent = t.expl;
+    $('explText').textContent = d.explanation;
+    const box = $('opts');
+    box.innerHTML = '';
+    d.options.forEach((o, i) => {
+      const b = document.createElement('button');
+      b.className = 'opt';
+      b.innerHTML = `<b>${'ABCDEF'[i]}.</b>`;
+      b.append(o);
+      if (answered >= 0) {
+        b.disabled = true;
+        if (i === question.correctIndex) b.classList.add('ok');
+        else if (i === answered) b.classList.add('bad');
+      }
+      b.onclick = () => { answered = i; render(); player.playAnswer(); };
+      box.appendChild(b);
+    });
+    $('expl').classList.toggle('show', answered >= 0);
+    $('reset').style.display = answered >= 0 ? '' : 'none';
+    document.documentElement.lang = lang;
+  }
+  $('lang').onclick = (e) => {
+    const l = e.target.dataset.l;
+    if (!l) return;
+    lang = l;
+    [...$('lang').children].forEach(b => b.classList.toggle('on', b.dataset.l === l));
+    render();
+  };
+  $('reset').onclick = () => { answered = -1; render(); player.restart(); };
+  render();
+</script>
+</body>
+</html>

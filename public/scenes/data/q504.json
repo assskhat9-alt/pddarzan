@@ -1,0 +1,34 @@
+{
+ "id": 504,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек солға",
+   "Тек тура, солға немесе кері бағытта",
+   "Тек солға немесе кері бағытта",
+   "Барлық бағыттарда рұқсат етіледі."
+  ],
+  "explanation": "Негізгі жасыл сигнал тура жүруге рұқсат береді (ЖЖҚ 26-тармағы), ал сол жақ қосымша секциядағы жасыл бағыттауыш — солға бұрылуға. Солға бұрылуға рұқсат беретін бағыттауыш кері бұрылуға да рұқсат береді (25-тармақ). Сондықтан тура, солға жүруге немесе кері бұрылуға болады."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только налево",
+   "Только прямо, налево или в обратном направлении",
+   "Только налево или в обратном направлении",
+   "Разрешается во всех направлениях."
+  ],
+  "explanation": "Основной зелёный сигнал разрешает движение прямо (п. 26 ПДД РК), а зелёная стрелка в левой дополнительной секции — поворот налево. Стрелка, разрешающая поворот налево, разрешает и разворот (п. 25). Поэтому можно ехать прямо, налево или развернуться."
+ },
+ "en": {
+  "question": "In which directions are you allowed to driving?",
+  "options": [
+   "Only to the left",
+   "Only in the forward direction, to the left or in the opposite direction",
+   "Only to the left or in the opposite direction",
+   "Allowed in all directions."
+  ],
+  "explanation": "The main green signal permits straight ahead (Rule 26), and the green arrow in the left additional section permits a left turn. An arrow permitting a left turn also permits a U-turn (Rule 25). So you may go straight, left or make a U-turn."
+ }
+}

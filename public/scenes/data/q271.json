@@ -1,0 +1,31 @@
+{
+ "id": 271,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, жеңіл автомобиль жүргізушісіне басып озуды бастауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Қарсы көлік құралдарына кедергі келтірмейтініне көз жеткізгеннен кейін рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Артта ешкім басып озуды бастаған жоқ, жол таңбасы басып озуға тыйым салмайды. ЖЖҚ 77-тармағы басып озар алдында қарсы жолақтың басып озуға жеткілікті қашықтықта бос екеніне, маневр қарсы келе жатқандарға және артта келе жатқандарға кедергі келтірмейтініне, ал басып озғаннан кейін өз жолағыңа оралуға болатынына көз жеткізуді талап етеді. Сондықтан осыған көз жеткізіп, басып озуды бастауға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли водителю легкового автомобиля начать обгон?",
+  "options": [
+   "Разрешается",
+   "Разрешается, \tубедившись, что не создаёт помех встречным транспортным средствам",
+   "Запрещается."
+  ],
+  "explanation": "Сзади никто не начал обгон, разметка обгон не запрещает. Пункт 77 ПДД РК требует перед обгоном убедиться, что встречная полоса свободна на достаточном для обгона расстоянии и манёвр не создаст помех встречным и движущимся позади, а после обгона можно вернуться на свою полосу. Поэтому начать обгон можно, убедившись в этом."
+ },
+ "en": {
+  "question": "In this situation, is the motor-car driver allowed to start overtaking?",
+  "options": [
+   "Allowed",
+   "Allowed, if there is no hampering of oncoming vehicles movement",
+   "Prohibited."
+  ],
+  "explanation": "Nobody behind has started overtaking, and the markings do not ban it. Rule 77 requires making sure before overtaking that the oncoming lane is clear for a sufficient distance, the manoeuvre will not hinder oncoming or following vehicles and you can return to your lane afterwards. So you may start overtaking once you are sure of this."
+ }
+}

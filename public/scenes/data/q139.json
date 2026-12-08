@@ -1,0 +1,31 @@
+{
+ "id": 139,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда бұрылыстың қандай көрсеткішімен және қандай қозғалыс жолағынан,Сізге көрсетілген жол қиылысына кіруге рұқсат етіледі?",
+  "options": [
+   "Бұрылыстың оң көрсеткіші қосылған оң қозғалыс жолағынан ғана",
+   "Бұрылыстың оң жақ көрсеткіші қосылған сол қозғалыс жолағынан ғана",
+   "Бұрылыстың оң көрсеткішін міндетті түрде қоса отырып, кез келген қозғалыс жолағынан."
+  ],
+  "explanation": "ЖЖҚ 52-тармағы айналмалы қозғалыс ұйымдастырылған жол қиылысына кіру үшін ерекшелік жасайды: бұл кезде шеткі оң жақ қалыпқа шығу міндетті емес, сондықтан кез келген жолақтан кіруге болады. Шеңберге кіру — оңға бұрылу, ал маневр алдында жүргізуші тиісті бағыттың бұрылыс көрсеткішімен, яғни оң жақ көрсеткішпен сигнал береді (47-тармақ)."
+ },
+ "ru": {
+  "question": "В данной ситуации с каким указателем поворота и с какой полосы движения Вам разрешается въезд на указанный перекрёсток?",
+  "options": [
+   "Только с правой полосы движения со включённым правым указателем поворота",
+   "Только с левой полосы движения со включённым правым указателем поворота",
+   "С любой полосы движения с обязательным включением правого указателя поворота."
+  ],
+  "explanation": "Пункт 52 ПДД РК делает исключение для въезда на перекрёсток с круговым движением: занимать крайнее правое положение при этом не обязательно, поэтому въезжать можно с любой полосы. Въезд на круг — это поворот направо, а перед манёвром водитель подаёт сигнал указателем поворота соответствующего направления (п. 47), то есть правым."
+ },
+ "en": {
+  "question": "In this situation, with which direction indicator and from which lane are you allowed to enter the indicated intersection?",
+  "options": [
+   "Only from the right lane with the turned on right direction indicator",
+   "Only from the left lane with the turned on right direction indicator",
+   "From any lane with the turned on right direction indicator."
+  ],
+  "explanation": "Rule 52 makes an exception for entering a roundabout: you do not have to take the extreme right position, so you may enter from any lane. Entering the roundabout is a right turn, and before a manoeuvre the driver signals with the matching indicator (Rule 47), i.e. the right one."
+ }
+}

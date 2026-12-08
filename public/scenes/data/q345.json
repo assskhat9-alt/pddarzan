@@ -1,0 +1,28 @@
+{
+ "id": 345,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Оңға бұрылған кезде, Сіз:",
+  "options": [
+   "Тоқтаңыз және реттеушінің рұқсат ету сигналын күтіңіз",
+   "Трамвайға жол беру арқылы жол қиылысын өтесіз."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның сол бүйірі жағындасыз: трамвайға солға, ал рельссіз көлік құралдарына барлық бағытта жүруге рұқсат етіледі (ЖЖҚ 33-тармағы). Сигнал трамвай мен рельссіз көлік құралдарына бір мезгілде жүруге рұқсат етсе, трамвай басым (97-тармақ), сондықтан оңға бұрылғанда трамвайға жол беру керек."
+ },
+ "ru": {
+  "question": "При повороте направо Вы:",
+  "options": [
+   "Остановитесь и дождётесь разрешающего сигнала регулировщика",
+   "Проедете перекрёсток, уступив дорогу трамваю."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы находитесь со стороны его левого бока: трамваю разрешено движение налево, а безрельсовым транспортным средствам — во всех направлениях (п. 33 ПДД РК). Если сигнал разрешает движение одновременно трамваю и безрельсовым транспортным средствам, трамвай имеет преимущество (п. 97), поэтому, поворачивая направо, нужно уступить трамваю."
+ },
+ "en": {
+  "question": "When turning right, you:",
+  "options": [
+   "Stop and wait for the permissive signal of the traffic controller",
+   "Pass the intersection after giving way to the tram."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward and you are on the controller’s left side: the tram may turn left and trackless vehicles may go in all directions (Rule 33). When a signal allows trams and trackless vehicles to move at the same time, the tram has priority (Rule 97), so when turning right you must give way to the tram."
+ }
+}

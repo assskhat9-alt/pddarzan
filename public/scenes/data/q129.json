@@ -1,0 +1,34 @@
+{
+ "id": 129,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда аталған жердің қай жерінде тоқтауға тыйым салынбайды?",
+  "options": [
+   "Тек - А",
+   "Тек – В",
+   "Аталған екі жерде де рұқсат етіледі",
+   "Аталған екі жерде де тыйым салынады."
+  ],
+  "explanation": "3.27 «Тоқтауға тыйым салынған» белгісі жүру бөлігінің жиегіндегі сары тұтас 1.4 жол таңбасымен бірге тоқтауға және тұраққа қоюға тыйым салынған орынды белгілейді. «А» орны осы жол таңбасы әрекет ететін аймақта, ал «В» орны одан тыс, сондықтан тоқтауға тек сол жерде тыйым салынбайды."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком из указанных мест Вам не запрещается остановка?",
+  "options": [
+   "Только «А»",
+   "Только «В»",
+   "Разрешается в обоих указанных местах",
+   "Запрещается в обоих указанных местах."
+  ],
+  "explanation": "Знак 3.27 «Остановка запрещена» вместе с жёлтой сплошной разметкой 1.4 у края проезжей части обозначает место, где запрещены остановка и стоянка. Место «А» находится в зоне действия этой разметки, а место «В» — за её пределами, поэтому остановка не запрещена только там."
+ },
+ "en": {
+  "question": "In this situation, at which of these locations you are not prohibited to stop?",
+  "options": [
+   "Only - A",
+   "Only - B",
+   "Allowed at both specified locations",
+   "Prohibited at both specified locations."
+  ],
+  "explanation": "Sign 3.27 “No stopping” together with yellow solid marking 1.4 along the edge of the road marks a place where stopping and parking are banned. Place “A” is within this marking, while place “B” is outside it, so stopping is not banned only there."
+ }
+}

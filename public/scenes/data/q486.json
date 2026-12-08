@@ -1,0 +1,28 @@
+{
+ "id": 486,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Көрсетілген жерде Сізге тоқтауға болады ма?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Тұтас сызықтан жиекке дейінгі жүру бөлігінің ені — 3,5 м, ал автомобильдің өзі шамамен 2 м алады. Демек, тоқтаған автомобиль мен тұтас сызықтың арасында 3 м-ден аз қалады, ал бұған тыйым салынған (ЖЖҚ 87-тармағы, 4-тармақша)."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Ширина проезжей части от сплошной линии до края — 3,5 м, а сам автомобиль занимает около 2 м. Значит, между остановившимся автомобилем и сплошной линией останется меньше 3 м, а это запрещено (п. 87, пп. 4 ПДД РК)."
+ },
+ "en": {
+  "question": "Are you allowed to stop at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "The road is 3.5 m wide from the solid line to the edge, and the car itself takes about 2 m. So less than 3 m would remain between the stopped car and the solid line, which is prohibited (Rule 87(4))."
+ }
+}

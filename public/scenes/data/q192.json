@@ -1,0 +1,34 @@
+{
+ "id": 192,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда, қандай бағыт бойынша Сізге қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура және солға",
+   "Тек солға",
+   "Барлық бағыттарда қозғалуға тыйым салынады."
+  ],
+  "explanation": "Бағдаршамның негізгі сигналы қызыл, сондықтан тура және солға жүруге болмайды (ЖЖҚ 24-тармағы). Қосымша секцияның жасыл бағыттауышы тек оңға бұрылуға рұқсат береді (25-тармақ), бірақ оңға тек шеткі оң жақ жолақтан бұрылуға болады (52-тармақ), ал Сіз сол жақ жолақтасыз. Сондықтан қазір барлық бағытта жүруге тыйым салынады."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо и налево",
+   "Только налево",
+   "Запрещается движение во всех направлениях."
+  ],
+  "explanation": "Основной сигнал светофора красный, поэтому ехать прямо и налево нельзя (п. 24 ПДД РК). Зелёная стрелка дополнительной секции разрешает только поворот направо (п. 25), но поворачивать направо можно лишь из крайней правой полосы (п. 52), а Вы находитесь в левой. Поэтому сейчас движение запрещено во всех направлениях."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction and to the left",
+   "Only to the left",
+   "Traffic is prohibited in all directions."
+  ],
+  "explanation": "The main signal is red, so you may not go straight or left (Rule 24). The green arrow of the additional section permits only a right turn (Rule 25), but a right turn may be made only from the right-hand lane (Rule 52), and you are in the left lane. So for now all directions are closed to you."
+ }
+}

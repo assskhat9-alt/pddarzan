@@ -1,0 +1,37 @@
+{
+ "id": 294,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек тура және оңға",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созып, Сізге кеудесімен тұр. ЖЖҚ 33-тармағы бойынша кеуде жағынан барлық көлік құралдарына тек оңға жүруге рұқсат етіледі. Реттеушінің сигналдары бағдаршам сигналдарынан басым (38-тармақ)."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только прямо и направо",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд и стоит к Вам грудью. По пункту 33 ПДД РК со стороны груди всем транспортным средствам разрешено движение только направо. Сигналы регулировщика имеют приоритет над сигналами светофора (п. 38)."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only in the forward direction and to the right",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward and is facing you. Under Rule 33, from the controller’s front all vehicles may only turn right. The controller’s signals take priority over traffic lights (Rule 38)."
+ }
+}

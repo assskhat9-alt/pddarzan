@@ -1,0 +1,31 @@
+{
+ "id": 322,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Қозғалыс реттеушісінің осы сигналы нені білдіреді?",
+  "options": [
+   "Тек қана тура жүруге рұқсат етіледі",
+   "Тура, солға және кері бағытта жүруге рұқсат етіледі",
+   "Кез келген бағытта жүруге рұқсат етіледі."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның сол бүйірі жағынан жақындап келесіз — рельссіз көлік құралдарына барлық бағытта жүруге рұқсат етіледі (ЖЖҚ 33-тармағы). Бірақ Сіз сол жақ жолақтасыз, ал оңға бұрылу тек шеткі оң жақ қалыптан жасалады (52-тармақ). Сондықтан тура, солға жүруге немесе кері бұрылуға болады."
+ },
+ "ru": {
+  "question": "Что означает данный сигнал регулировщика?",
+  "options": [
+   "Разрешается движение только прямо",
+   "Разрешается движение прямо, налево и в обратном направлении",
+   "Разрешается движение в любом направлении."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы приближаетесь со стороны его левого бока — безрельсовым транспортным средствам разрешено движение во всех направлениях (п. 33 ПДД РК). Но Вы находитесь в левой полосе, а поворот направо выполняется только из крайнего правого положения (п. 52). Поэтому можно ехать прямо, налево или развернуться."
+ },
+ "en": {
+  "question": "What does this traffic controller's signal mean?",
+  "options": [
+   "Traffic is allowed only in the forward direction",
+   "Traffic is allowed in the forward direction, to the left and in the opposite direction",
+   "Traffic is allowed in any direction."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward, and you are approaching from the controller’s left side, so trackless vehicles may go in all directions (Rule 33). But you are in the left lane, and a right turn is made only from the extreme right position (Rule 52). So you may go straight, left or make a U-turn."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 779,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, солға бұрылыс жасай отырып, авариялық автокөлікті айналып өту үшін Сізге ұсынылады",
+  "options": [
+   "Сол жақ бұрылыс көрсеткішін қоспай апатты автокөлікті айналып өту",
+   "Сол жақ бұрылыс көрсеткішін алдын ала қосу және маневрді орындауға кірісу, тек маневрді орындау қауіпсіздігіне көз жеткізгеннен кейін ғана",
+   "Екі нұсқа да дұрыс."
+  ],
+  "explanation": "Апатқа ұшыраған автомобильді солға қарай ығысып айналып өту — маневр. ЖЖҚ 47-тармағы: оны бастамас бұрын жүргізуші тиісті бағыттың бұрылыс көрсеткішімен сигнал береді, ал маневрдің өзін қауіпсіз екеніне көз жеткізіп, басқаларға кедергі келтірмей жасайды."
+ },
+ "ru": {
+  "question": "В данной ситуации, выполняя поворот налево, для объезда аварийного автомобиля, Вам рекомендуется:",
+  "options": [
+   "Объехать аварийный автомобиль без включения левого указателя поворота",
+   "Заблаговременно \tвключить \tуказатель \tлевого \tповорота \tи \tприступить \tк выполнению манёвра, только убедившись в безопасности его выполнения",
+   "Оба варианта верны."
+  ],
+  "explanation": "Объезд аварийного автомобиля со смещением влево — это манёвр. Пункт 47 ПДД РК: перед его началом водитель подаёт сигнал указателем поворота соответствующего направления, а сам манёвр выполняет, убедившись в безопасности и не создавая помех другим."
+ },
+ "en": {
+  "question": "In this situation, when making a turn to the left, to avoid the emergency car, you are recommended:",
+  "options": [
+   "Bypass the emergency vehicle without enabling the left turn indicator",
+   "Turn on the left turn indicator in advance and start the maneuver only after making sure that it is safe",
+   "Both options are correct."
+  ],
+  "explanation": "Going around the broken-down car by moving left is a manoeuvre. Rule 47: before it the driver signals with the matching indicator, and performs it only after making sure it is safe and does not hinder others."
+ }
+}

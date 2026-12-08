@@ -1,0 +1,28 @@
+{
+ "id": 4,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда мопед жүргізушісіне солға бұрылыс жасауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жолда әр бағытта бір жолақтан бар және трамвай жолы жоқ, сондықтан солға бұрылуға шектеу жоқ. Мопед жүргізушісі өз жолағындағы шеткі сол жақ қалыпқа алдын ала шығады (ЖЖҚ 52-тармағы), бұрылыс сигналын береді (47-тармақ) және қарсы келе жатқандарға жол береді."
+ },
+ "ru": {
+  "question": "Разрешается ли водителю мопеда в данной ситуации выполнить поворот налево?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Дорога имеет одну полосу в каждом направлении и не имеет трамвайных путей, поэтому ограничений на поворот налево нет. Водитель мопеда заблаговременно занимает крайнее левое положение на своей полосе (п. 52 ПДД РК), подаёт сигнал поворота (п. 47) и уступает дорогу встречным."
+ },
+ "en": {
+  "question": "In this situation, is a moped driver allowed to turn left?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "The road has one lane in each direction and no tram tracks, so there is no restriction on turning left. The moped rider moves to the extreme left position of the lane in advance (Rule 52), signals (Rule 47) and gives way to oncoming traffic."
+ }
+}

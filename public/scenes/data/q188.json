@@ -1,0 +1,31 @@
+{
+ "id": 188,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жеңіл автомобиль және мотоцикл жүргізушілеріне, осы белгінің қолданылу аймағында орналасқан жұмыс орнына баруына рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Кіреберістің басқа жолдары болмаған кезде рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.2 «Жүруге тыйым салынған» белгісі белгіленген аймақта тұратын немесе жұмыс істейтін азаматтардың көлік құралдарына қолданылмайды. Мұндай жағдайларда аймаққа баратын жерге ең жақын жол қиылысынан кіріп, сол жерден шығу керек (ЖЖҚ 1-қосымшасы). Сондықтан жұмыс орнына баруға болады, бірақ басқа кіреберіс болмаса, тек ең қысқа жолмен."
+ },
+ "ru": {
+  "question": "Разрешается ли водителям легкового автомобиля и мотоцикла подъехать к месту работы, расположенному в зоне действия данного знака?",
+  "options": [
+   "Разрешается",
+   "Разрешается, при отсутствии других путей подъезда",
+   "Запрещается."
+  ],
+  "explanation": "Знак 3.2 «Движение запрещено» не распространяется на транспортные средства граждан, проживающих или работающих в обозначенной зоне. В этих случаях въезжать в зону и выезжать из неё нужно на ближайшем к месту назначения перекрёстке (приложение 1 к ПДД РК). Поэтому подъехать к месту работы можно, но только кратчайшим путём, если другого подъезда нет."
+ },
+ "en": {
+  "question": "Are motor-cars and motorcycles drivers allowed to drive to the place of work located in the zone of action of this road sign?",
+  "options": [
+   "Allowed",
+   "Allowed in the absence of other access roads",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.2 “No vehicles” does not apply to vehicles of people living or working in the zone. In such cases you enter and leave the zone at the intersection nearest your destination (Appendix 1 to the Rules). So you may drive to your workplace, but only by the shortest route when there is no other access."
+ }
+}

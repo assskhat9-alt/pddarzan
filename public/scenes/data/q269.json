@@ -1,0 +1,31 @@
+{
+ "id": 269,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге жолақтың сол жақ шетіне шығу арқылы сұр жеңіл автомобильді басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Көк жеңіл автомобильге жол беру арқылы рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 62-тармағы: үш жолағы бар екі жақты қозғалысты жолдарда қарсы қозғалысқа арналған шеткі сол жақ жолаққа шығуға тыйым салынады. Сұр автомобильді осы жолаққа шығып басып озуға кез келген жағдайда тыйым салынады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам совершить обгон серого легкового автомобиля с выездом на крайнюю левую полосу движения?",
+  "options": [
+   "Разрешается",
+   "Разрешается, уступив дорогу синему легковому автомобилю",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 62 ПДД РК: на дорогах с двусторонним движением, имеющих три полосы, выезжать на крайнюю левую полосу, предназначенную для встречного движения, запрещается. Обгон серого автомобиля с выездом на эту полосу запрещён в любом случае."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake a gray motor-car with a move to the left-hand lane?",
+  "options": [
+   "Allowed",
+   "Allowed after giving way to the blue motor-car",
+   "Prohibited."
+  ],
+  "explanation": "Rule 62: on two-way roads with three lanes, entering the extreme left lane, intended for oncoming traffic, is prohibited. Overtaking the grey car by moving into that lane is prohibited in any case."
+ }
+}

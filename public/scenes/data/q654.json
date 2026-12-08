@@ -1,0 +1,28 @@
+{
+ "id": 654,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге жеңіл автомобильді басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Сол жақ жолақтың үстінде реверсивті бағдаршамның онымен жүруге тыйым салатын Х үлгісіндегі қызыл сигналы жанып тұр (ЖЖҚ 29-тармағы). Осы жолаққа шығып басып озуға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить обгон легкового автомобиля?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Над левой полосой горит красный Х-образный сигнал реверсивного светофора, который запрещает движение по ней (п. 29 ПДД РК). Обгонять, выезжая на эту полосу, нельзя."
+ },
+ "en": {
+  "question": "Are you allowed to overtake a motor-car?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "A red X of the reversible light is lit over the left lane, forbidding travel in it (Rule 29). You may not overtake by moving into that lane."
+ }
+}

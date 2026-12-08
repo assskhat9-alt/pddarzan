@@ -1,0 +1,31 @@
+{
+ "id": 359,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Тура \tбағыттағы \tқозғалысты \tжалғастырғысы \tкелетін \tқара \tтүсті \tавтомобильдің жүргізушісі:",
+  "options": [
+   "Бағдаршамның рұқсат беретін сигналын күтуі және белгіленген бағытта осы жолақтан қозғалысты жалғастыруы мүмкін",
+   "Осы бағыттағы бағдаршамның қосымша секциясының рұқсат беру сигналына сәйкес оңға бұруы тиіс",
+   "Көрші жолаққа ауысып, бағдаршамның рұқсат беретін сигналын күте отырып, қозғалысты жалғастыруға болады."
+  ],
+  "explanation": "Қара автомобиль тек оңға бұрылуға арналған жолақта тұр және бұл бағыт үшін қосымша секцияның жасыл бағыттауышы жанып тұр (ЖЖҚ 25-тармағы). Маневрлер тиісті жолақтармен ғана жасалады (52-тармақ), ал жол қиылысының дәл алдында қатар ауыстыруға болмайды, сондықтан жүргізуші оңға бұрылуы тиіс."
+ },
+ "ru": {
+  "question": "Водитель \tтемного \tавтомобиля, \tнамеревающийся \tпродолжить \tдвижение \tв \tпрямом направлении:",
+  "options": [
+   "Может дождаться разрешающего сигнала светофора и продолжить движение с этой полосы в намеченном направлении",
+   "Должен повернуть направо, согласно разрешающему сигналу дополнительной секции светофора в данном направлении",
+   "Может перестроиться на соседнюю полосу и, дождавшись разрешающего сигнала светафора, продолжить движение."
+  ],
+  "explanation": "Тёмный автомобиль стоит в полосе, предназначенной только для поворота направо, и для этого направления горит зелёная стрелка дополнительной секции (п. 25 ПДД РК). Манёвры выполняются строго по соответствующим полосам (п. 52), а перестраиваться у самого перекрёстка нельзя, поэтому водитель должен повернуть направо."
+ },
+ "en": {
+  "question": "The dark car driver, intending to continue driving in the forward direction:",
+  "options": [
+   "Can wait for the permissive signal of the traffic light and continue driving from this lane in the intended direction",
+   "Should turn right, according to the permissive signal of the additional section of the traffic light in this direction",
+   "Can change to the next lane, and continue driving after permissive signal of the traffic light."
+  ],
+  "explanation": "The dark car is in a lane intended only for turning right, and the green arrow of the additional section is lit for that direction (Rule 25). Manoeuvres are made strictly from the matching lanes (Rule 52), and changing lanes right at the intersection is not allowed, so the driver must turn right."
+ }
+}

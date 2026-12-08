@@ -1,0 +1,31 @@
+{
+ "id": 100,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Қай жерде Сізге бұрылысты орындауға тыйым салынады?",
+  "options": [
+   "Жол қиылысында",
+   "Жол қиылысынан кейін",
+   "Келесі қиылыста."
+  ],
+  "explanation": "Жол қиылысынан кейін жол учаскесінің басында орнатылған 4.1.1 «Тура жүру» белгісі ең жақын жол қиылысына дейін әрекет етеді. Бұл учаскеде тек тура жүруге рұқсат етіледі, сондықтан қиылыстан өткен соң кері бұрылуға тыйым салынады. Қиылыстың өзінде және келесі қиылыста белгі кері бұрылуға тыйым салмайды."
+ },
+ "ru": {
+  "question": "В каком месте Вам запрещается выполнить разворот?",
+  "options": [
+   "На перекрёстке",
+   "После проезда перекрёстка",
+   "На следующем перекрёстке."
+  ],
+  "explanation": "Знак 4.1.1 «Движение прямо», установленный в начале участка дороги после перекрёстка, действует до ближайшего перекрёстка. На этом участке разрешено только движение прямо, поэтому разворот после проезда перекрёстка запрещён. На самом перекрёстке и на следующем перекрёстке знак разворот не запрещает."
+ },
+ "en": {
+  "question": "At which location are you prohibited to make a U-turn?",
+  "options": [
+   "At the intersection",
+   "After passing the intersection",
+   "At the next intersection."
+  ],
+  "explanation": "Sign 4.1.1 “Straight ahead”, placed at the start of a road section after an intersection, applies up to the next intersection. On this section only straight-ahead travel is allowed, so a U-turn after the intersection is prohibited. The sign does not ban U-turns at this intersection or the next one."
+ }
+}

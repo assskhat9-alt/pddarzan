@@ -1,0 +1,34 @@
+{
+ "id": 319,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек тура",
+   "Тек тура және оңға",
+   "Тек тура және солға",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеушінің қолдары екі жаққа созылған, ал Сіз оның бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша бұл кезде рельссіз көлік құралдарына тура және оңға жүруге рұқсат етіледі. Реттеушінің сигналдары белгілерден басым (38-тармақ), сондықтан соларды басшылыққа алу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо и направо",
+   "Только прямо и налево",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Руки регулировщика вытянуты в стороны, и Вы находитесь со стороны его бока. По пункту 33 ПДД РК при этом безрельсовым транспортным средствам разрешено движение прямо и направо. Сигналы регулировщика имеют приоритет над знаками (п. 38), поэтому ориентироваться нужно на них."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction and to the right",
+   "Only in the forward direction and to the left",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller’s arms are stretched out to the sides, and you are at the controller’s side. Under Rule 33 trackless vehicles may then go straight and right. The controller’s signals take priority over signs (Rule 38), so they are what you follow."
+ }
+}

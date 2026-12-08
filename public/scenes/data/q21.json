@@ -1,0 +1,28 @@
+{
+ "id": 21,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Мотоцикл жүргізушісі жолдың оң жақ жолағымен қозғала отырып, сол жолағымен оның қозғалыс жолағына қайта тұруға ниет білдірген жеңіл автомобильге жол беруге міндетті ме?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 51-тармағы: қатар ауыстыру кезінде жүргізуші жүру бағытын өзгертпей қатарлас келе жатқан көлік құралдарына жол береді. Мотоцикл өз жолағымен тура келе жатыр, ал қатар ауыстырып жатқан — жеңіл автомобиль, сондықтан жол беруге автомобиль жүргізушісі міндетті."
+ },
+ "ru": {
+  "question": "Обязан ли водитель мотоцикла, двигаясь по правой полосе дороги, уступить дорогу легковому автомобилю с левой полосы намеривающимся перестроиться на его полосу движения?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 51 ПДД РК: при перестроении водитель уступает дорогу транспортным средствам, движущимся попутно без изменения направления движения. Мотоцикл едет прямо по своей полосе, а перестраивается легковой автомобиль, поэтому уступить обязан водитель автомобиля."
+ },
+ "en": {
+  "question": "Is the motorcycle driver obliged to give way to the motor-car from the left lane intending to change lanes, when driving along the right lane of the road?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 51: a driver changing lanes gives way to vehicles travelling in the same direction without changing course. The motorcycle keeps to its lane while the car is the one changing lanes, so the car driver must give way."
+ }
+}

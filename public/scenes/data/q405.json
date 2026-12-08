@@ -1,0 +1,31 @@
+{
+ "id": 405,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіздің іс-әрекетіңіз қандай болады:",
+  "options": [
+   "Жүк \tавтомобилі \tманеврді \tаяқтағанын \tкүткен \tсоң, \tбелгіленген \tбағытта қозғалысты жалғастыру",
+   "Осы маневр қауіпсіздігіне көз жеткізіп, жүк автомобилін оң жағынан айналып өтуді орындау",
+   "Екі нұсқа да дұрыс."
+  ],
+  "explanation": "Жүк көлігі солға бұрылу сигналын беріп, маневрге кірісті. ЖЖҚ 78-тармағы: мұндай көлік құралын басып озу оң жақтан жүргізіледі. Сондықтан оның бұрылысты аяқтауын күтуге де, оны оң жақтан қауіпсіз айналып өтуге де болады — екі нұсқа да дұрыс."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении какими будут Ваши действия:",
+  "options": [
+   "Дождавшись, \tкогда \tгрузовой \tавтомобиль \tзавершит \tманевр, \tпродолжить движение в намеченном направлении",
+   "Совершить \tобъезд \tгрузового \tавтомобиля \tс \tправой \tстороны, \tтолько убедившись в безопасности данного манёвра",
+   "Оба варианта верны."
+  ],
+  "explanation": "Грузовик подал сигнал поворота налево и приступил к манёвру. Пункт 78 ПДД РК: обгон такого транспортного средства производится с правой стороны. Поэтому можно либо дождаться, пока он завершит поворот, либо безопасно объехать его справа — оба варианта верны."
+ },
+ "en": {
+  "question": "When driving in the forward direction, what will be your actions:",
+  "options": [
+   "Continue driving in the intended direction, after the heavy goods vehicle will complete the maneuver",
+   "Take a bypass of the heavy goods vehicle at the right side, only making sure that this maneuver is safe",
+   "Both options are correct."
+  ],
+  "explanation": "The truck has signalled a left turn and begun the manoeuvre. Rule 78: such a vehicle is passed on the right. So you may either wait for it to complete the turn or safely pass it on the right — both are correct."
+ }
+}

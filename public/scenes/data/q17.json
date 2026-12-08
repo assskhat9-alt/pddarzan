@@ -1,0 +1,31 @@
+{
+ "id": 17,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жүк автомобилін басып озуға рұқсат етіле ме?",
+  "options": [
+   "Иә",
+   "Жоқ",
+   "Иә, егер жүк автомобилінің жылдамдығы сағатына 30 км-ден кем болса."
+  ],
+  "explanation": "Жолақтардың үстіне реверсивті бағдаршамдар орнатылған. Х үлгісіндегі қызыл сигнал өзі жанып тұрған жолақпен жүруге тыйым салады, ал төмен бағытталған жасыл бағыттауыш рұқсат береді (ЖЖҚ 29-тармағы). Жүк көлігін басып озу үшін сол жақ жолаққа шығу керек, ал оның үстінде қызыл «Х» жанып тұр."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам осуществить обгон грузового автомобиля?",
+  "options": [
+   "Да",
+   "Нет",
+   "Да, если скорость грузового автомобиля менее 30 км/час."
+  ],
+  "explanation": "Над полосами установлены реверсивные светофоры. Красный Х-образный сигнал запрещает движение по полосе, над которой он горит, а зелёная стрелка вниз разрешает (п. 29 ПДД РК). Чтобы обогнать грузовик, нужно выехать на левую полосу, а над ней горит красный «Х»."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake a heavy goods vehicle?",
+  "options": [
+   "Yes",
+   "No",
+   "Yes, if the speed of a heavy goods vehicle is less than 30 km/h."
+  ],
+  "explanation": "Reversible traffic lights hang over the lanes. A red X forbids driving in the lane beneath it, and a green downward arrow permits it (Rule 29). To overtake the truck you would have to move into the left lane, which shows a red X."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 225,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге белгіленген бағыттарда қозғалысты \tжалғастыруға рұқсат етіледі ме?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның сол бүйірі жағынан жақындап келесіз. ЖЖҚ 33-тармағы бойынша бұл жағдайда рельссіз көлік құралдарына барлық бағытта жүруге рұқсат етіледі, сондықтан жүруді жалғастыруға болады."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tразрешается \tли \tВам \tпродолжить \tдвижение \tв \tнамеченном направлении?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы приближаетесь со стороны его левого бока. По пункту 33 ПДД РК в этом случае безрельсовым транспортным средствам разрешено движение во всех направлениях, поэтому продолжить движение можно."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to continue driving in the intended direction?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward, and you are approaching from the controller’s left side. Under Rule 33 trackless vehicles may then go in all directions, so you may continue."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 224,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қозғалысты теміржол өткелі арқылы жалғастыруға рұқсат етіледі ме?",
+  "options": [
+   "Жақындап келе жатқан поездың жоқтығына көз жеткізгеннен кейін рұқсат етіледі",
+   "Рұқсат етіледі, себебі темір жол өтпесі бойынша кезекші қарсы автокөлікте ғана жүруге тыйым салады",
+   "Тыйым салынады."
+  ],
+  "explanation": "Өткел кезекшісі Сізге кеудесімен, қолдарын екі жаққа созып тұр. ЖЖҚ 115-тармағының 3-тармақшасы кезекшінің тыйым салатын сигналы кезінде — ол жүргізушіге кеудесімен немесе арқасымен, қолын көтеріп не екі жаққа созып тұрғанда — өткелге шығуға тыйым салады. Оның сигналы тек қарсы келе жатқанға емес, барлық жүргізушілерге қатысты."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам движение через железнодорожный переезд?",
+  "options": [
+   "Разрешается, убедившись в отсутствии приближающегося поезда",
+   "Разрешается, так как дежурный по железнодорожному переезду запрещает движение только встречному автомобилю",
+   "Запрещается."
+  ],
+  "explanation": "Дежурный по переезду стоит к Вам грудью с вытянутыми в стороны руками. Пункт 115, пп. 3 ПДД РК запрещает выезжать на переезд при запрещающем сигнале дежурного: когда он обращён к водителю грудью или спиной, с поднятой рукой либо с вытянутыми в стороны руками. Его сигнал относится ко всем водителям, а не только к встречному."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to drive through the railway crossing?",
+  "options": [
+   "Allowed, making sure there is no train approaching",
+   "Allowed, as a person on duty at a railway crossing prohibits movement of oncoming traffic only",
+   "Prohibited."
+  ],
+  "explanation": "The crossing attendant is facing you with arms stretched out to the sides. Rule 115(3) bans entering the crossing when the attendant gives a stop signal: facing the driver with chest or back, with a raised arm or with arms stretched out to the sides. The signal applies to all drivers, not just the oncoming one."
+ }
+}

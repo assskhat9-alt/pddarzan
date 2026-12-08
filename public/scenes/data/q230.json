@@ -1,0 +1,37 @@
+{
+ "id": 230,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура және оңға",
+   "Тек солға және кері бағытта",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеушінің қолдары төмен түсірілген, ал Сіз оның сол бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша сол және оң бүйір жағынан рельссіз көлік құралдарына тура және оңға жүруге рұқсат етіледі. Реттеуші болғанда 2.4 белгісі әрекет етпейді, себебі реттеушінің сигналдары басым (38-тармақ)."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо и направо",
+   "Только налево и в обратном направлении",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Руки регулировщика опущены, и Вы находитесь со стороны его левого бока. По пункту 33 ПДД РК со стороны левого и правого бока безрельсовым транспортным средствам разрешено движение прямо и направо. Знак 2.4 при регулировщике не действует, так как сигналы регулировщика имеют приоритет (п. 38)."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction and to the right",
+   "Only to the left and in the opposite direction",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller’s arms are down, and you are on the controller’s left side. Under Rule 33, from either side trackless vehicles may go straight and right. Sign 2.4 does not apply while a controller is directing traffic, as the controller’s signals take priority (Rule 38)."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 424,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "1.23 «Жол жұмыстары» белгісі тек жұмыс учаскесі туралы ескертеді және тоқтауға тыйым салмайды. Көрсетілген орын жүру бөлігінің оң жиегінде, ал мұнда басқа тыйым жоқ (ЖЖҚ 84-тармағы), сондықтан тоқтауға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам осуществить остановку в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Знак 1.23 «Дорожные работы» лишь предупреждает об участке работ и остановку не запрещает. Указанное место находится у правого края проезжей части, а других запретов здесь нет (п. 84 ПДД РК), поэтому остановка разрешена."
+ },
+ "en": {
+  "question": "Are you allowed to stop at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Sign 1.23 “Road works” only warns of works and does not ban stopping. The place shown is at the right edge of the carriageway and there are no other restrictions (Rule 84), so stopping is allowed."
+ }
+}

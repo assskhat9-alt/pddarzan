@@ -1,0 +1,37 @@
+{
+ "id": 255,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген жерлердің қайсысында Сізге тоқтауға болады?",
+  "options": [
+   "Тек - А және В",
+   "Тек - В және С",
+   "Тек - А және С",
+   "Барлық көрсетілген орындарда рұқсат етіледі",
+   "Барлық аталған орындарда тыйым салынады."
+  ],
+  "explanation": "5.22 «Елді мекеннің басталуы» белгісі әлі алда, демек, бұл — елді мекеннен тыс жол. ЖЖҚ 84-тармағы: тоқтауға жолдың оң жағында, ал сол жағында тек елді мекендерде жол беріледі. Оң жақтағы «В» және «С» орындары сай келеді, ал сол жақтағы «А» орны сай емес."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком из указанных мест Вам разрешается произвести остановку?",
+  "options": [
+   "Только «А» и «В»",
+   "Только «В» и «С»",
+   "Только «А» и «С»",
+   "Разрешается во всех указанных местах",
+   "Запрещается во всех указанных местах."
+  ],
+  "explanation": "Знак 5.22 «Начало населённого пункта» ещё впереди, значит, это дорога вне населённого пункта. Пункт 84 ПДД РК: остановка допускается на правой стороне дороги, а на левой — только в населённых пунктах. Места «В» и «С» справа подходят, а место «А» на левой стороне — нет."
+ },
+ "en": {
+  "question": "In this situation, at which of the specified locations, you are allowed to make a stop?",
+  "options": [
+   "Only – А and В",
+   "Only – В and С",
+   "Only – А and С",
+   "Allowed at all specified locations",
+   "Prohibited at all specified locations."
+  ],
+  "explanation": "Sign 5.22 “Start of built-up area” is still ahead, so this road is outside a built-up area. Rule 84: stopping is allowed on the right side of the road, and on the left only in built-up areas. Places “B” and “C” on the right are fine, but place “A” on the left is not."
+ }
+}

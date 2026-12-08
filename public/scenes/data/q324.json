@@ -1,0 +1,31 @@
+{
+ "id": 324,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Суретте қанша өткінші жол бөлігі бейнеленген?",
+  "options": [
+   "Төрт",
+   "Үш",
+   "Екі."
+  ],
+  "explanation": "Жүру бөлігі — рельссіз көлік құралдарының жүруіне арналған жол элементі. Егер жолда бөлу жолағы болса, ол бірнеше жүру бөлігінен тұрады. Мұнда көгал (бөлу жолағы) жолды екі жүру бөлігіне — әр бағытқа бір-бірден бөледі."
+ },
+ "ru": {
+  "question": "Сколько проезжих частей дороги изображено на рисунке?",
+  "options": [
+   "Четыре",
+   "Три",
+   "Две."
+  ],
+  "explanation": "Проезжая часть — элемент дороги для движения безрельсовых транспортных средств. Если дорога имеет разделительную полосу, она состоит из нескольких проезжих частей. Здесь газон (разделительная полоса) делит дорогу на две проезжие части — по одной для каждого направления."
+ },
+ "en": {
+  "question": "How many carriageways are shown in the figure?",
+  "options": [
+   "Four",
+   "Three",
+   "Two."
+  ],
+  "explanation": "A carriageway is the part of the road for trackless vehicles. A road with a dividing strip consists of several carriageways. Here a grass strip (dividing strip) splits the road into two carriageways, one for each direction."
+ }
+}

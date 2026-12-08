@@ -1,0 +1,11 @@
+// Question 332: sign 3.22 binds only trucks over 3.5 t — our light truck may overtake the bus.
+import { driveScene } from './tpl-drive.js';
+
+export const build = driveScene({
+  world: { type: 'rural', seed: 332 },
+  duration: 7, answerDuration: 9,
+  signs: [{ code: '3.22', x: 5.2, z: -4, size: 1.4 }],
+  me: { path: [[1.4, 90], [1.4, 18], [-1.7, 5], [-1.7, -40], [1.4, -56], [1.4, -500]], intro: [[0, 0], [7, 66]], answer: [[0, 66], [2, 84], [5, 124], [7, 150], [9, 174]], blink: { intro: [[4, 'left']], answer: [[0, 'left'], [4, 'right'], [7, null]] } },
+  actors: [{ kind: 'bus', color: 0xc23b78, path: [[1.7, 6], [1.7, -500]], intro: [[0, 0], [7, 20]], answer: [[0, 20], [9, 46]] }],
+  badges: [{ ok: true, pos: [-1.7, 2.8, -4], from: 0.3, to: 2.6, size: 1.1 }]
+});

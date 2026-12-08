@@ -1,0 +1,34 @@
+{
+ "id": 208,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген орындардың қайсысында елді мекеннен тыс жерде тоқтауға рұқсат етіледі?",
+  "options": [
+   "Тек көрсетілген жерде-А",
+   "Тек көрсетілген жерде -В",
+   "Аталған екі жерде де рұқсат етіледі",
+   "Аталған екі жерде де тыйым салынады."
+  ],
+  "explanation": "Елді мекеннен тыс жерде тоқтауға жолдың оң жағында оның жиегінде жол беріледі (ЖЖҚ 84-тармағы), ал «А» орны осыған сай. «В» орны 1.16 жол таңбасымен (қиғаш жолақтар) белгіленген аралшықта, ал мұндай аралшықтарға кіруге болмайды."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tв \tкаком \tиз \tуказанных \tмест \tВам \tразрешается \tостановка \tвне населённого пункта?",
+  "options": [
+   "Только в указанном месте «А»",
+   "Только в указанном месте «В»",
+   "Разрешается в обоих указанных местах",
+   "Запрещается в обоих указанных местах."
+  ],
+  "explanation": "Вне населённого пункта остановка допускается на правой стороне дороги у её края (п. 84 ПДД РК), и место «А» этому соответствует. Место «В» находится на островке, обозначенном разметкой 1.16 (косые полосы), а заезжать на такие островки нельзя."
+ },
+ "en": {
+  "question": "In this situation, at which of the specified locations are you allowed to stop outside the populated area?",
+  "options": [
+   "At the specified location - A",
+   "At the specified location - B",
+   "Allowed at both specified locations",
+   "Prohibited at both specified locations."
+  ],
+  "explanation": "Outside built-up areas stopping is allowed on the right side of the road at its edge (Rule 84), and place “A” fits this. Place “B” is on an island marked 1.16 (diagonal stripes), and such islands may not be entered."
+ }
+}

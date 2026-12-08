@@ -1,0 +1,31 @@
+{
+ "id": 480,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Көрсетілген қиылыста қандай бағытта Сізге қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек солға",
+   "Тек кері бағытта",
+   "Солға немесе кері бағытта."
+  ],
+  "explanation": "Бағдаршамның негізгі сигналы қызыл, ал қосымша секциядағы жасыл бағыттауыш солға бұрылуға рұқсат береді. ЖЖҚ 25-тармағы: солға бұрылуға рұқсат беретін бағыттауыш, егер белгімен тыйым салынбаса, кері бұрылуға да рұқсат береді. Сондықтан солға бұрылуға немесе кері бұрылуға болады."
+ },
+ "ru": {
+  "question": "В \tкаком \tнаправлении \tВам \tразрешается \tпродолжить \tдвижение \tна \tуказанном перекрёстке?",
+  "options": [
+   "Только налево",
+   "Только в обратном направлении",
+   "Налево или в обратном направлении."
+  ],
+  "explanation": "Основной сигнал светофора красный, а зелёная стрелка в дополнительной секции разрешает поворот налево. Пункт 25 ПДД РК: стрелка, разрешающая поворот налево, разрешает и разворот, если он не запрещён знаком. Поэтому можно повернуть налево или развернуться."
+ },
+ "en": {
+  "question": "In which direction are you allowed to continue driving at the indicated intersection?",
+  "options": [
+   "Only to the left",
+   "Only in the opposite direction",
+   "To the left and in the opposite direction."
+  ],
+  "explanation": "The main signal is red, and the green arrow in the additional section permits a left turn. Rule 25: an arrow permitting a left turn also permits a U-turn unless a sign forbids it. So you may turn left or make a U-turn."
+ }
+}

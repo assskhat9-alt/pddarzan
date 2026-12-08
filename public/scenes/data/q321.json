@@ -1,0 +1,31 @@
+{
+ "id": 321,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Қозғалыс реттеушісінің мұндай сигналы нені білдіреді?",
+  "options": [
+   "Тек қана тура жүруге рұқсат етіледі",
+   "Тек оңға ғана жүруге рұқсат етіледі",
+   "Кез келген бағытта жүруге тыйым салынады."
+  ],
+  "explanation": "Реттеуші қолын жоғары көтерді. ЖЖҚ 33-тармағы бойынша бұл сигнал барлық көлік құралдары мен жаяу жүргіншілердің барлық бағытта жүруіне тыйым салады. Тек шұғыл тежеусіз тоқтай алмайтындар ғана жүруді жалғастыра алады (37-тармақ)."
+ },
+ "ru": {
+  "question": "Что означает такой сигнал регулировщика?",
+  "options": [
+   "Разрешается движение только прямо",
+   "Разрешается движение только направо",
+   "Запрещается движение в любом направлении."
+  ],
+  "explanation": "Регулировщик поднял руку вверх. По пункту 33 ПДД РК этот сигнал запрещает движение всех транспортных средств и пешеходов во всех направлениях. Продолжить движение могут только те, кто уже не может остановиться без экстренного торможения (п. 37)."
+ },
+ "en": {
+  "question": "What does this traffic controller's signal mean?",
+  "options": [
+   "Traffic is allowed only in the forward direction",
+   "Traffic is allowed only to the right",
+   "Traffic is allowed in any direction."
+  ],
+  "explanation": "The traffic controller has raised an arm. Under Rule 33 this signal stops all vehicles and pedestrians in all directions. Only those who can no longer stop without emergency braking may continue (Rule 37)."
+ }
+}

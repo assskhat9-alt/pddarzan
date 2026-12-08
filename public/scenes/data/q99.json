@@ -1,0 +1,34 @@
+{
+ "id": 99,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, тура бағытта қозғалғанда, Сіз жол бересіз:",
+  "options": [
+   "Тек мотоциклге және жүк автомобиліне",
+   "Жеңіл автомобильге ғана",
+   "Жеңіл автомобиль мен мотоциклге",
+   "Ешкімге."
+  ],
+  "explanation": "7.13 тақтайшасы бар 2.4 «Жол беріңіз» белгісі Сіздің екінші дәрежелі жолда екеніңізді, ал басты жолдың қарсы бағыттан оңға қарай кететінін көрсетеді. Жүк көлігі мен мотоцикл басты жолмен келеді, сондықтан Сіз оларға жол бересіз (ЖЖҚ 101-тармағы). Сол жақтағы жеңіл автомобиль де екінші дәрежелі жолда, ал ол үшін Сіз оң жақтағы кедергісіз, сондықтан жолды сол береді."
+ },
+ "ru": {
+  "question": "В данной ситуации, при движении в прямом направлении, Вы уступите:",
+  "options": [
+   "Только мотоциклу и грузовому автомобилю",
+   "Только легковому автомобилю",
+   "Легковому автомобилю и мотоциклу",
+   "Никому."
+  ],
+  "explanation": "Знак 2.4 «Уступите дорогу» с табличкой 7.13 показывает, что Вы на второстепенной дороге, а главная идёт от встречного направления направо. Грузовик и мотоцикл едут по главной дороге, поэтому Вы им уступаете (п. 101 ПДД РК). Легковой автомобиль слева тоже на второстепенной дороге, и для него Вы — помеха справа, поэтому уступает он."
+ },
+ "en": {
+  "question": "In this situation, when moving forward, you give way:",
+  "options": [
+   "Only to the motorcycle and heavy goods vehicle",
+   "Only to the motor-car",
+   "To the motor-car and motorcycle",
+   "To anyone."
+  ],
+  "explanation": "Sign 2.4 “Give way” with plate 7.13 shows you are on a secondary road and the main road runs from the opposite direction to the right. The truck and the motorcycle are on the main road, so you give way to them (Rule 101). The car on the left is also on a secondary road, and you are on its right, so it gives way to you."
+ }
+}

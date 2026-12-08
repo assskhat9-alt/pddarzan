@@ -1,0 +1,31 @@
+{
+ "id": 313,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге темiржол өткелiнен өтуге рұқсат етiледi ме?",
+  "options": [
+   "Рұқсат етіледі, себебі шлагбаум ашық",
+   "Жақындап келе жатқан поезд жоқ болғандықтан рұқсат етіледі",
+   "Бағдаршамның тыйым салатын сигналы қосылғандықтан тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 115-тармағының 2-тармақшасы: бағдаршамның тыйым салатын сигналы кезінде шлагбаумның жағдайына және болуына қарамастан теміржол өткеліне шығуға тыйым салынады. Шлагбаум ашық, поезд көрінбейді, бірақ қызыл жыпылықтайтын сигнал қосулы. Мұндай жағдайда жүргізуші стоп-сызықтың, 2.5 белгісінің немесе бағдаршамның алдында тоқтайды (116-тармақ)."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам проехать железнодорожный переезд?",
+  "options": [
+   "Разрешается, так как открыт шлагбаум",
+   "Разрешается, так как нет приближающегося поезда",
+   "Запрещается, так как включён запрещающий сигнал светофора."
+  ],
+  "explanation": "Пункт 115, пп. 2 ПДД РК: запрещается выезжать на железнодорожный переезд при запрещающем сигнале светофора независимо от положения и наличия шлагбаума. Шлагбаум открыт и поезда не видно, но красный мигающий сигнал включён. В этом случае водитель останавливается у стоп-линии, знака 2.5 или светофора (п. 116)."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to cross the railway crossing?",
+  "options": [
+   "Allowed, as a railroad crossing gate is opened",
+   "Allowed, as there is no train approaching",
+   "Prohibited, as the stop signal of the traffic lights is on."
+  ],
+  "explanation": "Rule 115(2): driving onto a level crossing is prohibited when the traffic light shows a stop signal, whatever the position of the barrier or whether there is one. The barrier is open and no train is visible, but the flashing red signal is on. In this case the driver stops at the stop line, sign 2.5 or the traffic light (Rule 116)."
+ }
+}

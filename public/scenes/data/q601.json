@@ -1,0 +1,34 @@
+{
+ "id": 601,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Трамвайды басқара отырып Сізге қай бағыттарда қозғалысты \tжалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура немесе оңға",
+   "Тек оңға немесе солға",
+   "Тек солға немесе тура",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 30-тармағы: «Т» әрпі түріндегі ақ-ай түсті сигналдары бар трамвай бағдаршамы тек төменгі сигнал бір немесе бірнеше жоғарғысымен бірге қосылғанда жүруге рұқсат береді; сол жақтағысы солға, ортаңғысы тура, оң жақтағысы оңға жүруге рұқсат етеді. Мұнда төменгісімен бірге сол және оң жақтағы жоғарғы сигналдар жанып тұр, сондықтан оңға немесе солға жүруге болады."
+ },
+ "ru": {
+  "question": "При \tуправлении \tтрамваем \tв \tкаких \tнаправлениях \tВам \tразрешается \tпродолжить движение?",
+  "options": [
+   "Только прямо или направо",
+   "Только направо или налево",
+   "Только налево или прямо",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Пункт 30 ПДД РК: трамвайный светофор с бело-лунными сигналами в виде буквы «Т» разрешает движение только при включённом нижнем сигнале вместе с одним или несколькими верхними; левый разрешает движение налево, средний — прямо, правый — направо. Здесь вместе с нижним горят левый и правый верхние сигналы, поэтому можно ехать направо или налево."
+ },
+ "en": {
+  "question": "When driving a tram, in which directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction or to the right",
+   "Only to the right or to the left",
+   "Only to the left or in the forward direction",
+   "Prohibited in all directions."
+  ],
+  "explanation": "Rule 30: the T-shaped white-lunar tram signal permits movement only when the bottom light is on together with one or more upper lights; the left permits a left turn, the middle straight ahead, the right a right turn. Here the upper left and right lights are on with the bottom one, so the tram may turn right or left."
+ }
+}

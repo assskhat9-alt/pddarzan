@@ -1,0 +1,31 @@
+{
+ "id": 455,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Оңға бұрылған кездегі Сіздің әрекеттеріңіз?",
+  "options": [
+   "Оңға бұруға рұқсат беретін реттеушінің сигналын тоқтату және күту",
+   "Оңға бірінші болып бұру, бұрылысты жүзеге асыратын жеңіл автомобильдің алдында басымдылыққа ие болу",
+   "Бұрылысты жүзеге асыратын жеңіл автомобильге жол беріп, оңға бұру."
+  ],
+  "explanation": "Реттеуші оң қолын алға созып, Сізге кеудесімен тұр — бұл жақтан барлық көлік құралдарына тек оңға жүруге рұқсат етіледі (ЖЖҚ 33-тармағы). Емтихан жауабы бойынша оңға бұрылғанда Сіз бірінші өтесіз және кері бұрылып жатқан жеңіл автомобильден басым боласыз."
+ },
+ "ru": {
+  "question": "Ваши действия при повороте направо?",
+  "options": [
+   "Остановиться и дождаться сигнала регулировщика, разрешающего поворот направо",
+   "Повернуть \tнаправо \tпервым, \tимея \tпреимущество \tперед \tлегковым автомобилем, осуществляющим разворот",
+   "Повернуть \tнаправо, \tуступив \tдорогу \tлегковому \tавтомобилю, осуществляющему разворот."
+  ],
+  "explanation": "Регулировщик стоит к Вам грудью с вытянутой вперёд правой рукой — с этой стороны всем транспортным средствам разрешено движение только направо (п. 33 ПДД РК). По экзаменационному ответу, поворачивая направо, Вы проезжаете первым и имеете преимущество перед легковым автомобилем, выполняющим разворот."
+ },
+ "en": {
+  "question": "What will be your actions when turning right?",
+  "options": [
+   "Stop and wait for the regulator signal allowing the turn to the right",
+   "Turn to the right first, as you have an advantage over a motor-car making a U-turn",
+   "Turn right, after giving way to a motor-car making a U-turn."
+  ],
+  "explanation": "The traffic controller is facing you with the right arm extended forward, so from this side all vehicles may only turn right (Rule 33). According to the exam answer, turning right you go first and have priority over the car making a U-turn."
+ }
+}

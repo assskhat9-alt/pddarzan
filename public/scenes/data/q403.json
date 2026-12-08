@@ -1,0 +1,34 @@
+{
+ "id": 403,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда Сізге қандай бағытта қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек қана тура рұқсат етіледі",
+   "Тура немесе оңға рұқсат етіледі",
+   "Тек оңға ғана рұқсат етіледі",
+   "Кез келген бағытта тыйым салынады."
+  ],
+  "explanation": "Бағдаршамның негізгі сигналы тыйым салады, сондықтан тура жүруге болмайды (ЖЖҚ 24-тармағы). Қосымша секция тек оңға бұрылуға рұқсат береді (25-тармақ), бірақ оңға тек осыған арналған жолақтан бұрылуға болады (52-тармақ), ал Сіз тек тура жүруге арналған жолақтасыз. Сондықтан қазір кез келген бағытта жүруге тыйым салынады."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Разрешается только прямо",
+   "Разрешается прямо или направо",
+   "Разрешается только направо",
+   "Запрещается в любом направлении."
+  ],
+  "explanation": "Основной сигнал светофора запрещающий, поэтому ехать прямо нельзя (п. 24 ПДД РК). Дополнительная секция разрешает только поворот направо (п. 25), но поворачивать направо можно лишь из полосы, предназначенной для этого (п. 52), а Вы находитесь в полосе только для движения прямо. Поэтому сейчас движение запрещено в любом направлении."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue driving?",
+  "options": [
+   "Allowed in the forward direction only",
+   "Allowed in the forward direction or to the right",
+   "Allowed to the right only",
+   "Prohibited in any direction."
+  ],
+  "explanation": "The main signal is red, so you may not go straight (Rule 24). The additional section permits only a right turn (Rule 25), but a right turn may be made only from a lane intended for it (Rule 52), and you are in a straight-only lane. So for now you may not go in any direction."
+ }
+}

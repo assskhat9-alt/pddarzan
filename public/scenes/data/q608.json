@@ -1,0 +1,37 @@
+{
+ "id": 608,
+ "correctIndex": 4,
+ "kk": {
+  "question": "Трамвайды басқара отырып Сізге қай бағыттарда қозғалысты \tжалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек солға",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал трамвай оның оң бүйірі жағында. ЖЖҚ 33-тармағы бойынша оң бүйір мен арқа жағынан барлық көлік құралдарының жүруіне тыйым салынған."
+ },
+ "ru": {
+  "question": "При \tуправлении \tтрамваем \tв \tкаких \tнаправлениях \tВам \tразрешается \tпродолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только налево",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и трамвай находится со стороны его правого бока. По пункту 33 ПДД РК со стороны правого бока и спины движение всех транспортных средств запрещено."
+ },
+ "en": {
+  "question": "When driving a tram, in which directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only to the left",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward and the tram is on the controller’s right side. Under Rule 33 all vehicles on the controller’s right side and back are stopped."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 80,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге осы жол учаскесінде автобусты басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Жолдың көрінуі деңгейі кемінде 100 метр болғанда тәуліктің жарық уақытында ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "1.14 «Тік өрлеу» белгісі өздігінен басып озуға тыйым салмайды. ЖЖҚ 81-тармағының 6-тармақшасы өрлеудің соңында және көріну шектеулі басқа учаскелерде қарсы жолаққа шығып басып озуға тыйым салады, бірақ Сіз өрлеудің басындасыз және қарсы жолақ жақсы көрінеді. Сондықтан автобусты басып озуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить обгон автобуса на данном участке дороги?",
+  "options": [
+   "Разрешается",
+   "Разрешается только в светлое время суток при видимости дороги не менее 100 метров",
+   "Запрещается."
+  ],
+  "explanation": "Знак 1.14 «Крутой подъём» сам по себе обгон не запрещает. Пункт 81, пп. 6 ПДД РК запрещает обгон с выездом на встречную полосу в конце подъёма и на других участках с ограниченной видимостью, но Вы находитесь в начале подъёма, и встречная полоса хорошо видна. Поэтому обгон автобуса разрешается."
+ },
+ "en": {
+  "question": "Are you allowed to overtake the bus on this road section?",
+  "options": [
+   "Allowed",
+   "Allowed during daylight hours only, with a road visibility of at least 100 meters",
+   "Prohibited."
+  ],
+  "explanation": "Sign 1.14 “Steep ascent” does not ban overtaking by itself. Rule 81(6) bans overtaking into the oncoming lane at the end of a climb and on other sections with limited visibility, but you are at the start of the climb and the oncoming lane is clearly visible. So overtaking the bus is allowed."
+ }
+}

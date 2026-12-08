@@ -1,0 +1,31 @@
+{
+ "id": 310,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге жеңіл сұр автомобильді басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Қарсы трамвайдың жоқтығына көз жеткізгеннен кейін ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Сұр автомобильді басып озу үшін қарсы бағыттағы трамвай жолына шығуға тура келер еді. ЖЖҚ 65-тармағы: қарсы бағыттағы трамвай жолына шығуға жол берілмейді. Сондықтан қарсы трамвай болмаса да басып озуға тыйым салынады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам обгон серого легкового автомобиля?",
+  "options": [
+   "Разрешается",
+   "Разрешается, только убедившись в отсутствии встречного трамвая",
+   "Запрещается."
+  ],
+  "explanation": "Чтобы обогнать серый автомобиль, пришлось бы выехать на трамвайные пути встречного направления. Пункт 65 ПДД РК: выезд на трамвайные пути встречного направления не допускается. Поэтому обгон запрещён, даже если встречного трамвая нет."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake the gray car?",
+  "options": [
+   "Allowed",
+   "Allowed only making sure there is no oncoming tram",
+   "Is forbidden."
+  ],
+  "explanation": "To overtake the grey car you would have to move onto the oncoming tram tracks. Rule 65: entering tram tracks of the opposite direction is not allowed. So overtaking is prohibited even with no oncoming tram."
+ }
+}

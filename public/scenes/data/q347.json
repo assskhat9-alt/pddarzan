@@ -1,0 +1,28 @@
+{
+ "id": 347,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Көрсетілген жерде, Сізге тұруға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жүру бөлігінің жиегінде 1.10 сары үзік сызығы салынған. Ол тұраққа қоюға тыйым салынған жерлерді белгілейді (ЖЖҚ 2-қосымшасы), сондықтан мұнда автомобильді тұраққа қалдыруға болмайды. Бұл ретте тоқтауға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам стоянка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "У края проезжей части нанесена жёлтая прерывистая линия 1.10. Она обозначает места, где запрещена стоянка (приложение 2 к ПДД РК), поэтому оставлять здесь автомобиль на стоянку нельзя. Остановка при этом разрешена."
+ },
+ "en": {
+  "question": "Are you allowed to park in the indicated location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "A yellow broken line 1.10 runs along the edge of the road. It marks places where parking is prohibited (Appendix 2 to the Rules), so you may not park here. Stopping is still allowed."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 649,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл \tжағдайда, \tСізге \tелді \tмекеннен \tтыс \tкөпірдің \tартында \tкөрсетілген \tорындарда тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі, тек қана - А",
+   "Рұқсат етіледі, тек қана – В",
+   "Аталған екі жерде де рұқсат етіледі",
+   "Аталған екі жерде де тыйым салынады."
+  ],
+  "explanation": "3.27 «Тоқтауға тыйым салынған» белгісі тоқтауға да, тұраққа қоюға да тыйым салады. Тіпті тоқтауға болмайтындықтан, көрсетілген екі орында да тұраққа қоюға тыйым салынады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам стоянка в указанном месте за мостом вне населенного пункта?",
+  "options": [
+   "Разрешается, только «А»",
+   "Разрешается, только «В»",
+   "Разрешается в обоих указанных местах",
+   "Запрещается в обоих указанных местах."
+  ],
+  "explanation": "Знак 3.27 «Остановка запрещена» запрещает и остановку, и стоянку. Раз нельзя даже остановиться, стоянка запрещена в обоих указанных местах."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to park at the identified location behind a bridge outside a populated area?",
+  "options": [
+   "Allowed, only - A",
+   "Allowed, only - B",
+   "Allowed at both specified locations",
+   "Prohibited at both specified locations."
+  ],
+  "explanation": "Sign 3.27 “No stopping” bans both stopping and parking. Since you may not even stop, parking is banned at both places shown."
+ }
+}

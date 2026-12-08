@@ -1,0 +1,34 @@
+{
+ "id": 71,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда Сізге аталған жол қиылысынан бірінші кезекте өту құқығы қандай бағытта берілген?",
+  "options": [
+   "Қозғалыс бағыты бойынша тура немесе оңға",
+   "Қозғалыс бағыты бойынша тура немесе солға",
+   "Қозғалыс бағыты бойынша солға немесе оңға",
+   "Барлық бағыттарда."
+  ],
+  "explanation": "7.13 тақтайшасы жоқ 2.1 «Басты жол» белгісі басты жолдың жол қиылысы арқылы тура өтетінін білдіреді. Екінші дәрежелі жолдардағы көлік құралдары олардың және Сіздің әрі қарай қай бағытқа жүретініңізге қарамастан Сізге жол береді (ЖЖҚ 101-тармағы). Сондықтан оларға қатысты бірінші кезекте өту құқығы Сізде барлық бағытта бар."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам предоставлено право первоочередного проезда указанного перекрёстка?",
+  "options": [
+   "По направлению движения прямо или направо",
+   "По направлению движения прямо или налево",
+   "По направлению движения налево или направо",
+   "Во всех направлениях."
+  ],
+  "explanation": "Знак 2.1 «Главная дорога» без таблички 7.13 означает, что главная дорога идёт прямо через перекрёсток. Транспортные средства на второстепенных дорогах уступают Вам независимо от направления их и Вашего дальнейшего движения (п. 101 ПДД РК). Поэтому право первоочередного проезда относительно них у Вас есть во всех направлениях."
+ },
+ "en": {
+  "question": "In this situation, in what direction do you have the first right of way at the specified intersection?",
+  "options": [
+   "in the direction of traffic, forward or to the right",
+   "in the direction of traffic, forward or to the left",
+   "in the direction of traffic, to the left or to the right",
+   "In all directions."
+  ],
+  "explanation": "Sign 2.1 “Main road” without plate 7.13 means the main road goes straight through the intersection. Vehicles on the secondary roads give way to you whatever direction they or you take next (Rule 101). So you have priority over them in all directions."
+ }
+}

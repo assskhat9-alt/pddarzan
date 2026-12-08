@@ -1,0 +1,31 @@
+{
+ "id": 519,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Тіркемесі бар жеңіл автокөлікті жүргізе отырып, Сізге қозғалысты қандай жолақпен жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Сол жақ жолақта",
+   "Оң жақ жолақта",
+   "Кез келген жолақ бойынша."
+  ],
+  "explanation": "Белгі жолақтар санын және олар бойынша жүру бағыттарын көрсетеді, бірақ тіркемесі бар автомобильдерге шектеу енгізбейді. ЖЖҚ 63-тармағы: елді мекендерде кез келген жолақпен жүруге болады. Сондықтан жүруді кез келген жолақпен жалғастыруға болады."
+ },
+ "ru": {
+  "question": "По \tкакой \tполосе \tВам \tразрешается \tпродолжить \tдвижение, \tуправляя \tлегковым автомобилем с прицепом?",
+  "options": [
+   "По левой полосе",
+   "По правой полосе",
+   "По любой полосе."
+  ],
+  "explanation": "Знак показывает число полос и направления движения по ним, но ограничений для автомобилей с прицепом не вводит. Пункт 63 ПДД РК: в населённых пунктах движение осуществляется по любой полосе. Поэтому продолжить движение можно по любой полосе."
+ },
+ "en": {
+  "question": "Along which of the lanes are you allowed to continue driving in a motor-car with a trailer?",
+  "options": [
+   "Along the left lane",
+   "Along the right lane",
+   "Along any lane."
+  ],
+  "explanation": "The sign shows the number of lanes and their directions but sets no restrictions for cars with trailers. Rule 63: in built-up areas any lane may be used. So you may continue in any lane."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 548,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге қай жерде тоқтауға тыйым салынады?",
+  "options": [
+   "Жүру бөлігінің оң жағынан белгіні орнату орнынан 100 метр",
+   "Жүру бөлігінің сол жағынан белгіні орнату орнына дейін 100 метр",
+   "Жүру бөлігінің екі жағынан белгілерді орнату орнынан 100 метр."
+  ],
+  "explanation": "3.27 «Тоқтауға тыйым салынған» белгісі ол орнатылған жол жағында әрекет етеді, ал 7.2.1 тақтайшасы оның әрекет ету аймағын 100 м-ге дейін қысқартады. Демек, жүру бөлігінің оң жағында белгіден бастап 100 м бойы тоқтауға тыйым салынады."
+ },
+ "ru": {
+  "question": "Где Вам запрещается остановка?",
+  "options": [
+   "100 метров от места установки знака с правой стороны проезжей части",
+   "100 метров до места установки знака с левой стороны проезжей части",
+   "100 метров от места установки знаков с обеих стороны проезжей части."
+  ],
+  "explanation": "Знак 3.27 «Остановка запрещена» действует на той стороне дороги, где он установлен, а табличка 7.2.1 сокращает зону его действия до 100 м. Значит, остановка запрещена на протяжении 100 м от знака с правой стороны проезжей части."
+ },
+ "en": {
+  "question": "Where are you prohibited to stop?",
+  "options": [
+   "100 meters from the sign installation place on the right side of the carriageway",
+   "100 meters to the sign installation place on the left side of the carriageway",
+   "100 meters from the signs installation place on both sides of the carriageway."
+  ],
+  "explanation": "Sign 3.27 “No stopping” applies to the side of the road where it stands, and plate 7.2.1 shortens its zone to 100 m. So stopping is banned for 100 m after the sign on the right side of the road."
+ }
+}

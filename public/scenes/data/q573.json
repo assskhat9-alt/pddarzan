@@ -1,0 +1,28 @@
+{
+ "id": 573,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сіздің тоқтауыңыз мәжбүрлі деп саналады ма?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Мәжбүрлі тоқтау — техникалық ақаулыққа, жүктен туындаған қауіпке, жүргізушінің немесе жолаушының жағдайына не жолда кедергі пайда болуына байланысты жүрісті тоқтату (ЖЖҚ 1-тармағы, 48-тармақша). Өткел кезекшісінің сигналы бойынша тоқтау — мәжбүрлі тоқтау емес, оның талабын орындау."
+ },
+ "ru": {
+  "question": "В данной ситуации будет ли считаться Ваша остановка вынужденной?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Вынужденная остановка — это прекращение движения из-за технической неисправности, опасности от груза, состояния водителя или пассажира либо появления препятствия на дороге (п. 1, пп. 48 ПДД РК). Остановка по сигналу дежурного по переезду — это выполнение его требования, а не вынужденная остановка."
+ },
+ "en": {
+  "question": "In this situation, will your stop be considered as forced?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "A forced stop means stopping because of a technical fault, danger from the load, the driver’s or a passenger’s condition, or an obstacle on the road (Rule 1(48)). Stopping at the crossing attendant’s signal is complying with an instruction, not a forced stop."
+ }
+}

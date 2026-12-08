@@ -1,0 +1,34 @@
+{
+ "id": 505,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек солға",
+   "Тек тура, солға немесе кері бағытта",
+   "Тек солға немесе кері бағытта",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Бағдаршамның негізгі сигналы қызыл, ал қосымша секциялар сөніп тұр. Қызыл сигнал жүруге тыйым салады (ЖЖҚ 24-тармағы), ал қосымша секцияның сөніп тұрған сигналы оның бағыттауышы бағытында жүруге тыйым салуды білдіреді (25-тармақ). Сондықтан ешбір бағытта жүруге болмайды."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только налево",
+   "Только прямо, налево или в обратном направлении",
+   "Только налево или в обратном направлении",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Основной сигнал светофора красный, а дополнительные секции выключены. Красный сигнал запрещает движение (п. 24 ПДД РК), а выключенный сигнал дополнительной секции означает запрещение движения в направлении её стрелки (п. 25). Поэтому ехать нельзя ни в каком направлении."
+ },
+ "en": {
+  "question": "In which directions are you allowed to driving?",
+  "options": [
+   "Only to the left",
+   "Only in the forward direction, to the left or in the opposite direction",
+   "Only to the left or in the opposite direction",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The main signal is red and the additional sections are off. Red forbids movement (Rule 24), and an unlit additional section means movement in its arrow’s direction is forbidden (Rule 25). So you may not go in any direction."
+ }
+}

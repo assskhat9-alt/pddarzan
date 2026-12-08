@@ -1,0 +1,28 @@
+{
+ "id": 176,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген жерде Сізге көпірде тоқтауға рұқсат етілген бе?",
+  "options": [
+   "Рұқсат етілді",
+   "Тыйым салынған."
+  ],
+  "explanation": "ЖЖҚ 88-тармағының 2-тармақшасы жолақтар санына қарамастан эстакадаларда, көпірлерде және жол өткелдерінде тұраққа қоюға тыйым салады. Сондықтан автомобильді көпірде тұраққа қалдыруға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешена ли Вам стоянка на мосту в указанном месте?",
+  "options": [
+   "Разрешена",
+   "Запрещена."
+  ],
+  "explanation": "Пункт 88, пп. 2 ПДД РК запрещает стоянку на эстакадах, мостах и путепроводах независимо от количества полос. Поэтому оставлять автомобиль на стоянку на мосту нельзя."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to park on the bridge at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 88(2) bans parking on flyovers, bridges and overpasses regardless of the number of lanes. So you may not park on the bridge."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 749,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Егер Сіз оқыту көлігі артынан жүрсеңіз, Сізге ұсынылады:",
+  "options": [
+   "Егер \tол \tСіздің \tқозғалысыңызға \tкедергі \tкелтірсе, \tжарық \tжәне \tдыбыс сигналын беру",
+   "Қашықтықты арттыру және тоқтауға дайын болу",
+   "Жол жүру жылдамдығын арттыру және оқыту автомобилімен қашықтықты азайту."
+  ],
+  "explanation": "Оқу автомобилін кенет тежеуі немесе қателесуі мүмкін тәжірибесіз жүргізуші басқарады. Сондықтан оның артында арақашықтықты ұлғайтып (ЖЖҚ 69-тармағы), оны сигналдармен асықтырмай, тоқтауға дайын болу ұсынылады."
+ },
+ "ru": {
+  "question": "Если Вы движетесь за учебным автомобилем, Вам рекомендуется:",
+  "options": [
+   "Подать \tсветовой \tи \tзвуковой \tсигнал, \tесли \tон \tсоздаёт \tпомехи \tВашему движению",
+   "Увеличить дистанцию и быть готовым к остановке",
+   "Увеличить \tскорость \tдвижения \tи \tуменьшить \tдистанцию \tс \tучебным автомобилем."
+  ],
+  "explanation": "Учебным автомобилем управляет неопытный водитель, который может неожиданно затормозить или ошибиться. Поэтому за ним рекомендуется увеличить дистанцию (п. 69 ПДД РК) и быть готовым к остановке, а не торопить его сигналами."
+ },
+ "en": {
+  "question": "If you are driving behind a driving-training car, you are recommended:",
+  "options": [
+   "Give a light and sound signal if it hampers your movement",
+   "Increase the distance and be ready to stop",
+   "Increase driving speed and reduce distance with driving training car."
+  ],
+  "explanation": "A learner car is driven by an inexperienced driver who may brake suddenly or make a mistake. So it is advisable to increase the distance behind it (Rule 69) and be ready to stop rather than hurry it with signals."
+ }
+}

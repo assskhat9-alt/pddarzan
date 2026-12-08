@@ -1,0 +1,34 @@
+{
+ "id": 104,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда қандай бағытта Сізге қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек оңға",
+   "Тек солға",
+   "Тек оңға және солға",
+   "Тек оңға, солға және кері бағытта."
+  ],
+  "explanation": "4.1.6 «Оңға немесе солға жүру» белгісі тек көрсетілген бағыттарда жүруге рұқсат етеді. ЖЖҚ 1-қосымшасы бойынша солға бұрылуға рұқсат беретін белгілер кері бұрылуға да рұқсат береді. Сондықтан оңға, солға бұрылуға немесе кері бұрылуға болады, ал тура жүруге болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам можно продолжить движение?",
+  "options": [
+   "Только направо",
+   "Только налево",
+   "Только направо и налево",
+   "Только направо, налево или в обратном направлении."
+  ],
+  "explanation": "Знак 4.1.6 «Движение направо или налево» разрешает движение только в указанных направлениях. По приложению 1 к ПДД РК знаки, разрешающие поворот налево, разрешают и разворот. Поэтому можно повернуть направо, налево или развернуться, а ехать прямо нельзя."
+ },
+ "en": {
+  "question": "In this situation, in what directions you are allowed to continue moving?",
+  "options": [
+   "Only to the right",
+   "Only to the left",
+   "Only to the right and to the left",
+   "Only to the right, left and in the opposite direction."
+  ],
+  "explanation": "Sign 4.1.6 “Right or left” permits travel only in the directions shown. Under Appendix 1 to the Rules, signs that permit a left turn also permit a U-turn. So you may turn right, left or make a U-turn, but may not go straight."
+ }
+}

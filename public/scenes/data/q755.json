@@ -1,0 +1,34 @@
+{
+ "id": 755,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе солға",
+   "Кез келген бағытта рұқсат етіледі",
+   "Кез келген бағытта тыйым салынады."
+  ],
+  "explanation": "Реттеуші қолын жоғары көтерді. ЖЖҚ 33-тармағы бойынша бұл сигнал барлық көлік құралдары мен жаяу жүргіншілердің барлық бағытта жүруіне тыйым салады, ал реттеушінің сигналдары бағдаршамнан басым (38-тармақ)."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или налево",
+   "Разрешается в любом направлении",
+   "Запрещается в любом направлении."
+  ],
+  "explanation": "Регулировщик поднял руку вверх. По пункту 33 ПДД РК этот сигнал запрещает движение всех транспортных средств и пешеходов во всех направлениях, а сигналы регулировщика имеют приоритет над светофором (п. 38)."
+ },
+ "en": {
+  "question": "In which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the left",
+   "Allowed in any direction",
+   "Prohibited in any direction."
+  ],
+  "explanation": "The traffic controller has raised an arm. Under Rule 33 this signal stops all vehicles and pedestrians in all directions, and the controller’s signals take priority over traffic lights (Rule 38)."
+ }
+}

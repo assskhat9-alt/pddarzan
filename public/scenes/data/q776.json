@@ -1,0 +1,28 @@
+{
+ "id": 776,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Егер осы жерде аялдауды орындасаңыз, Сіз Жол жүрісі қағидаларын бұзасыз ба?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 7-тармақшасы жүру бөліктерінің қиылысында және қиылысатын жүру бөлігінің жиегінен 30 м-ден жақын жерде тоқтауға тыйым салады. Мұнда жол қиылысына дейін 35 м, яғни 30 м-ден көп, және басқа тыйым жоқ, сондықтан тоқтау қағиданы бұзбайды."
+ },
+ "ru": {
+  "question": "Нарушите ли Вы Правила дорожного движения, если выполните остановку в данном месте?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 87, пп. 7 ПДД РК запрещает остановку на пересечении проезжих частей и ближе 30 м от края пересекаемой проезжей части. Здесь до перекрёстка 35 м, то есть больше 30 м, и других запретов нет, поэтому остановка правила не нарушает."
+ },
+ "en": {
+  "question": "Will you break the rules of the road if you stop at this place?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 87(7) bans stopping on an intersection and within 30 m of the edge of the crossing road. Here it is 35 m to the intersection, which is more than 30 m, and there are no other restrictions, so stopping does not break the rules."
+ }
+}

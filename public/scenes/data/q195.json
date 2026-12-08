@@ -1,0 +1,31 @@
+{
+ "id": 195,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тәуліктің жарық уақытында ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 4-тармақшасындағы тыйым тұтас жол таңбасына дейінгі қашықтыққа қатысты. Мұнда ортасында үзік сызық, ал басқа тыйымдар (белгілер, сары жол таңбасы) жоқ, сондықтан көрсетілген жерде тәуліктің кез келген уақытында тұраққа қоюға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам стоянка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Разрешается только в светлое время суток",
+   "Запрещается."
+  ],
+  "explanation": "Запрет пункта 87, пп. 4 ПДД РК касается расстояния до сплошной линии разметки. Здесь посередине прерывистая линия, а других запретов (знаков, жёлтой разметки) нет, поэтому стоянка в указанном месте разрешена в любое время суток."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to park at the specified location?",
+  "options": [
+   "Allowed",
+   "Allowed, during daylight hours only",
+   "Prohibited."
+  ],
+  "explanation": "The ban in Rule 87(4) concerns the distance to a solid line. Here the centre line is broken and there are no other restrictions (signs or yellow markings), so parking in this place is allowed at any time."
+ }
+}

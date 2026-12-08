@@ -1,0 +1,31 @@
+{
+ "id": 167,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге көрсетілген орында бұрылысты орындауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Күндізгі уақытта ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 58-тармағының 5-тармақшасы жолдың көрінуі жүз метрден аз жерлерде кері бұрылуға тыйым салады. Суретте жолдың көрінуі — 90 м, сондықтан мұнда күндіз де кері бұрылуға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить разворот в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Разрешается только в светлое время суток",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 58, пп. 5 ПДД РК запрещает разворот в местах с видимостью дороги менее ста метров. На рисунке видимость дороги — 90 м, поэтому разворачиваться здесь нельзя, в том числе днём."
+ },
+ "en": {
+  "question": "Are you allowed to make a U-turn at a specified location?",
+  "options": [
+   "Allowed",
+   "Allowed, during daylight hours only",
+   "Prohibited."
+  ],
+  "explanation": "Rule 58(5) bans U-turns where visibility of the road is less than one hundred metres. The picture shows 90 m of visibility, so you may not turn here, even in daylight."
+ }
+}

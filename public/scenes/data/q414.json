@@ -1,0 +1,28 @@
+{
+ "id": 414,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бағдаршамның сары жыпылықтайтын сигналы кезінде, Сізге қажет:",
+  "options": [
+   "Мотоцикл жүргізушісіне жол беру",
+   "Қарама-қарсы автокөлікпен бір мезгілде жол қиылысын өту."
+  ],
+  "explanation": "Сары жыпылықтайтын сигнал кезінде жол қиылысы реттелмейтін болып саналады (ЖЖҚ 94-тармағы). Басымдық белгілері жоқ, сондықтан маңызы бірдей жолдар қағидасы қолданылады: жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді (103-тармақ). Мотоциклші оң жақтан жақындап келеді, сондықтан оған жол беру керек."
+ },
+ "ru": {
+  "question": "При жёлтом мигающем сигнале светофора Вам необходимо:",
+  "options": [
+   "Уступить дорогу мотоциклисту",
+   "Проехать перекрёсток одновременно со встречным автомобилем."
+  ],
+  "explanation": "При жёлтом мигающем сигнале перекрёсток считается нерегулируемым (п. 94 ПДД РК). Знаков приоритета нет, поэтому действует правило равнозначных дорог: водитель уступает транспортным средствам, приближающимся справа (п. 103). Мотоциклист приближается справа, поэтому ему нужно уступить."
+ },
+ "en": {
+  "question": "With a yellow flashing signal of a traffic lights, you are required:",
+  "options": [
+   "Give way to the motorcycle driver",
+   "Pass the intersection simultaneously with the oncoming car."
+  ],
+  "explanation": "With a flashing yellow light the intersection counts as unregulated (Rule 94). There are no priority signs, so the equal-roads rule applies: the driver gives way to vehicles approaching from the right (Rule 103). The motorcyclist is approaching from the right, so you must give way."
+ }
+}

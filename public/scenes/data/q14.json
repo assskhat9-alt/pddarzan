@@ -1,0 +1,31 @@
+{
+ "id": 14,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, тар жолының учаскесі алдында жол белгісі орнатылған:",
+  "options": [
+   "Жолдың осы учаскесі арқылы жүруге тыйым салады",
+   "Қарсы көлік құралы болған кезде жол беруді талап етеді",
+   "Қарсы көлік құралы алдында жолдың осы учаскесі арқылы өту кезінде артықшылық береді."
+  ],
+  "explanation": "Тар учаскенің алдында 2.6 «Қарсы жүру басымдығы» белгісі орнатылған. Ол жүріп өтуге тыйым салмайды, бірақ қарсы жүруге кедергі келтіретін болса тар учаскеге кіруге тыйым салады: жүргізуші тар учаскеде немесе оның қарсы жақ кіреберісінде тұрған қарсы көлік құралдарына жол береді."
+ },
+ "ru": {
+  "question": "В данной ситуации дорожный знак, установленный перед узким участком дороги:",
+  "options": [
+   "Запрещает проезд через данный участок дороги",
+   "Требует уступить дорогу при наличии встречного транспортного средства",
+   "Даёт преимущество при проезде через данный участок дороги перед встречным транспортным средством."
+  ],
+  "explanation": "Перед узким участком установлен знак 2.6 «Преимущество встречного движения». Он не запрещает проезд, но запрещает въезжать на узкий участок, если это затруднит встречное движение: водитель уступает дорогу встречным транспортным средствам, находящимся на узком участке или на противоположном подъезде к нему."
+ },
+ "en": {
+  "question": "In this situation, the road sign installed in front of a narrow section of the road:",
+  "options": [
+   "Prohibits traffic through this road section",
+   "Requires giving way to an oncoming vehicle",
+   "Gives a priority over an oncoming vehicle when moving through this road section."
+  ],
+  "explanation": "Sign 2.6 “Priority for oncoming traffic” stands before the narrow section. It does not ban passage, but forbids entering the narrow section if this would hinder oncoming traffic: the driver gives way to oncoming vehicles on the narrow section or at its far entrance."
+ }
+}

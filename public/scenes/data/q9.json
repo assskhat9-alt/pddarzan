@@ -1,0 +1,31 @@
+{
+ "id": 9,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, мотоциклді бүйірлік тіркемемен икемді тіркеуде сүйреуге рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады",
+   "Көктайғақ кезінде ғана тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 145-тармағының 4-тармақшасындағы тыйым тек бүйір тіркемесі жоқ мотоциклдерге қатысты. Мұнда бүйір тіркемесі бар мотоцикл сүйретіп келеді, сондықтан иілгіш тіркемемен сүйретуге рұқсат етіледі. Оған тек көктайғақ кезінде тыйым салынады (145-тармақ, 5-тармақша), ал суретте жол құрғақ."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли буксировка мотоцикла с боковым прицепом на гибкой сцепке?",
+  "options": [
+   "Разрешается",
+   "Запрещается",
+   "Запрещается только в гололедицу."
+  ],
+  "explanation": "Запрет пункта 145, пп. 4 ПДД РК касается только мотоциклов без бокового прицепа. Здесь буксирует мотоцикл с боковым прицепом, поэтому буксировка на гибкой сцепке разрешена. Её запрещает только гололедица (п. 145, пп. 5), а на рисунке сухая дорога."
+ },
+ "en": {
+  "question": "In this situation, is it allowed to tow a motorcycle with a sidecar using a flexible hitch?",
+  "options": [
+   "Allowed",
+   "Prohibited",
+   "Prohibited, only in icy conditions."
+  ],
+  "explanation": "The ban in Rule 145(4) covers only motorcycles without a sidecar. Here the towing motorcycle has a sidecar, so towing with a flexible line is allowed. It is banned only in icy conditions (Rule 145(5)), and the road in the picture is dry."
+ }
+}

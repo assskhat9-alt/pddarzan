@@ -1,0 +1,31 @@
+{
+ "id": 1,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда мопед жүргізушісіне («А1» кіші санаты бойынша) тротуар бойынша қозғалуға рұқсат етіледі ме?",
+  "options": [
+   "Тротуар бойымен жүруге тыйым салынады",
+   "Тротуар бойынша жүруге рұқсат етіледі",
+   "Жаяу жүргіншілерге қауіп төндірмесе, тротуар бойынша жүруге рұқсат етіледі."
+  ],
+  "explanation": "ЖЖҚ 68-тармағы: көлік құралдарының тротуарлармен және жаяу жүргіншілер жолдарымен жүруіне жол берілмейді. Мопед — көлік құралы, сондықтан мопед жүргізушісі жаяу жүргіншілер болмаса да тротуармен емес, жолдың жүру бөлігімен жүреді."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли водителю мопеда (подкатегории «А1») движение по тротуару?",
+  "options": [
+   "Движение по тротуару запрещается",
+   "Движение по тротуару разрешается",
+   "Движение по тротуару разрешается, если не создаёт опасность для пешеходов."
+  ],
+  "explanation": "Пункт 68 ПДД РК: движение транспортных средств по тротуарам и пешеходным дорожкам не допускается. Мопед — транспортное средство, поэтому водитель мопеда едет по проезжей части, а не по тротуару, даже если пешеходов рядом нет."
+ },
+ "en": {
+  "question": "In this situation, is the moped driver (“A1” subcategory) allowed to drive on the sidewalk?",
+  "options": [
+   "Traffic on the sidewalk is prohibited",
+   "Traffic on the sidewalk is allowed",
+   "Traffic on the sidewalk is allowed, if it does not endanger pedestrians."
+  ],
+  "explanation": "Rule 68 of the RK Traffic Rules: vehicles must not be driven on sidewalks or footpaths. A moped is a vehicle, so its rider uses the carriageway, not the sidewalk, even when no pedestrians are around."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 63,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Көрсетілген орындардың қайсысында Сізге автокөлікті ұзақ демалуға байланысты тұраққа қоюға рұқсат етіледі?",
+  "options": [
+   "Тек көрсетілген А жерінде",
+   "Тек көрсетілген В жерінде",
+   "Көрсетілген екі жерде де рұқсат етіледі",
+   "Көрсетілген екі жерде де тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 86-тармағы: елді мекеннен тыс жерде ұзақ демалу, түнеу және соған ұқсас мақсатпен тұраққа қою тек осы үшін көзделген алаңдарда немесе жолдан тыс жерде рұқсат етіледі. «А» орны жолдың жиегінде, ал «В» орны — жолдан тыс алаң."
+ },
+ "ru": {
+  "question": "В каком из указанных мест Вам разрешается поставить автомобиль на стоянку, связанную с длительным отдыхом?",
+  "options": [
+   "Только в указанном месте «А»",
+   "Только в указанном месте «В»",
+   "Разрешается в обоих указанных местах",
+   "Запрещается в обоих указанных местах."
+  ],
+  "explanation": "Пункт 86 ПДД РК: стоянка в целях длительного отдыха, ночлега и тому подобного вне населённого пункта разрешается только на предусмотренных для этого площадках или за пределами дороги. Место «А» находится на обочине дороги, а место «В» — площадка за её пределами."
+ },
+ "en": {
+  "question": "At which of these locations, you are allowed to park the car for a long vocation?",
+  "options": [
+   "Only at the specified location A",
+   "Only at the specified location B",
+   "Allowed at both specified locations",
+   "Prohibited at both specified locations."
+  ],
+  "explanation": "Rule 86: parking for a long rest, an overnight stay and the like outside built-up areas is allowed only in areas provided for this or off the road. Place “A” is on the road shoulder, while place “B” is an area off the road."
+ }
+}

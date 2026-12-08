@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDD ARZAN — белгілер кестесі</title>
+<style>
+body{margin:0;background:#1b1736;font-family:Inter,Arial,sans-serif;color:#fff}
+#out{display:flex;flex-wrap:wrap;gap:12px;padding:12px}
+canvas{width:380px;max-width:100%;height:auto;border-radius:8px;background:#fff}
+.g{display:flex;flex-direction:column;align-items:center;width:140px;font:12px Arial;color:#ddd}
+.g canvas{width:120px;background:#cfd3d8}
+#log{padding:12px;font:13px monospace;white-space:pre-wrap}
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head><body><div id="out"></div><div id="log"></div>
+<script type="module">
+import { drawSignCanvas, signCodes } from './kit-signs.js';
+import './kit-signs-more.js';
+import { SHEETS } from './sheets.js';
+
+const P = new URLSearchParams(location.search);
+const out = document.getElementById('out'), log = document.getElementById('log');
+const say = (s) => { log.textContent += s + '\n'; };
+
+// crop a 512 sign canvas to its opaque pixels
+function cropped(code, arg) {
+  const { canvas } = drawSignCanvas(code, arg);
+  const d = canvas.getContext('2d').getImageData(0, 0, 512, 512).data;
+  let x0 = 512, y0 = 512, x1 = 0, y1 = 0;
+  for (let y = 0; y < 512; y++) for (let x = 0; x < 512; x++) if (d[(y * 512 + x) * 4 + 3] > 20) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  if (x1 < x0) return { canvas, x: 0, y: 0, w: 512, h: 512 };
+  return { canvas, x: x0, y: y0, w: x1 - x0 + 1, h: y1 - y0 + 1 };
+}
+
+if (P.get('all')) {
+  for (const code of signCodes()) {
+    const div = document.createElement('div'); div.className = 'g';
+    try { const { canvas } = drawSignCanvas(code, ''); div.appendChild(canvas); } catch (e) { div.textContent = 'ERR'; }
+    div.appendChild(document.createTextNode(code)); out.appendChild(div);
+  }
+} else {
+  const ids = (P.get('q') || Object.keys(SHEETS).join(',')).split(',').map(Number);
+  const results = [];
+  for (const id of ids) {
+    const sh = SHEETS[id];
+    if (!sh) { say('no sheet ' + id); continue; }
+    const W = sh.w || 1200, H = sh.h || 900;
+    const c = document.createElement('canvas'); c.width = W; c.height = H;
+    const g = c.getContext('2d');
+    // platform background: soft light grey-lavender gradient with a thin brand rule
+    const bg = g.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#f4f3f9'); bg.addColorStop(1, '#e6e4f0');
+    g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    g.fillStyle = '#6c47ff'; g.fillRect(0, H - 8, W, 8);
+    g.font = '800 26px Montserrat, Arial'; g.fillStyle = 'rgba(27,23,54,0.22)'; g.textAlign = 'right'; g.textBaseline = 'alphabetic';
+    g.fillText('PDD ARZAN', W - 24, H - 24);
+    const rows = sh.rows, rowH = (H - 40) / rows.length;
+    rows.forEach((row, ri) => {
+      const colW = W / row.length;
+      const items = row.map(it => {
+        const S = (it.size || sh.size || 210) * 1.3;                         // tallest side of the main sign, px
+        const parts = [it, ...(it.plates || []).map(p => typeof p === 'string' ? { code: p } : p)].map((p, i) => ({ ...cropped(p.code, p.arg), plate: i > 0 }));
+        const scale = S / Math.max(parts[0].w, parts[0].h);
+        const plateScale = (it.plateW || S * 0.9) / Math.max(...parts.slice(1).map(p => p.w), 1);
+        const total = parts.reduce((a, p) => a + p.h * (p.plate ? plateScale : scale), 0) + (parts.length - 1) * 10;
+        return { it, parts, scale, plateScale, total };
+      });
+      const maxTotal = Math.max(...items.map(m => m.total));
+      const top = 20 + rowH * ri + (rowH - maxTotal - 70) / 2;               // signs centred in one band, letters on one line
+      items.forEach(({ it, parts, scale, plateScale, total }, ci) => {
+        const cx = colW * (ci + 0.5) + (it.dx || 0);
+        let y = top + (maxTotal - total) / 2 + (it.dy || 0);
+        parts.forEach((p) => {
+          const s = p.plate ? plateScale : scale, w = p.w * s, h = p.h * s;
+          g.save(); g.shadowColor = 'rgba(27,23,54,0.18)'; g.shadowBlur = 10; g.shadowOffsetY = 3;
+          g.drawImage(p.canvas, p.x, p.y, p.w, p.h, cx - w / 2, y, w, h);
+          g.restore();
+          y += h + 10;
+        });
+        if (it.label) {
+          g.font = '800 54px Montserrat, Arial'; g.fillStyle = '#1b1736'; g.textAlign = 'center'; g.textBaseline = 'top';
+          g.fillText(it.label, cx, top + maxTotal + 14);
+        }
+      });
+    });
+    const wrap = document.createElement('div'); wrap.appendChild(c);
+    const cap = document.createElement('div'); cap.textContent = '#' + id; wrap.appendChild(cap); out.appendChild(wrap);
+    results.push({ id, url: c.toDataURL('image/png') });
+  }
+  if (P.get('save')) {
+    for (const r of results) {
+      try {
+        const res = await fetch('http://localhost:3999/save?id=' + r.id, { method: 'POST', body: r.url });
+        say('#' + r.id + ' ' + (await res.text()));
+      } catch (e) { say('#' + r.id + ' save failed ' + e); }
+    }
+  }
+  say('DONE ' + results.length);
+}
+</script></body></html>

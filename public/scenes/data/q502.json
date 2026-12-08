@@ -1,0 +1,31 @@
+{
+ "id": 502,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек тура",
+   "Тура, оңға немесе солға",
+   "Барлық бағыттарда рұқсат етіледі."
+  ],
+  "explanation": "ЖЖҚ 26-тармағы: негізгі жасыл сигналға қара контурлы бағыттауыш салынса, ол осы сигналмен рұқсат етілген бағыттарды, ал қосымша секциялар басқа бағыттарды көрсетеді. Жасыл сигналда тура бағыттауыш бейнеленген, ал қосымша секциялар сөніп тұр, сондықтан тек тура жүруге болады."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Прямо, направо или налево",
+   "Разрешается во всех направлениях."
+  ],
+  "explanation": "Пункт 26 ПДД РК: если на основной зелёный сигнал нанесена чёрная контурная стрелка, она указывает разрешённые этим сигналом направления, а дополнительные секции — иные направления. На зелёном сигнале изображена стрелка прямо, а дополнительные секции выключены, поэтому можно ехать только прямо."
+ },
+ "en": {
+  "question": "In which directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Straight, to the right or to the left",
+   "Allowed in all directions."
+  ],
+  "explanation": "Rule 26: a black outline arrow on the main green signal shows the directions it permits, while the additional sections show the others. The green signal shows a straight arrow and the additional sections are off, so you may only go straight."
+ }
+}

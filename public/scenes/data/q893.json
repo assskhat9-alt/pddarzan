@@ -1,0 +1,31 @@
+{
+ "id": 893,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сіз тар жолда автобусты басып озған кезде қандай әрекеттер жасайсыз?",
+  "options": [
+   "Басып озатын автобусқа барынша жақындаңыз, содан кейін қарсы қозғалыс жолағына қайта тұрыңыз",
+   "Қарсы \tкөлік \tқұралдарының \tжоқтығына \tкөз \tжеткізгеннен \tкейін \tқарсы қозғалыс жолағына қайта тұрыңыз, басып озатын автобуспен жақындап, басып озуды аяқтаңыз",
+   "Екі нұсқа да қауіпсіз."
+  ],
+  "explanation": "Қарсы жолаққа шыққанға дейін автобусқа тым жақындап қалса, ол бүкіл көріністі жабады және қарсы келе жатқан көлік көрінбейді. Сондықтан қарсы келе жатқан көлік жоқ екеніне көз жеткізіп, қарсы жолаққа алдын ала шығады және сонда автобусқа жақындап, басып озуды аяқтайды."
+ },
+ "ru": {
+  "question": "Какими будут Ваши действия при обгоне автобуса на узкой дороге?",
+  "options": [
+   "Максимально \tприблизитесь \tк \tобгоняемому \tавтобусу, \tпосле \tчего перестроитесь на полосу встречного движения",
+   "Убедившись в отсутствии встречных транспортных средств, перестроитесь на полосу встречного движения, сблизитесь с обгоняемым автобусом и завершите обгон",
+   "Безопасны оба варианта."
+  ],
+  "explanation": "Если вплотную приблизиться к автобусу до выезда на встречную полосу, он закроет весь обзор и встречный транспорт не будет виден. Поэтому, убедившись, что встречных нет, перестраиваются на встречную полосу заранее и уже на ней сближаются с автобусом и завершают обгон."
+ },
+ "en": {
+  "question": "What will be your actions when overtaking a bus on a narrow road?",
+  "options": [
+   "Get as close as possible to the overtaken bus, then change lanes to oncoming traffic",
+   "Make sure that there are no oncoming vehicles, change lanes on the oncoming traffic lane, get close to the overtaken bus and complete the overtaking",
+   "Both options are safe."
+  ],
+  "explanation": "If you get too close to the bus before pulling out, it blocks your whole view and oncoming traffic cannot be seen. So, having made sure there is no oncoming traffic, you move into the oncoming lane early and only then close up on the bus and complete the overtake."
+ }
+}

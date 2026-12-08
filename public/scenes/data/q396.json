@@ -1,0 +1,28 @@
+{
+ "id": 396,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Жеңіл автомобиль жүргізушісі жүріс бөлігіндегі тұрақ Ережесін бұза ма?",
+  "options": [
+   "Бұзады",
+   "Бұзбайды."
+  ],
+  "explanation": "7.2.1 тақтайшасы (20 м) бар 5.14 «Жеңіл такси тұрағы» белгісі такси тұрағына арналған учаскені белгілейді. Кәдімгі жеңіл автомобиль осы аймақта қойылған, сондықтан оның жүргізушісі тұрақ қағидасын бұзып тұр."
+ },
+ "ru": {
+  "question": "Нарушает \tли \tводитель \tлегкового \tавтомобиля \tустановленные \tправила \tстоянки \tна проезжей части?",
+  "options": [
+   "Нарушает",
+   "Не нарушает."
+  ],
+  "explanation": "Знак 5.14 «Место стоянки легковых такси» с табличкой 7.2.1 (20 м) обозначает участок, предназначенный для стоянки такси. Обычный легковой автомобиль поставлен в этой зоне, поэтому его водитель нарушает правила стоянки."
+ },
+ "en": {
+  "question": "Does the motor-car driver violate the parking rules on the carriageway?",
+  "options": [
+   "Violate",
+   "Does not violate."
+  ],
+  "explanation": "Sign 5.14 “Taxi rank” with plate 7.2.1 (20 m) marks a section reserved for taxis. An ordinary car is parked within this zone, so its driver is breaking the parking rules."
+ }
+}

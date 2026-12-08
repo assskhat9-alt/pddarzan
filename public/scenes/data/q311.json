@@ -1,0 +1,31 @@
+{
+ "id": 311,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, темiр жол өткелiнде Сіз:",
+  "options": [
+   "Шлагбаумды айналып өтіп, қозғалысты жалғастырыңыз, себебі бағдаршамның тыйым салатын сигналы өшірілген",
+   "Жақындап келе жатқан поездың жоқтығына көз жеткізгеннен кейін ғана қозғалысты жалғастырыңыз",
+   "Бағдаршамда \tтоқтаңыз \tжәне \tшлагбаум \tашылғаннан \tкейін \tқозғалысты жалғастырыңыз."
+  ],
+  "explanation": "ЖЖҚ 115-тармағының 1-тармақшасы бағдаршам сигналына қарамастан шлагбаум жабық немесе жабыла бастаған кезде теміржол өткеліне шығуға тыйым салады. Шлагбаумды айналып өтуге де болмайды. Бағдаршамның жанында тоқтап, шлагбаумның ашылуын күту керек."
+ },
+ "ru": {
+  "question": "В данной ситуации на железнодорожном переезде Вы:",
+  "options": [
+   "Объедете шлагбаум и продолжите движение, так как запрещающий сигнал светофора выключен",
+   "Продолжите движение, только убедившись в отсутствии приближающегося поезда",
+   "Остановитесь \tу \tсветофора \tи \tпродолжите \tдвижение \tпосле \tоткрытия шлагбаума."
+  ],
+  "explanation": "Пункт 115, пп. 1 ПДД РК запрещает выезжать на железнодорожный переезд при закрытом или начинающем закрываться шлагбауме — независимо от сигнала светофора. Объезжать шлагбаум тоже нельзя. Нужно остановиться у светофора и ждать, пока шлагбаум откроется."
+ },
+ "en": {
+  "question": "In this situation, at the railway crossing, you:",
+  "options": [
+   "Drive around a railroad crossing gate and continue driving, as the stop signal of the traffic lights is off",
+   "Continue driving only making sure there is no train approaching",
+   "Stop at the traffic lights and continue driving after opening a railroad crossing gate."
+  ],
+  "explanation": "Rule 115(1) bans entering a level crossing when the barrier is closed or starting to close, regardless of the traffic light. Driving around the barrier is also forbidden. You must stop at the light and wait for the barrier to open."
+ }
+}

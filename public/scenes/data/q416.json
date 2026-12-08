@@ -1,0 +1,31 @@
+{
+ "id": 416,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Жолдың жүру бөлігінде қанша қозғалыс жолақтары бар?",
+  "options": [
+   "Екі",
+   "Үш",
+   "Төрт."
+  ],
+  "explanation": "ЖЖҚ 60-тармағы: жолақтар саны жол таңбасымен анықталады. Мұнда қос тұтас сызық жүру бөлігін екі бағытқа бөледі, ал әр бағытта жол таңбасымен екі жолақтан бөлінген. Барлығы төрт жүру жолағы бар."
+ },
+ "ru": {
+  "question": "Сколько полос движения имеет проезжая часть дороги?",
+  "options": [
+   "Две",
+   "Три",
+   "Четыре."
+  ],
+  "explanation": "Пункт 60 ПДД РК: количество полос определяется разметкой. Здесь двойная сплошная линия делит проезжую часть на два направления, и в каждом направлении разметкой выделены по две полосы. Всего полос движения четыре."
+ },
+ "en": {
+  "question": "How many traffic lanes has the carriageway?",
+  "options": [
+   "Two",
+   "Three",
+   "Four."
+  ],
+  "explanation": "Rule 60: the number of lanes is set by markings. Here a double solid line divides the carriageway into two directions, each marked with two lanes. There are four lanes in all."
+ }
+}

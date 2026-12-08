@@ -1,0 +1,31 @@
+{
+ "id": 148,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Егер бағдаршам сигналының жұмыс режимі жасыл сигналды өшірер алдында жыпылықтауды қамтамасыз етпесе, бағдаршамның жасыл сигналын сарыға ауыстырғаннан кейін қозғалысты жалғастыруға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тікелей бағытта шұғыл тежелуді болдырмай қозғалу кезінде рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 37-тармағы: бағдаршам жасыл сигналды өшер алдында жыпылықтатпаса, сары сигнал қосылған кезде шұғыл тежеуге жүгінбей тоқтай алмайтын жүргізушілер жүруді жалғастыра алады. Ал егер кенет тежемей тоқтауға болса, тоқтау керек."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам продолжить движение после переключения зелёного сигнала светофора на жёлтый, если режимом работы светофорной сигнализации не обеспечивается мигание зеленого сигнала, непосредственно перед его выключением?",
+  "options": [
+   "Разрешается",
+   "Разрешается, при движении в прямом направлении, не прибегая к экстренному торможению",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 37 ПДД РК: если светофор не обеспечивает мигание зелёного сигнала перед его выключением, водители, которые при включении жёлтого сигнала не могут остановиться, не прибегая к экстренному торможению, могут продолжить движение. Если же остановиться можно без резкого торможения, нужно остановиться."
+ },
+ "en": {
+  "question": "Are you allowed to continue driving after switching the green signal of the traffic light to yellow, if the mode of traffic light operation does not ensure the flashing of the green signal before it is turned off?",
+  "options": [
+   "Allowed",
+   "Allowed, when driving in the forward direction without using emergency braking",
+   "Prohibited."
+  ],
+  "explanation": "Rule 37: if the traffic light does not flash green before switching off, drivers who cannot stop without emergency braking when the yellow light comes on may continue. If you can stop without hard braking, you must stop."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 337,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Тіркемесі \tбар \tжүк \tкөлігін \tбасқара \tотырып, \tСізге \tтура \tбағытта \tқозғалысты жалғастыруға рұқсат етіле ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер сіз осы белгінің әрекет ету аймағындағы кәсіпорында жұмыс істейтін болсаңыз, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.7 белгісі кез келген түрдегі тіркемесі бар жүк автомобильдері мен тракторлардың жүруіне тыйым салады. Емтихан жауабы — «Тыйым салынады». Ескеріңіз: ЖЖҚ 1-қосымшасы бойынша 3.2–3.8 белгілерінің әрекеті белгіленген аймақтағы кәсіпорындарға қызмет көрсететін көлікке қолданылмайды: мұндай көліктер баратын жерге ең жақын жол қиылысынан кіріп-шығады."
+ },
+ "ru": {
+  "question": "Разрешается \tли \tВам, \tуправляя \tгрузовым \tавтомобилем \tс \tприцепом, \tпродолжить движение в прямом направлении?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если Вы работаете на предприятии, находящемся в зоне действия данного знака",
+   "Запрещается."
+  ],
+  "explanation": "Знак 3.7 запрещает движение грузовых автомобилей и тракторов с прицепами любого типа. Экзаменационный ответ — «Запрещается». Учтите, что по приложению 1 к ПДД РК действие знаков 3.2–3.8 не распространяется на транспорт, обслуживающий предприятия в обозначенной зоне: такие машины въезжают и выезжают на ближайшем к месту назначения перекрёстке."
+ },
+ "en": {
+  "question": "Are you allowed to continue driving in the forward direction when driving a heavy goods vehicle with a trailer?",
+  "options": [
+   "Allowed",
+   "Allowed if you work at an enterprise located in the zone of action of the sign",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.7 bans trucks and tractors with trailers of any type. The exam answer is “Prohibited”. Note that under Appendix 1 to the Rules signs 3.2–3.8 do not apply to vehicles serving businesses in the marked zone: such vehicles enter and leave at the intersection nearest their destination."
+ }
+}

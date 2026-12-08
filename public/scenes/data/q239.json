@@ -1,0 +1,31 @@
+{
+ "id": 239,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Көрсетілген орындардың қайсысында Сізге тоқтауға рұқсат етіледі?",
+  "options": [
+   "Тек А",
+   "Тек В",
+   "Аталған екі жерде де."
+  ],
+  "explanation": "Бұл — елді мекеннен тыс жол. ЖЖҚ 84-тармағы: тоқтауға жолдың оң жағында жол жиегінде немесе жүру бөлігінің шетінде жол беріледі, ал сол жағында — тек елді мекендерде. Сондықтан тек оң жақтағы «В» орнында тоқтауға болады."
+ },
+ "ru": {
+  "question": "В каком из указанных мест Вам разрешается остановка?",
+  "options": [
+   "Только «А»",
+   "Только «В»",
+   "В обоих указанных местах."
+  ],
+  "explanation": "Это дорога вне населённого пункта. Пункт 84 ПДД РК: остановка допускается на правой стороне дороги на обочине или у края проезжей части, а на левой стороне — только в населённых пунктах. Поэтому остановиться можно только в месте «В», справа."
+ },
+ "en": {
+  "question": "In which of these locations are you allowed to stop?",
+  "options": [
+   "Only - A",
+   "Only - B",
+   "At both specified locations."
+  ],
+  "explanation": "This road is outside a built-up area. Rule 84: stopping is allowed on the right side of the road, on the shoulder or at the edge of the carriageway, and on the left side only in built-up areas. So you may stop only at place “B” on the right."
+ }
+}

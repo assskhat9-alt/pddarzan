@@ -268,6 +268,7 @@ const app = {
     this.updateLanguageButtons();
     this.updateTimeModeButtons();
     this.applyUiTranslations();
+    this.initScenes();
 
     // Fetch public platform config
     try {
@@ -1578,6 +1579,68 @@ const app = {
     }
   },
 
+  // ================= 3D VIDEO QUESTIONS =================
+  sceneIds: null,
+  sceneIdsPromise: null,
+
+  initScenes() {
+    this.sceneIdsPromise = fetch('/scenes/list.json?v=' + Date.now())
+      .then(r => (r.ok ? r.json() : []))
+      .catch(() => [])
+      .then(ids => { this.sceneIds = new Set(ids); });
+    // an embedded scene says "ready" once mounted; replay the answer clip if it was already requested
+    window.addEventListener('message', (e) => {
+      if (e.origin !== location.origin || !e.data || e.data.pdd !== 'ready') return;
+      document.querySelectorAll('.q-scene-box iframe').forEach(f => {
+        if (f.contentWindow === e.source && f.parentElement.dataset.ans === '1') {
+          e.source.postMessage({ pdd: 'answer' }, location.origin);
+        }
+      });
+    });
+  },
+
+  hasScene(qId) {
+    return !!(this.sceneIds && qId && this.sceneIds.has(+qId));
+  },
+
+  // Shows the 3D video question in place of the picture when one exists. Returns true if shown.
+  showScene(boxId, imgBoxId, qId, answered) {
+    const box = document.getElementById(boxId);
+    const imgBox = document.getElementById(imgBoxId);
+    if (!box) return false;
+    box.dataset.want = String(qId || '');
+    if (!this.sceneIds) {
+      if (this.sceneIdsPromise) {
+        this.sceneIdsPromise.then(() => {
+          if (box.dataset.want === String(qId || '')) this.showScene(boxId, imgBoxId, qId, answered);
+        });
+      }
+      return false;
+    }
+    if (!this.hasScene(qId)) {
+      box.classList.add('hidden');
+      box.innerHTML = '';
+      delete box.dataset.q;
+      return false;
+    }
+    if (imgBox) imgBox.classList.add('hidden');
+    box.classList.remove('hidden');
+    if (box.dataset.q !== String(qId)) {
+      box.innerHTML = `<iframe src="/scenes/embed.html?q=${+qId}" title="3D видео-сұрақ" allow="fullscreen"></iframe>`;
+      box.dataset.q = String(qId);
+      box.dataset.ans = '0';
+    }
+    const win = box.querySelector('iframe').contentWindow;
+    if (answered && box.dataset.ans !== '1') {
+      box.dataset.ans = '1';
+      win.postMessage({ pdd: 'answer' }, location.origin);
+    } else if (!answered && box.dataset.ans === '1') {
+      box.dataset.ans = '0';
+      win.postMessage({ pdd: 'restart' }, location.origin);
+    }
+    return true;
+  },
+
   renderQuestion(index) {
     if (!this.currentTest || !this.currentTest.questions[index]) return;
     this.currentTest.currentIndex = index;
@@ -1604,6 +1667,9 @@ const app = {
     } else {
       imgContainer.classList.add('hidden');
     }
+    // the answer clip shows the right move, so it plays only in instant mode after answering
+    this.showScene('qSceneBox', 'qImageContainer', q.id,
+      showInstant && this.currentTest.userAnswers[index] !== undefined);
 
     document.getElementById('qText').textContent = langData.question;
 
@@ -2106,6 +2172,9 @@ const app = {
           </div>
         `;
       }
+      if (this.hasScene(q.id)) {
+        imgHtml += `<button type="button" class="btn btn-secondary" style="margin:-0.5rem 0 1rem;" onclick="app.openTrainerForQuestion(${+q.id})">▶ 3D видео-сұрақ</button>`;
+      }
 
       const langData = q[this.questionLang] || q.kk || q.ru || q;
       const questionText = langData.question;
@@ -2316,6 +2385,7 @@ const app = {
       } else {
         imgBox.classList.add('hidden');
       }
+      this.showScene('trainerSceneBox', 'trainerImgBox', qId, false);
 
       const langData = q[this.questionLang] || q.kk || q.ru || q;
       document.getElementById('trainerQText').textContent = langData.question;
@@ -2344,6 +2414,7 @@ const app = {
   selectTrainerOption(selectedIndex) {
     if (!this.trainerData || this.trainerAnswered) return;
     this.trainerAnswered = true;
+    this.showScene('trainerSceneBox', 'trainerImgBox', this.trainerCurrentId, true);
 
     const correctIndex = this.trainerData.correct_index;
     const isCorrect = (selectedIndex === correctIndex);

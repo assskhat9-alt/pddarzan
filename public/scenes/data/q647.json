@@ -1,0 +1,34 @@
+{
+ "id": 647,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге елді мекеннен тыс көпірдің артында көрсетілген орындарда тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі, тек қана - А",
+   "Рұқсат етіледі, тек қана – В",
+   "Аталған екі жерде де рұқсат етіледі",
+   "Аталған екі жерде де тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 3-тармақшасы көпірлерде және жол өткелдерінде (осы бағытта үш жолақтан аз болса) және олардың астында жолақтар санына қарамастан тоқтауға тыйым салады. «В» орны жол өткелінің астында, сондықтан онда тоқтауға тыйым салынған, ал «А» орны одан кейін, және 3.28 белгісі тоқтауға тыйым салмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам остановка в указанных местах за мостом вне населенного пункта?",
+  "options": [
+   "Разрешается, только «А»",
+   "Разрешается, только «В»",
+   "Разрешается в обоих указанных местах",
+   "Запрещается в обоих указанных местах."
+  ],
+  "explanation": "Пункт 87, пп. 3 ПДД РК запрещает остановку на мостах и путепроводах (если в данном направлении менее трёх полос) и под ними независимо от количества полос. Место «В» находится под путепроводом, поэтому там остановка запрещена, а место «А» — уже за ним, и знак 3.28 остановку не запрещает."
+ },
+ "en": {
+  "question": "Are you allowed to stop at the specified locations behind a bridge outside a populated area?",
+  "options": [
+   "Allowed, only - A",
+   "Allowed, only - B",
+   "Allowed at both specified locations",
+   "Prohibited at both specified locations."
+  ],
+  "explanation": "Rule 87(3) bans stopping on bridges and overpasses (with fewer than three lanes in that direction) and under them regardless of lanes. Place “B” is under the overpass, so stopping there is banned, while place “A” is beyond it, and sign 3.28 does not ban stopping."
+ }
+}

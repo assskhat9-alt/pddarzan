@@ -1,0 +1,31 @@
+{
+ "id": 422,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Тұрақты жеңіл автомобиль жүргізушісінің бір жаққа созылған сол қолы Сізге нені хабарлайды?",
+  "options": [
+   "Оның қозғалысты бастайтындығы туралы",
+   "Сізге жол беруі туралы",
+   "Қозғалысты артқы жүріспен бастауы туралы."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: бүйірге созылған сол қол — сол жаққа маневр жасау сигналы. Оң жиекте тұрған автомобильдің жүргізушісі жиектен солға қарай шыққалы, яғни жүре бастағалы жатқанын көрсетеді."
+ },
+ "ru": {
+  "question": "О чём информирует Вас вытянутая в сторону левая рука водителя стоящего легкового авомобиля?",
+  "options": [
+   "О его намерении начать движение",
+   "О намерении уступить Вам дорогу",
+   "О намерении начать движение задним ходом."
+  ],
+  "explanation": "Пункт 48 ПДД РК: вытянутая в сторону левая рука — сигнал манёвра влево. Водитель стоящего у правого края автомобиля показывает, что собирается отъехать влево от края, то есть начать движение."
+ },
+ "en": {
+  "question": "What does the left hand of the driver of a standing motor-car inform you about?",
+  "options": [
+   "About his intention to start driving",
+   "About his intention to give way to you",
+   "About the intention to start driving in reverse."
+  ],
+  "explanation": "Rule 48: the left arm stretched out is the signal for a manoeuvre to the left. The driver of the car standing at the right edge is showing that they are about to pull out to the left, that is, start moving."
+ }
+}

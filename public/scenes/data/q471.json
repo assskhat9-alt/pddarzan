@@ -1,0 +1,28 @@
+{
+ "id": 471,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге жолақтарды оң жақ шетіне ауысуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Мұнда қатар ауыстыруға тыйым салатын белгілер мен жол таңбасы жоқ, ал жолақтардың арасында үзік сызық салынған. ЖЖҚ 51-тармағы: қатар ауыстыру кезінде жүргізуші бағытын өзгертпей бірге жүріп келе жатқан көлік құралдарына жол береді. Сондықтан оң жақ жолақпен келе жатқандарға жол беріп, оңға қатар ауыстыруға болады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам перестроиться на правую полосу движения?",
+  "options": [
+   "Разраешается",
+   "Запрещается."
+  ],
+  "explanation": "Знаков и разметки, запрещающих перестроение, здесь нет, а между полосами нанесена прерывистая линия. Пункт 51 ПДД РК: при перестроении водитель уступает дорогу транспортным средствам, движущимся попутно без изменения направления. Поэтому перестроиться вправо можно, уступив тем, кто едет по правой полосе."
+ },
+ "en": {
+  "question": "Are you allowed to change lanes to the right lane?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "There are no signs or markings banning a lane change here, and the lanes are divided by a broken line. Rule 51: a driver changing lanes gives way to vehicles moving in the same direction without changing course. So you may move right, giving way to those in the right lane."
+ }
+}

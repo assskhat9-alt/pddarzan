@@ -1,0 +1,31 @@
+{
+ "id": 494,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сіз қай жерде тоқтауыңыз керек?",
+  "options": [
+   "Тоқтаусыз жүруге тыйым салынады жол белгісінің алдында",
+   "Қозғалыс бағыты бойынша бірінші \"ТОҚТА\" таңба-жазу алдында",
+   "Тоқтау сызығының алдында."
+  ],
+  "explanation": "2.5 «Тоқтамай жүруге тыйым салынады» белгісі стоп-сызықтың, ал ол болмаса — қиылысатын жүру бөлігінің жиегінің алдында тоқтауды талап етеді. Жабындағы «СТОП» жазуы тек белгіні қайталайды, сондықтан стоп-сызықтың алдында тоқтау керек."
+ },
+ "ru": {
+  "question": "В каком месте Вы должны остановиться?",
+  "options": [
+   "Перед дорожным знаком «Движение без остановки запрещено»",
+   "Перед первой, по ходу движения, разметки - надпись «СТОП»",
+   "Перед стоп-линией."
+  ],
+  "explanation": "Знак 2.5 «Движение без остановки запрещено» требует остановиться перед стоп-линией, а если её нет — перед краем пересекаемой проезжей части. Надпись «СТОП» на покрытии лишь дублирует знак, поэтому останавливаться нужно перед стоп-линией."
+ },
+ "en": {
+  "question": "Where should you stop?",
+  "options": [
+   "In front of the road sign \"Stop\"",
+   "In front of the first marking - the inscription \"STOP\", in the direction of traffic",
+   "In front of the stop line."
+  ],
+  "explanation": "Sign 2.5 “No passing without stopping” requires stopping at the stop line or, if there is none, at the edge of the crossing road. The word “STOP” on the road surface only repeats the sign, so you stop at the stop line."
+ }
+}

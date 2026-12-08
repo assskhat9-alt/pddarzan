@@ -1,0 +1,34 @@
+{
+ "id": 459,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Оңға бұрылған кезде, Сіз:",
+  "options": [
+   "Тек жаяу жүргіншіге жол беріңіз",
+   "Тек велосипедшіге жол беріңіз",
+   "Жаяу жүргіншіге және велосипедшіге жол беріңіз",
+   "Ешкімге."
+  ],
+  "explanation": "ЖЖҚ 91-тармағы: оңға бұрылғанда жүргізуші өзі бұрылатын жүру бөлігін кесіп өтіп жатқан жаяу жүргіншілерге және оны велосипед жолымен кесіп өтіп жатқан велосипедшілерге жол береді. Жаяу жүргінші Сіздің жолыңыздағы жолды кесіп өтіп жатыр, ал велосипедші шетте жүріп келеді және траекторияңызды кеспейді. Сондықтан тек жаяу жүргіншіге жол беру керек."
+ },
+ "ru": {
+  "question": "При повороте направо Вы:",
+  "options": [
+   "Уступите дорогу только пешеходу",
+   "Уступите дорогу только велосипедисту",
+   "Уступите дорогу пешеходу и велосипедисту",
+   "Никому."
+  ],
+  "explanation": "Пункт 91 ПДД РК: при повороте направо водитель уступает дорогу пешеходам, переходящим проезжую часть, на которую он поворачивает, и велосипедистам, пересекающим её по велосипедной дорожке. Пешеход переходит дорогу на Вашем пути, а велосипедист движется в стороне и Вашу траекторию не пересекает. Поэтому уступить нужно только пешеходу."
+ },
+ "en": {
+  "question": "When turning right, you:",
+  "options": [
+   "Give way to the pedestrian only",
+   "Give way to the bicycle driver only",
+   "Give way to pedestrian and bicycle driver",
+   "To anyone."
+  ],
+  "explanation": "Rule 91: when turning right, the driver gives way to pedestrians crossing the road being turned into and to cyclists crossing it on a cycle track. The pedestrian is crossing in your path, while the cyclist is off to the side and does not cross your path. So you give way only to the pedestrian."
+ }
+}

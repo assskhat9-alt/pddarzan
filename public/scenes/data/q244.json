@@ -1,0 +1,28 @@
+{
+ "id": 244,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жол учаскесінде қанша жол бөлігі бар?",
+  "options": [
+   "Бір",
+   "Екі."
+  ],
+  "explanation": "Жүру бөлігі — рельссіз көлік құралдарының жүруіне арналған жол элементі. Екі жүру бөлігі тек оларды бөлу жолағы бөліп тұрған жерде болады. Мұнда бөлу жолағы жоқ, ал осьтік жол таңбасы ағындарды ғана бөледі, сондықтан жүру бөлігі біреу."
+ },
+ "ru": {
+  "question": "Сколько проезжих частей на данном участке дороги?",
+  "options": [
+   "Одна",
+   "Две."
+  ],
+  "explanation": "Проезжая часть — элемент дороги, предназначенный для движения безрельсовых транспортных средств. Две проезжие части есть только там, где их разделяет разделительная полоса. Здесь разделительной полосы нет, а осевая линия разметки лишь разделяет потоки, поэтому проезжая часть одна."
+ },
+ "en": {
+  "question": "How many carriageways has this road section?",
+  "options": [
+   "One",
+   "Two."
+  ],
+  "explanation": "A carriageway is the part of the road intended for trackless vehicles. There are two carriageways only where a dividing strip separates them. There is no dividing strip here, and the centre line merely separates the flows, so there is one carriageway."
+ }
+}

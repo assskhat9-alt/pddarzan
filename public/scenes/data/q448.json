@@ -1,0 +1,37 @@
+{
+ "id": 448,
+ "correctIndex": 4,
+ "kk": {
+  "question": "Сізге тура бағыттағы қозғалысты жалғастыруға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тек А трамвайына жол беріп қана рұқсат етіледі",
+   "Тек В трамвайына жол беріп қана рұқсат етіледі",
+   "Екі трамвайға да жол беріп қана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Реттеуші Сізге кеудесімен немесе арқасымен тұр, ал бұл жақтардан барлық көлік құралдарының жүруіне тыйым салынған (ЖЖҚ 33-тармағы). Сондықтан тура жүруге болмайды және мұнда трамвайларға жол беру туралы мәселе туындамайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам продолжить движение в прямом направлении?",
+  "options": [
+   "Разрешается",
+   "Разрешается, только уступив дорогу трамваю «А»",
+   "Разрешается, только уступив дорогу трамваю «В»",
+   "Разрешается, только уступив дорогу обоим трамваям",
+   "Запрещается."
+  ],
+  "explanation": "Регулировщик стоит к Вам грудью или спиной, а с этих сторон движение всех транспортных средств запрещено (п. 33 ПДД РК). Поэтому ехать прямо нельзя, и вопрос об уступке трамваям здесь не возникает."
+ },
+ "en": {
+  "question": "Are you allowed to continue driving in the forward direction?",
+  "options": [
+   "Allowed",
+   "Allowed only after giving way to the tram - A",
+   "Allowed only after giving way to the tram - B",
+   "Allowed only after giving way to both trams",
+   "Prohibited."
+  ],
+  "explanation": "The traffic controller is facing you with chest or back, and from these sides all vehicles are prohibited from moving (Rule 33). So you may not go straight, and the question of giving way to trams does not arise."
+ }
+}

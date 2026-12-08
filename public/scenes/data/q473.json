@@ -1,0 +1,31 @@
+{
+ "id": 473,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Келесі \tкөлік \tқұралдарының \tқайсысысының \tжүргізушісі \tбірмезгілде \tбұрылысты орындау кезінде жол беруі керек?",
+  "options": [
+   "Қызыл автомобиль жүргізушісі",
+   "Ақ автомобиль жүргізушісі",
+   "Жүру бөлігінің енін есепке ала отырып жүргізушілердің өздерімен шешім қабылданады."
+  ],
+  "explanation": "Қызыл автомобиль жүру бөлігінің оң жиегінен кері бұрыла бастайды. ЖЖҚ 55-тармағы: шеткі сол жақ қалыптан маневр жасауға ен жеткіліксіз болып, оң жиектен (оң жақ жол жиегінен) кері бұрылғанда жүргізуші бірге жүретін және қарсы келе жатқан көлік құралдарына жол береді. Сондықтан жолды қызыл автомобильдің жүргізушісі береді."
+ },
+ "ru": {
+  "question": "Водитель \tкаких \tиз \tуказанных \tтранспортных \tсредств \tдолжен \tуступить \tпри одновременном развороте?",
+  "options": [
+   "Водитель красного автомобиля",
+   "Водитель белого автомобиля",
+   "С учетом ширины проезжей части принимается решение самими водителями."
+  ],
+  "explanation": "Красный автомобиль начинает разворот от правого края проезжей части. Пункт 55 ПДД РК: при развороте от правого края (с правой обочины), когда ширины для манёвра из крайнего левого положения недостаточно, водитель уступает дорогу попутным и встречным транспортным средствам. Поэтому уступает водитель красного автомобиля."
+ },
+ "en": {
+  "question": "The driver of which of the following vehicles should give way while turning simultaneously?",
+  "options": [
+   "Red car driver",
+   "White car driver",
+   "Given the width of the carriageway, a decision is made by the drivers themselves."
+  ],
+  "explanation": "The red car starts its U-turn from the right edge of the road. Rule 55: when turning back from the right edge (the right shoulder) because the road is too narrow to turn from the extreme left position, the driver gives way to both following and oncoming vehicles. So the red car’s driver gives way."
+ }
+}

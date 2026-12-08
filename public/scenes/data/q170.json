@@ -1,0 +1,28 @@
+{
+ "id": 170,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге жолаушыларды отырғызу үшін көпірде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Көпірде Сіздің бағытыңызда үш жолақ болса да, жүру бөлігінің жиегінде 1.4 сары тұтас сызығы салынған. Ол тоқтауға тыйым салынған жерлерді белгілейді (ЖЖҚ 2-қосымшасы), сондықтан мұнда тоқтауға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам остановка на мосту для посадки пассажира?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Хотя на мосту три полосы в Вашем направлении, у края проезжей части нанесена жёлтая сплошная линия 1.4. Она обозначает места, где остановка запрещена (приложение 2 к ПДД РК), поэтому останавливаться здесь нельзя."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to stop at the bridge for a passenger pick up?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Although the bridge has three lanes in your direction, a yellow solid line 1.4 runs along the edge. It marks places where stopping is prohibited (Appendix 2 to the Rules), so you may not stop here."
+ }
+}

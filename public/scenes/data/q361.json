@@ -1,0 +1,31 @@
+{
+ "id": 361,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Көрсетілген қандай траектория бойынша Сіз кедергіні айналып өтесіз?",
+  "options": [
+   "Тек А траекториясы бойынша",
+   "Тек В траекториясы бойынша",
+   "Көрсетілген екі траекториялар бойынша."
+  ],
+  "explanation": "4.2.3 «Кедергіні оң немесе сол жақтан айналып өту» белгісі кедергіні кез келген жағынан айналып өтуге рұқсат береді. Сондықтан «А» траекториясымен де, «В» траекториясымен де жүруге болады."
+ },
+ "ru": {
+  "question": "По какой установленной траектории Вы объедете препятствие?",
+  "options": [
+   "Только по траектории «А»",
+   "Только по траектории «В»",
+   "По обеим указанным траекториям."
+  ],
+  "explanation": "Знак 4.2.3 «Объезд препятствия справа или слева» разрешает объезжать препятствие с любой стороны. Поэтому можно ехать как по траектории «А», так и по траектории «В»."
+ },
+ "en": {
+  "question": "Along which of the established routes you will get around an obstacle?",
+  "options": [
+   "Only along the route - A",
+   "Only along the route - B",
+   "Along both specified routes."
+  ],
+  "explanation": "Sign 4.2.3 “Pass on either side” allows going around the obstacle on either side. So you may follow either trajectory “A” or trajectory “B”."
+ }
+}

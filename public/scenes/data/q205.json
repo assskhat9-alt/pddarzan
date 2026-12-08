@@ -1,0 +1,31 @@
+{
+ "id": 205,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, солға бұрылған кезде, Сіз:",
+  "options": [
+   "Қиылысты бірінші болып өтесіз",
+   "Қызыл жеңіл автомобильдің өтуіне дейін, ақ жеңіл автомобильмен бірге жол қиылысың бір уақытта өтесіз",
+   "Қиылысты соңғы болып өтесіз."
+  ],
+  "explanation": "Бұл — маңызы бірдей жолдардың қиылысы. Солға бұрылғанда Сіз қарсы келе жатқан ақ автомобильге (ЖЖҚ 104-тармағы) және оң жақтан жақындап келе жатқан қызыл автомобильге (103-тармақ) жол бересіз. Ақ автомобиль бірінші өтеді, себебі қызыл үшін ол оң жақтағы кедергі. Одан кейін қызыл автомобиль жүреді, ал Сіз соңғы болып өтесіз."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте налево, Вы:",
+  "options": [
+   "Проедете перекрёсток первым",
+   "Проедете перекрёсток одновременно с белым легковым автомобилем, до проезда красного легкового автомобиля",
+   "Проедете перекрёсток последним."
+  ],
+  "explanation": "Это перекрёсток равнозначных дорог. Поворачивая налево, Вы уступаете встречному белому автомобилю (п. 104 ПДД РК) и красному, который приближается справа (п. 103). Белый автомобиль проезжает первым, потому что для красного он — помеха справа. Затем едет красный автомобиль, а Вы проезжаете последним."
+ },
+ "en": {
+  "question": "In this situation, when turning left, you:",
+  "options": [
+   "Will be the first to cross the intersection",
+   "Will pass the intersection simultaneously with the white motor-car, prior to the passage of the red motor-car.",
+   "Will be the last to cross the intersection."
+  ],
+  "explanation": "This is an intersection of equal roads. Turning left, you give way to the oncoming white car (Rule 104) and to the red car approaching from the right (Rule 103). The white car goes first because it is on the red car’s right. Then the red car goes, and you go last."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 19,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда Сізге қозғалыс қандай бағытта рұқсат етілген?",
+  "options": [
+   "Тек тура, солға немесе кері бағытта",
+   "Тек тура",
+   "Тек тура немесе солға."
+  ],
+  "explanation": "5.8.1 «Жолақтар бойынша жүру бағыттары» белгісі әр жолақта рұқсат етілген бағыттарды көрсетеді, ал маневрлер тек тиісті жолақтардан жасалады (ЖЖҚ 52-тармағы). Сіз келе жатқан жолақ үшін белгіде тек тура жүру көрсетілген."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешено движение?",
+  "options": [
+   "Только прямо, налево или в обратном направлении",
+   "Только прямо",
+   "Только прямо или налево."
+  ],
+  "explanation": "Знак 5.8.1 «Направления движения по полосам» показывает разрешённые направления на каждой полосе, и манёвры выполняются только с соответствующих полос (п. 52 ПДД РК). Для полосы, которую Вы занимаете, на знаке указано только движение прямо."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to move?",
+  "options": [
+   "Only in the forward direction, to the left or in the opposite direction",
+   "Only in the forward direction",
+   "Only in the forward direction or to the left."
+  ],
+  "explanation": "Sign 5.8.1 “Lane directions” shows the permitted directions for each lane, and manoeuvres are made only from the matching lanes (Rule 52). For the lane you are in, the sign allows only straight ahead."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 314,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге көрсетілген жол бөлігінде жеңіл автомобильді басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Алда өрлеудің шыңы бар, оның арғы жағындағы қарсы жолақ көрінбейді. ЖЖҚ 81-тармағының 6-тармақшасы өрлеудің соңында және көріну шектеулі басқа жол учаскелерінде қарсы жолаққа шығып басып озуға тыйым салады. Сондықтан мұнда жеңіл автомобильді басып озуға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам совершить обгон легкового автомобиля на указанном участке дороги?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Впереди вершина подъёма, за которой не видно встречной полосы. Пункт 81, пп. 6 ПДД РК запрещает обгон с выездом на полосу встречного движения в конце подъёма и на других участках дорог с ограниченной видимостью. Поэтому обгонять легковой автомобиль здесь нельзя."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake a motor-car at the indicated road section?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Ahead is the crest of a hill with the oncoming lane hidden beyond it. Rule 81(6) bans overtaking into the oncoming lane at the end of a climb and on other sections with limited visibility. So you may not overtake the car here."
+ }
+}

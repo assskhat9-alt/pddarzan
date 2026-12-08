@@ -1,0 +1,31 @@
+{
+ "id": 554,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Осы белгіден өткеннен кейін не істейсіз?",
+  "options": [
+   "Тоннельге кіру кезінде жылдамдықты азайтып, назарыңызды арттыра отыра, қозғалысты жалғастырыңыз",
+   "Алдыңғы \tкеле \tжатқан \tкөлік \tқұралының \tқашықтығын \tазайту \tарқылы жылдамдықты азайтыңыз",
+   "Жылдамдықты азайтыңыз және тоннельге кірер алдында дыбыстық сигнал беріңіз."
+  ],
+  "explanation": "1.29 «Туннель» белгісі жасанды жарығы жоқ немесе кіреберіс порталы нашар көрінетін туннель туралы ескертеді. Жылдамдықты азайтып, назарды күшейтіп, шамдарды қосу керек (ЖЖҚ 128-тармағы). Арақашықтықты қысқарту немесе дыбыстық сигнал беру қажет емес."
+ },
+ "ru": {
+  "question": "Как Вы поступите после проезда данного знака?",
+  "options": [
+   "Снизите скорость и, повысив внимание при въезде в тоннель, продолжите движение",
+   "Снизите скорость, уменьшив дистанцию до впереди идущего транспортного средства",
+   "Снизите скорость и перед въездом в тоннель подадите звуковой сигнал."
+  ],
+  "explanation": "Знак 1.29 «Тоннель» предупреждает о тоннеле без искусственного освещения или с ограниченной видимостью въездного портала. Нужно снизить скорость, повысить внимание и включить фары (п. 128 ПДД РК). Сокращать дистанцию или подавать звуковой сигнал не нужно."
+ },
+ "en": {
+  "question": "What will you do after passing this sign?",
+  "options": [
+   "Reduce the speed and increase the attention at the entrance to the tunnel and continue driving",
+   "Reduce the speed, while reducing the distance to the vehicle in front",
+   "Reduce the speed and beep before entering the tunnel."
+  ],
+  "explanation": "Sign 1.29 “Tunnel” warns of a tunnel with no artificial lighting or with a poorly visible entrance. Slow down, pay extra attention and switch on your headlights (Rule 128). There is no need to close up or sound the horn."
+ }
+}

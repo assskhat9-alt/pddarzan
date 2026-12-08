@@ -1,0 +1,31 @@
+{
+ "id": 240,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда темiр жол өткелiнде, Сіз:",
+  "options": [
+   "Бағдаршамның ақ-айлы жыпылықтайтын сигналын өшіргеннен кейін темір жол өткелінен өту",
+   "Жақындап келе жатқан поездың (Локомотив пен дрезинаның) жоқтығына көз жеткізіп, темір жол өткелінен өту)",
+   "Теміржол өтпесі арқылы қозғалуға тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 31-тармағы: теміржол өткеліндегі дөңгелек ақ-ай түсті жыпылықтайтын сигнал көлік құралдарына өткелден өтуге рұқсат береді. Алайда өткелге жақындағанда жүргізуші кез келген жағдайда жақындап келе жатқан поездың, локомотивтің немесе дрезинаның жоқ екеніне көз жеткізеді (114-тармақ)."
+ },
+ "ru": {
+  "question": "В данной ситуации на железнодорожном переезде Вы должны:",
+  "options": [
+   "Проехать \tжелезнодорожный \tпереезд \tпосле \tвыключения \tбело-лунного мигающего сигнала светофора",
+   "Проехать \tжелезнодорожный \tпереезд, \tубедившись \tв \tотсутствии приближающегося поезда (локомотива и дрезины)",
+   "Движение через железнодорожный переезд запрещено."
+  ],
+  "explanation": "Пункт 31 ПДД РК: круглый бело-лунный мигающий сигнал на железнодорожном переезде разрешает движение транспортных средств через переезд. Однако при подъезде к переезду водитель в любом случае убеждается в отсутствии приближающегося поезда, локомотива или дрезины (п. 114)."
+ },
+ "en": {
+  "question": "In this situation at the railway crossing, you should:",
+  "options": [
+   "Pass the railway crossing after turning off the lunar colored light",
+   "Cross the railway crossing, making sure that there is no train approaching (railway engine and railcar)",
+   "Traffic through the railway crossing is prohibited."
+  ],
+  "explanation": "Rule 31: a round flashing white-lunar signal at a level crossing permits vehicles to cross. However, when approaching a crossing the driver always makes sure that no train, locomotive or trolley is approaching (Rule 114)."
+ }
+}

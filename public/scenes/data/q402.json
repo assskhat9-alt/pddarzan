@@ -1,0 +1,28 @@
+{
+ "id": 402,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге көрсетілген жерде жеңіл автомобильді басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Көрсетілген басып озу траекториясы үстінде реверсивті бағдаршамның Х үлгісіндегі қызыл сигналы жанып тұрған жолақ арқылы өтеді. Бұл сигнал жолақпен жүруге тыйым салады (ЖЖҚ 29-тармағы), сондықтан бұлай басып озуға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить обгон легкового автомобиля по указанной траектории?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Показанная траектория обгона проходит через полосу, над которой горит красный Х-образный сигнал реверсивного светофора. Этот сигнал запрещает движение по полосе (п. 29 ПДД РК), поэтому обгонять так нельзя."
+ },
+ "en": {
+  "question": "Are you allowed to overtake the motor-car along the specified route?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "The overtaking path shown goes through a lane under a red X of the reversible traffic light. This signal forbids travel in that lane (Rule 29), so you may not overtake this way."
+ }
+}

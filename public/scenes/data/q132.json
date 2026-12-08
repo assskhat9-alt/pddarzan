@@ -1,0 +1,34 @@
+{
+ "id": 132,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда Сізге қандай бағытта қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Сіздің жолағыңыздың үстіндегі 5.8.2 «Жолақ бойынша жүру бағыттары» белгісі одан тек тура жүруге рұқсат береді. ЖЖҚ 52-тармағы: мұндай белгілер болғанда маневрлер тиісті жолақтармен жасалады. Оңға бұрылуға тек оған рұқсат етілген жолақтан болар еді."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Знак 5.8.2 «Направления движения по полосе» над Вашей полосой разрешает с неё только движение прямо. Пункт 52 ПДД РК: при наличии таких знаков манёвры выполняются по соответствующим полосам. Повернуть направо можно было бы только из полосы, для которой это разрешено."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "Sign 5.8.2 “Lane direction” over your lane permits only straight ahead from it. Rule 52: where such signs are installed, manoeuvres are made from the matching lanes. A right turn would be possible only from a lane where it is permitted."
+ }
+}

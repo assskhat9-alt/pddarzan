@@ -1,0 +1,28 @@
+{
+ "id": 275,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге автобусты жол жиегі бойынша оң жағынан басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 68-тармағы көлік құралдарының жол жиектерімен жүруіне тыйым салады. Сонымен қатар рельссіз көлік құралын сол жақтан басып озуға, ал оң жақтан тек оның жүргізушісі солға бұрылу сигналын беріп, маневрге кіріскен кезде ғана болады (78-тармақ). Сондықтан автобусты жол жиегімен басып озуға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам обогнать автобус справа по обочине?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 68 ПДД РК запрещает движение транспортных средств по обочинам. Кроме того, обгонять безрельсовое транспортное средство разрешено слева, а справа — только если его водитель подал сигнал поворота налево и приступил к манёвру (п. 78). Поэтому обгонять автобус по обочине нельзя."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake the bus from the right side at road shoulder?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 68 bans driving on the shoulder. Besides, a trackless vehicle is overtaken on the left, and on the right only if its driver has signalled a left turn and begun the manoeuvre (Rule 78). So you may not overtake the bus on the shoulder."
+ }
+}

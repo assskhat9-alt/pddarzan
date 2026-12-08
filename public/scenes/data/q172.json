@@ -1,0 +1,31 @@
+{
+ "id": 172,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қай бағытта жүруді жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура және солға",
+   "Тек тура, солға және кері бағытта."
+  ],
+  "explanation": "1.18 жол таңбасы жол қиылысында жолақтар бойынша рұқсат етілген жүру бағыттарын көрсетеді (ЖЖҚ 2-қосымшасы). Сіздің жолағыңыздағы бағыттауыш тек тура жүруді көрсетеді, сондықтан одан тек тура жүруге болады."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо и налево",
+   "Только прямо, налево и в обратном направлении."
+  ],
+  "explanation": "Разметка 1.18 указывает разрешённые на перекрёстке направления движения по полосам (приложение 2 к ПДД РК). Стрелка на Вашей полосе показывает только движение прямо, поэтому из неё можно ехать только прямо."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction and to the left",
+   "Only in the forward direction, to the left and in the opposite direction."
+  ],
+  "explanation": "Marking 1.18 shows the directions permitted from each lane at the intersection (Appendix 2 to the Rules). The arrow in your lane shows straight ahead only, so from it you may only go straight."
+ }
+}

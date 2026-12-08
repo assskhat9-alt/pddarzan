@@ -1,0 +1,34 @@
+{
+ "id": 383,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Тура бағытта жүргенде, Сіз жол бересіз:",
+  "options": [
+   "Тек сары жеңіл автокөлікке",
+   "Тек ақ жеңіл автокөлікке",
+   "Екі көлік құралдарына",
+   "Ешкімге."
+  ],
+  "explanation": "Басымдық белгілері жоқ, бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді — бұл ақ автомобиль. Сары автомобиль сол жақтан жақындап келеді, ал ол үшін Сіз оң жақтағы кедергісіз, сондықтан ол Сізге жол береді."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении Вы уступите:",
+  "options": [
+   "Только жёлтому легковому автомобилю",
+   "Только белому легковому автомобилю",
+   "Обоим транспортным средствам",
+   "Никому."
+  ],
+  "explanation": "Знаков приоритета нет, это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: водитель уступает дорогу транспортным средствам, приближающимся справа, — это белый автомобиль. Жёлтый автомобиль приближается слева, и для него Вы — помеха справа, поэтому он уступает Вам."
+ },
+ "en": {
+  "question": "When driving in the forward direction, you give way:",
+  "options": [
+   "Only to the yellow motor-car",
+   "Only to the white motor-car",
+   "To both vehicles",
+   "To anyone."
+  ],
+  "explanation": "There are no priority signs, so this is an intersection of equal roads. Rule 103: the driver gives way to vehicles approaching from the right — the white car. The yellow car approaches from the left and you are on its right, so it gives way to you."
+ }
+}

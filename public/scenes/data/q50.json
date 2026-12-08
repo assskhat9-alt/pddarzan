@@ -1,0 +1,34 @@
+{
+ "id": 50,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз тура жүрген бағытта жол бересіз:",
+  "options": [
+   "Жеңіл автокөлікке",
+   "Жүк автомобиліне",
+   "Екі көлік құралдарына",
+   "Ешкімге."
+  ],
+  "explanation": "Басымдық белгілері жоқ және екі жолдың да жабыны бар, сондықтан бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: маңызы бірдей жолдардың қиылысында жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді. Жеңіл автомобиль оң жақтан, ал жүк көлігі сол жақтан келеді, сондықтан тек жеңіл автомобильге жол беру керек."
+ },
+ "ru": {
+  "question": "В данной ситуации при движении в прямом направлении Вы уступите дорогу:",
+  "options": [
+   "Легковому автомобилю",
+   "Грузовому автомобилю",
+   "Обоим транспортным средствам",
+   "Никому."
+  ],
+  "explanation": "Знаков приоритета нет, и обе дороги с покрытием, поэтому это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: на перекрёстке равнозначных дорог водитель уступает дорогу транспортным средствам, приближающимся справа. Легковой автомобиль приближается справа, а грузовик — слева, поэтому уступить нужно только легковому автомобилю."
+ },
+ "en": {
+  "question": "In this situation, when moving in the forward direction, you give way:",
+  "options": [
+   "To the motor-car",
+   "To the heavy goods vehicle",
+   "To both vehicles",
+   "To anyone."
+  ],
+  "explanation": "There are no priority signs and both roads are paved, so this is an intersection of equal roads. Rule 103: at such an intersection the driver gives way to vehicles approaching from the right. The car approaches from the right and the truck from the left, so you give way only to the car."
+ }
+}

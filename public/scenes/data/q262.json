@@ -1,0 +1,31 @@
+{
+ "id": 262,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Елді мекенде тоқтауға мәжбүр болған кезде, Сіз көлік құралынан \tқандай қашықтықта авариялық тоқтату белгісін орнатуыңыз қажет?",
+  "options": [
+   "кемінде 10 метр",
+   "кемінде 15 метр",
+   "кемінде 30 метр."
+  ],
+  "explanation": "ЖЖҚ 45-тармағы: апаттық тоқтау белгісі елді мекендерде көлік құралынан кемінде 15 м, ал елді мекендерден тыс жерде кемінде 30 м қашықтықта орнатылады. Елді мекеннен тыс жерде жылдамдық жоғары, сондықтан қашықтық та үлкен — кемінде 30 м."
+ },
+ "ru": {
+  "question": "При \tвынужденной \tостановке \tвне \tнаселенного \tпункта \tна \tкаком \tрасстоянии \tот транспортного средства Вы обязаны установить знак аварийной остановки?",
+  "options": [
+   "не менее 10 метров",
+   "не менее 15 метров",
+   "не менее 30 метров."
+  ],
+  "explanation": "Пункт 45 ПДД РК: знак аварийной остановки устанавливается не менее чем в 15 м от транспортного средства в населённых пунктах и не менее чем в 30 м вне населённых пунктов. Вне населённого пункта скорость выше, поэтому и расстояние больше — не менее 30 м."
+ },
+ "en": {
+  "question": "During forced stopping outside the populated area, at what distance from the vehicle you are required to install the warning triangle?",
+  "options": [
+   "not less than 10 meters",
+   "not less than 15 meters",
+   "not less than 30 meters."
+  ],
+  "explanation": "Rule 45: the warning triangle is placed at least 15 m from the vehicle in built-up areas and at least 30 m outside them. Speeds are higher outside built-up areas, so the distance is greater — at least 30 m."
+ }
+}

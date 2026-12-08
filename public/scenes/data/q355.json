@@ -1,0 +1,28 @@
+{
+ "id": 355,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіз белгіленген велосипедшілер жолы бойынша жүріп бара жатқан велосипед тебушілерге жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Белгі велосипед жолымен қиылысу туралы ескертеді. ЖЖҚ 172-тармағы: жол қиылысынан тыс велосипед жолының жолмен реттелмейтін қиылысында велосипед жүргізушілері осы жолмен жүріп келе жатқан көлік құралдарына жол береді. Сондықтан тура жүргенде Сіз оларды өткізуге міндетті емессіз, бірақ абай болуыңыз керек."
+ },
+ "ru": {
+  "question": "При \tдвижении \tв \tпрямом \tнаправлении \tдолжны \tли \tВы \tуступить \tдорогу велосипедистам, двигающимся по обозначенной велосипедной дорожке?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Знак предупреждает о пересечении с велосипедной дорожкой. Пункт 172 ПДД РК: на нерегулируемом пересечении велосипедной дорожки с дорогой вне перекрёстка водители велосипедов уступают дорогу транспортным средствам, движущимся по этой дороге. Поэтому, двигаясь прямо, Вы не обязаны их пропускать, но должны быть внимательны."
+ },
+ "en": {
+  "question": "When driving in the forward direction, should you give way to cyclists moving along the indicated cycle lane?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "The sign warns of a crossing with a cycle track. Rule 172: at an unregulated crossing of a cycle track and a road outside an intersection, cyclists give way to vehicles on the road. So going straight you are not obliged to let them through, but you must stay alert."
+ }
+}

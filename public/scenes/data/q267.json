@@ -1,0 +1,28 @@
+{
+ "id": 267,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге тура бағытта орташа жолақпен жылжуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Үш жолағы бар екі жақты қозғалысты жолда ортаңғы жолақты басып озу, айналып өту, солға бұрылу және кері бұрылу үшін екі бағыт та пайдаланады, сондықтан онымен үнемі тура жүруге болмайды. Қарсы қозғалысқа арналған шеткі сол жақ жолаққа шығуға тыйым салынған (ЖЖҚ 62-тармағы). Ортаңғы жолақтың мақсаты туралы ереже ЖЖҚ-ның бұрынғы редакциясында тікелей жазылған."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tразрешается \tли \tВам движение \tпо \tсредней \tполосе \tв \tпрямом направлении?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "На дороге с двусторонним движением, имеющей три полосы, средняя полоса используется обоими направлениями для обгона, объезда, поворота налево и разворота, поэтому постоянно ехать по ней прямо нельзя. Выезжать на крайнюю левую полосу, предназначенную для встречного движения, запрещено (п. 62 ПДД РК). Правило о назначении средней полосы прямо записано в прежней редакции ПДД."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to drive in the middle lane in the forward direction?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "On a two-way road with three lanes, the middle lane is shared by both directions for overtaking, going around obstacles, turning left and U-turns, so you may not keep driving straight in it. Entering the extreme left lane, intended for oncoming traffic, is prohibited (Rule 62). The rule on the purpose of the middle lane was stated expressly in the earlier wording of the Rules."
+ }
+}

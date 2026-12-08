@@ -1,0 +1,34 @@
+{
+ "id": 154,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда Сізге қандай бағытта қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек оңға",
+   "Тек солға",
+   "Оңға, солға және кері бағытта",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Сіз үшін бағдаршамның жүруге рұқсат беретін жасыл сигналы жанып тұр (ЖЖҚ 24-тармағы), ал жаяу жүргіншілерге — қызыл. Жол қиылысы Т тәрізді, тура жүретін жол жоқ, сондықтан оңға, солға бұрылуға немесе кері бұрылуға болады: мұнда кері бұрылуға тыйым жоқ."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только направо",
+   "Только налево",
+   "Направо, налево и в обратном направлении",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Для Вас горит зелёный сигнал светофора, который разрешает движение (п. 24 ПДД РК), а для пешеходов — красный. Перекрёсток Т-образный, движения прямо нет, поэтому можно повернуть направо, налево или развернуться: запрета на разворот здесь нет."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only to the right",
+   "Only to the left",
+   "Right, left and back",
+   "Prohibited in all directions."
+  ],
+  "explanation": "You have a green light, which permits movement (Rule 24), while pedestrians have red. The intersection is T-shaped with no road straight ahead, so you may turn right, left or make a U-turn: U-turns are not banned here."
+ }
+}

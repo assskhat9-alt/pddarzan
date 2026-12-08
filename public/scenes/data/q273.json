@@ -1,0 +1,28 @@
+{
+ "id": 273,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, тура бағыттағы қозғалыс кезінде, Сіз:",
+  "options": [
+   "Қиылысты бірінші болып өтесіз",
+   "Осы қиылыста тазалау жұмыстарын орындап жүрген сары түсті жарқылдауық маягі қосылған жүк автомобиліне кедергі келтірмеуіңіз керек."
+  ],
+  "explanation": "ЖЖҚ 43-тармағы: сарғылт немесе сары түсті жылт-жылт етпе шамшырағы қосулы көлік құралдарының жүргізушілері жолда жұмыс жүргізген кезде белгілердің, жол таңбасының және бірқатар қағидалардың талаптарынан ауытқи алады, ал басқа жол жүрісіне қатысушылар олардың өз функцияларын жүзеге асыруына кедергі келтірмейді. Сондықтан қиылыста жұмыс істеп жатқан тазалау машинасына кедергі жасауға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации, при движении в прямом направлении, Вы",
+  "options": [
+   "Проедете перекрёсток первым",
+   "Не \tдолжны \tпрепятствовать \tгрузовому \tавтомобилю \tс \tвключённым проблесковым маячком жёлтого цвета, выполняющему уборочные работы на данном перекрестке."
+  ],
+  "explanation": "Пункт 43 ПДД РК: водители транспортных средств с включённым проблесковым маячком оранжевого или жёлтого цвета при выполнении работ на дороге могут отступать от требований знаков, разметки и ряда правил, а другие участники движения не препятствуют осуществлению ими своих функций. Поэтому нельзя мешать уборочной машине, работающей на перекрёстке."
+ },
+ "en": {
+  "question": "In this situation, when driving in the forward direction, you:",
+  "options": [
+   "Be the first to cross the intersection",
+   "Must \tnot \tinterfere \twith \tthe \ttruck \twith \tthe \tyellow \tflashing \tlight \tturned \ton, performing cleaning work at this intersection."
+  ],
+  "explanation": "Rule 43: drivers of vehicles with an orange or yellow flashing light doing work on the road may deviate from signs, markings and some rules, and other road users must not hinder them in their work. So you must not obstruct the cleaning vehicle working at the intersection."
+ }
+}

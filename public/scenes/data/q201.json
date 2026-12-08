@@ -1,0 +1,31 @@
+{
+ "id": 201,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жеңіл автомобиль жүргізушісінің бір жағына созылған сол қолы Сіздерге не туралы хабарлайды?",
+  "options": [
+   "Оның автобусқа жол беру үшін тоқтайтыны туралы",
+   "Оның солға бұрылуы немесе бұрылысты орындауы туралы",
+   "Оның оңға бұрылуы туралы."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: сол жаққа маневр жасау сигналы — сол жақ бұрылыс көрсеткішінің қосылуы, бүйірге созылған сол қол немесе шынтақтан тік бұрышпен жоғары бүгілген оң қол. Сол жаққа маневр — солға бұрылу немесе кері бұрылу, сондықтан жүргізуші дәл осыны хабарлап тұр."
+ },
+ "ru": {
+  "question": "О чём информирует Вас левая рука водителя легкового автомобиля, вытянутая в сторону?",
+  "options": [
+   "О его намерении остановиться, чтобы уступить дорогу автобусу",
+   "О его намерении повернуть налево или выполнить разворот",
+   "О его намерении повернуть направо."
+  ],
+  "explanation": "Пункт 48 ПДД РК: сигналом манёвра в левую сторону является включённый левый указатель поворота, вытянутая в сторону левая рука либо правая рука, согнутая в локте под прямым углом вверх. Манёвр влево — это поворот налево или разворот, поэтому водитель сообщает именно об этом."
+ },
+ "en": {
+  "question": "What means the outstretched left arm of the motor-car driver?",
+  "options": [
+   "About his intention to stop, to give way to the bus",
+   "About his intention to turn left or make a U-turn",
+   "About his intention to turn right."
+  ],
+  "explanation": "Rule 48: the signal for a manoeuvre to the left is the left indicator, the left arm stretched out or the right arm bent upward at a right angle at the elbow. A manoeuvre to the left is a left turn or a U-turn, so that is what the driver is signalling."
+ }
+}

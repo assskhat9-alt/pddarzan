@@ -1,0 +1,34 @@
+{
+ "id": 342,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген орындардың қайсысында Сізге тоқтатуға болады?",
+  "options": [
+   "Тек қана А рұқсат етіледі",
+   "Тек қана В рұқсат етіледі",
+   "Аталған екі жерде де рұқсат етіледі",
+   "Аталған екі жерде де тыйым салынады."
+  ],
+  "explanation": "3.27 «Тоқтауға тыйым салынған» белгісі ол орнатылған жол жағының жүру бөлігінде әрекет етеді, сондықтан белгі аймағындағы жүру бөлігіндегі «А» орнына тыйым салынған. «В» орны — жүру бөлігінен тыс бөлек қалта (кеңейтілген жер), белгінің әрекеті оған қолданылмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком из указанных мест Вам разрешается остановка?",
+  "options": [
+   "Разрешается только «А»",
+   "Разрешается только «В»",
+   "Разрешается в обоих указанных местах",
+   "Запрещается в обоих указанных местах."
+  ],
+  "explanation": "Знак 3.27 «Остановка запрещена» действует на проезжей части той стороны дороги, где он установлен, поэтому место «А» на проезжей части в зоне знака запрещено. Место «В» — отдельный карман (уширение) за пределами проезжей части, на него действие знака не распространяется."
+ },
+ "en": {
+  "question": "In this situation, at which of these locations are you allowed to stop?",
+  "options": [
+   "Allowed only - A",
+   "Allowed only - B",
+   "Allowed at both specified locations",
+   "Prohibited at both specified locations."
+  ],
+  "explanation": "Sign 3.27 “No stopping” applies to the carriageway on the side of the road where it stands, so place “A” on the carriageway within the sign’s zone is prohibited. Place “B” is a separate lay-by off the carriageway, where the sign does not apply."
+ }
+}

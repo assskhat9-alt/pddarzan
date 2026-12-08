@@ -1,0 +1,34 @@
+{
+ "id": 236,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура және оңға",
+   "Тек тура және солға",
+   "Тек тура, солға және кері бағытта."
+  ],
+  "explanation": "Белгі жалпы ағынға қарсы жүретін маршруттық көлік құралдарына арналған жолақ бөлінген, солға бағытталған бір жақты қозғалысы бар жолға шығуды көрсетеді. Оңға тек маршруттық көлік құралдары жүре алады, сондықтан Сізге тура, солға немесе кері бағытта жүруге рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо и направо",
+   "Только прямо и налево",
+   "Только прямо, налево и в обратном направлении."
+  ],
+  "explanation": "Знак показывает выезд на дорогу с односторонним движением налево, на которой выделена полоса для маршрутных транспортных средств, движущихся навстречу общему потоку. Направо могут ехать только маршрутные транспортные средства, поэтому Вам разрешено движение прямо, налево или в обратном направлении."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction and to the right",
+   "Only in the forward direction and to the left",
+   "Only in the forward direction, to the left and in the opposite direction."
+  ],
+  "explanation": "The sign shows an exit onto a one-way road running to the left, with a contraflow lane for route vehicles. Only route vehicles may go right, so you may go straight, left or turn back."
+ }
+}

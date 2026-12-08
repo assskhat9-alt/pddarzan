@@ -1,0 +1,28 @@
+{
+ "id": 247,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз қарсы келе жатқан жеңіл автомобильге жол беруге міндеттісіз бе?",
+  "options": [
+   "Жоқ",
+   "Иә."
+  ],
+  "explanation": "Құлаған тастар (1.26 белгісі) Сіздің жолағыңызда жатыр, яғни кедергі Сіздің жағыңызда. ЖЖҚ 83-тармағы: қарсы жүру қиындаған және басымдық белгілермен белгіленбеген жағдайда, өз жағында кедергі бар жүргізуші жол береді. Сондықтан қарсы келе жатқан автомобильді өткізу керек."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tобязаны \tли \tВы \tуступить \tдорогу \tвстречному \tлегковому автомобилю?",
+  "options": [
+   "Нет",
+   "Да."
+  ],
+  "explanation": "Упавшие камни (знак 1.26) лежат на Вашей полосе, то есть препятствие на Вашей стороне. Пункт 83 ПДД РК: если встречный разъезд затруднён и приоритет не определён знаками, дорогу уступает водитель, на стороне которого имеется препятствие. Поэтому встречный автомобиль нужно пропустить."
+ },
+ "en": {
+  "question": "In this situation, are you obliged to give way to the oncoming car?",
+  "options": [
+   "No",
+   "Yes."
+  ],
+  "explanation": "Fallen rocks (sign 1.26) lie in your lane, so the obstacle is on your side. Rule 83: when passing oncoming traffic is difficult and priority is not set by signs, the driver with the obstacle on their side gives way. So you must let the oncoming car pass."
+ }
+}

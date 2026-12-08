@@ -1,0 +1,34 @@
+{
+ "id": 463,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Аулаға кіргенде кімге жол бересіз?",
+  "options": [
+   "Тек мопед жүргізушісіне",
+   "Тек жаяу жүргіншілерге",
+   "Мопед жүргізушісіне және жаяу жүргіншілерге",
+   "Ешкімге."
+  ],
+  "explanation": "Аулаға кіру — жолдан іргелес аумаққа шығу. ЖЖҚ 49-тармағы: жолдан шыққан кезде жүргізуші жүру жолын кесіп өтетін көлік құралдары мен жаяу жүргіншілерге жол береді. Сондықтан мопедті де, жаяу жүргіншілерді де өткізу керек."
+ },
+ "ru": {
+  "question": "Кому Вы уступите дорогу при въезде во двор?",
+  "options": [
+   "Только водителю мопеда",
+   "Только пешеходам",
+   "Водителю мопеда и пешеходам",
+   "Никому."
+  ],
+  "explanation": "Въезд во двор — это съезд с дороги на прилегающую территорию. Пункт 49 ПДД РК: при съезде с дороги водитель уступает дорогу транспортным средствам и пешеходам, путь движения которых он пересекает. Поэтому нужно пропустить и мопед, и пешеходов."
+ },
+ "en": {
+  "question": "Who do you give way to when entering the common area?",
+  "options": [
+   "Only a moped driver",
+   "Only to the pedestrians",
+   "Moped driver and pedestrians",
+   "To anyone."
+  ],
+  "explanation": "Driving into a yard means leaving the road for an adjacent area. Rule 49: when leaving the road the driver gives way to vehicles and pedestrians whose path is crossed. So you must let both the moped and the pedestrians pass."
+ }
+}

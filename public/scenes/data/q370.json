@@ -1,0 +1,31 @@
+{
+ "id": 370,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сары жеңіл автомобилінің жүргізушісі белгіленген тұрақтың Ережелерін бұзады ма?",
+  "options": [
+   "Бұзады",
+   "Бұзбайды",
+   "Жаяу жүргіншілердің қозғалысына кедергі келтірмейтіндіктен бұзбайды."
+  ],
+  "explanation": "5.15 белгісінің астындағы 7.6 тақтайшасы автомобильдерді тротуарға шығып қоюды талап етеді. Сары автомобиль тақтайшада бейнеленгендей емес, жүру бөлігінде тұр, сондықтан жаяу жүргіншілерге кедергі келтірмесе де, тұрақ қағидасын бұзып тұр."
+ },
+ "ru": {
+  "question": "Нарушает ли водитель жёлтого легкового автомобиля установленные правила стоянки?",
+  "options": [
+   "Нарушает",
+   "Не нарушает",
+   "Не нарушает, так как не препятствует движению пешеходов."
+  ],
+  "explanation": "Табличка 7.6 под знаком 5.15 предписывает ставить автомобили с заездом на тротуар. Жёлтый автомобиль стоит на проезжей части, а не так, как изображено на табличке, поэтому он нарушает правила стоянки, даже если не мешает пешеходам."
+ },
+ "en": {
+  "question": "Does the yellow motor-car driver violate the established parking rules?",
+  "options": [
+   "Violate",
+   "Does not violate",
+   "Does not violate, as there is no hampering of the pedestrians movement."
+  ],
+  "explanation": "Plate 7.6 under sign 5.15 requires cars to be parked partly on the sidewalk. The yellow car is on the carriageway instead of as the plate shows, so it is breaking the parking rules even though it does not obstruct pedestrians."
+ }
+}

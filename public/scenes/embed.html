@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D сұрақ</title>
+<meta name="robots" content="noindex">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #cfe0ee; }
+  #stage { position: absolute; inset: 0; }
+  .wm { position: absolute; left: 12px; bottom: 10px; font: 800 13px Montserrat, Inter, sans-serif; color: rgba(255,255,255,.55); letter-spacing: .04em; pointer-events: none; text-shadow: 0 1px 2px rgba(0,0,0,.3); z-index: 2; }
+  .badge { position: absolute; left: 12px; top: 10px; background: rgba(27,23,54,.6); color: #fff; font: 600 12px Inter, sans-serif; padding: 4px 9px; border-radius: 999px; pointer-events: none; z-index: 2; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="stage"><div class="wm">PDD ARZAN</div><div class="badge">3D</div></div>
+<script type="module">
+  // Embedded player for the main platform: the parent page sends {pdd:'answer'} / {pdd:'restart'}.
+  const qid = (new URLSearchParams(location.search).get('q') || '').replace(/\D/g, '');
+  let player = null, wantAnswer = false;
+  addEventListener('message', (e) => {
+    if (e.source !== parent || !e.data || typeof e.data.pdd !== 'string') return;
+    if (e.data.pdd === 'answer') { if (player) player.playAnswer(); else wantAnswer = true; }
+    if (e.data.pdd === 'restart') { wantAnswer = false; if (player) player.restart(); }
+  });
+  const { mountScene } = await import('./kit.js');
+  const { build } = await import(`./q${qid}.js`);
+  player = mountScene(document.getElementById('stage'), build);
+  if (wantAnswer) player.playAnswer();
+  parent.postMessage({ pdd: 'ready', q: +qid }, location.origin);
+</script>
+</body>
+</html>

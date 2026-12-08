@@ -1,0 +1,37 @@
+{
+ "id": 287,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген көлік құралдарының жүргізушісінің қайсысы елді мекеннен тыс жерде аялдау Ережесін бұзбады?",
+  "options": [
+   "Тек А",
+   "Тек В",
+   "Тек C",
+   "Барлығы бұзды",
+   "Ешкім бұзбады."
+  ],
+  "explanation": "ЖЖҚ 84-тармағы: тоқтауға жолдың оң жағында жол жиегінде, ал ол болмаса — жүру бөлігінің шетінде жол беріледі; елді мекендерден тыс жерде сол жақта тоқтауға болмайды. «А» автомобилі оң жақта жол жиегінде тұр — дұрыс. «В» жол жиегі болса да жүру бөлігінде, ал «С» сол жақта тоқтаған."
+ },
+ "ru": {
+  "question": "В данной ситуации водитель какого из указанных транспортных средств не нарушил правила остановки вне населённого пункта?",
+  "options": [
+   "Только «А»",
+   "Только «В»",
+   "Только «С»",
+   "Все нарушили",
+   "Никто не нарушил."
+  ],
+  "explanation": "Пункт 84 ПДД РК: остановка допускается на правой стороне дороги на обочине, а при её отсутствии — на проезжей части у края; на левой стороне вне населённых пунктов останавливаться нельзя. Автомобиль «А» стоит на обочине справа — правильно. «В» остановился на проезжей части, хотя есть обочина, а «С» — на левой стороне."
+ },
+ "en": {
+  "question": "In this situation, the driver of which vehicle did not violate the stop rules outside the populated areas?",
+  "options": [
+   "Only - A",
+   "Only - B",
+   "Only - C",
+   "Everyone violated",
+   "Nobody violated."
+  ],
+  "explanation": "Rule 84: stopping is allowed on the right side of the road on the shoulder, or at the edge of the carriageway if there is no shoulder; outside built-up areas you may not stop on the left. Car “A” is on the right shoulder, which is correct. Car “B” stopped on the carriageway although there is a shoulder, and car “C” stopped on the left."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 393,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек тура немесе оңға",
+   "Барлық бағыттарда рұқсат етіледі."
+  ],
+  "explanation": "Реттеушінің қолдары екі жаққа созылған, ал Сіз оның бүйірі жағындасыз: рельссіз көлік құралдарына тура және оңға жүруге рұқсат етіледі (ЖЖҚ 33-тармағы). Жолақтың үстіндегі белгі де одан тек тура немесе оңға жүруге рұқсат береді. Сондықтан тура немесе оңға жүруге болады."
+ },
+ "ru": {
+  "question": "В каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только прямо или направо",
+   "Разрешается во всех направлениях."
+  ],
+  "explanation": "Руки регулировщика вытянуты в стороны, и Вы находитесь со стороны его бока: безрельсовым транспортным средствам разрешено движение прямо и направо (п. 33 ПДД РК). Знак над полосой тоже разрешает с неё только движение прямо или направо. Поэтому можно ехать прямо или направо."
+ },
+ "en": {
+  "question": "In which directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only in the forward direction or to the right",
+   "Allowed in all directions."
+  ],
+  "explanation": "The traffic controller’s arms are stretched out to the sides and you are at the controller’s side, so trackless vehicles may go straight and right (Rule 33). The sign over the lane also permits only straight or right from it. So you may go straight or right."
+ }
+}

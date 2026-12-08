@@ -1,0 +1,34 @@
+{
+ "id": 68,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Осы жағдайда, тура бағытта жүргенде Сіз жол бересіз:",
+  "options": [
+   "Тек трамвайға ғана",
+   "Жеңіл автомобильге ғана",
+   "Екі көлік құралдарына",
+   "Ешкімге."
+  ],
+  "explanation": "Басымдық белгілері жоқ, бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: мұндай қиылыста трамвай жүру бағытына қарамастан рельссіз көлік құралдарынан басым болады, ал қалған жүргізушілер оң жақтан жақындап келе жатқанға жол береді. Трамвай оң жақтан келеді және басымдыққа ие, ал сол жақтағы жеңіл автомобиль Сізге жол беруі тиіс."
+ },
+ "ru": {
+  "question": "В данной ситуации при движении в прямом направлении Вы уступите:",
+  "options": [
+   "Только трамваю",
+   "Только легковому автомобилю",
+   "Обоим транспортным средствам",
+   "Никому."
+  ],
+  "explanation": "Знаков приоритета нет, это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: на таком перекрёстке трамвай имеет преимущество перед безрельсовыми транспортными средствами независимо от направления его движения, а остальным водителям уступают тому, кто приближается справа. Трамвай едет справа и имеет преимущество, а легковой автомобиль слева должен уступить Вам."
+ },
+ "en": {
+  "question": "In this situation, when moving forward, you give way:",
+  "options": [
+   "Only to the tram",
+   "Only to the motor-car",
+   "To both vehicles",
+   "To anyone."
+  ],
+  "explanation": "There are no priority signs, so this is an intersection of equal roads. Rule 103: at such an intersection a tram has priority over trackless vehicles whatever its direction, and other drivers give way to those approaching from the right. The tram comes from the right and has priority, while the car on the left must give way to you."
+ }
+}

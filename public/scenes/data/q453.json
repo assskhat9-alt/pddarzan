@@ -1,0 +1,31 @@
+{
+ "id": 453,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сіз бұрылысты орындау кезінде бұрылу сигналын қай кезде қосасыз?",
+  "options": [
+   "Тікелей маневрді орындау алдында",
+   "Алдын ала маневрді орындауды бастағанға дейін",
+   "Екі нұсқа да дұрыс."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: бұрылыс көрсеткіштерімен сигнал маневр басталғанға дейін алдын ала беріледі және ол аяқталғаннан кейін дереу тоқтатылады. Кері бұрылар алдында сол жақ көрсеткіш басқа жүргізушілер Сіздің ниетіңізді түсініп үлгеретіндей алдын ала қосылады."
+ },
+ "ru": {
+  "question": "Когда следует Вам включать указатель поворота при выполнении разворота?",
+  "options": [
+   "Непосредственно перед выполнением манёвра",
+   "Заблаговременно до начала выполнения манёвра",
+   "Верны оба варианта."
+  ],
+  "explanation": "Пункт 48 ПДД РК: подача сигнала указателями поворота производится заблаговременно до начала выполнения манёвра и прекращается немедленно после его завершения. Перед разворотом левый указатель включают заранее, чтобы другие водители успели понять Ваше намерение."
+ },
+ "en": {
+  "question": "When should you enable the turn indicator when making a U-turn?",
+  "options": [
+   "Immediately prior to the maneuver",
+   "In advance of the maneuver",
+   "Both options are correct."
+  ],
+  "explanation": "Rule 48: turn signals are given in advance of the manoeuvre and stopped immediately after it. Before a U-turn the left indicator is switched on early so that other drivers have time to understand your intention."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 715,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз қандай жағдайларда қозғалысты жалғастыра аласыз?",
+  "options": [
+   "Тек жаяу жүргіншілер жолының алдында тоқтап",
+   "Тек ескерту дыбыстық сигналынан кейін ғана",
+   "Жүк көлігінің алдында жаяу жүргіншілер жоқ екеніне көз жеткізгеннен кейін ғана."
+  ],
+  "explanation": "ЖЖҚ 107-тармағы: реттелмейтін жаяу жүргіншілер өткелінің алдында көлік құралы тоқтаса немесе жүрісін баяулатса, көрші жолақтардағы жүргізушілер оның алдында жаяу жүргіншілердің жоқ екеніне көз жеткізгенде ғана жүруді жалғастыра алады. Жүк көлігі көріністі жауып тұр, сондықтан алдымен жаяу жүргіншілердің жоқ екеніне көз жеткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких случаях Вы можете продолжить движение?",
+  "options": [
+   "Только остановившись перед пешеходным переходом",
+   "Только после предупредительного звукового сигнала",
+   "Только убедившись, что перед грузовым автомобилем нет пешеходов."
+  ],
+  "explanation": "Пункт 107 ПДД РК: если перед нерегулируемым пешеходным переходом остановилось или замедлило движение транспортное средство, водители на соседних полосах могут продолжать движение, лишь убедившись, что перед ним нет пешеходов. Грузовик закрывает обзор, поэтому нужно сначала убедиться в отсутствии пешеходов."
+ },
+ "en": {
+  "question": "In this situation, in which cases can you continue driving?",
+  "options": [
+   "Only after stopping in front of the pedestrian crossing",
+   "Only after a warning beep",
+   "Only making sure there are no pedestrians in front of the heavy goods vehicle."
+  ],
+  "explanation": "Rule 107: if a vehicle has stopped or slowed down before an unregulated crossing, drivers in adjacent lanes may continue only after making sure there are no pedestrians in front of it. The truck blocks the view, so you must first make sure no pedestrians are crossing."
+ }
+}

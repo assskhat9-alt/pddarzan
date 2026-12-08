@@ -1,0 +1,34 @@
+{
+ "id": 351,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе оңға",
+   "Тек солға немесе кері бағытта",
+   "Барлық бағыттарда рұқсат етіледі."
+  ],
+  "explanation": "Белгі қиылысатын жолдың солға қарай бір жақты қозғалысы бар және оңға қарай жүретін маршруттық көлік құралдарына бөлінген жолағы бар екенін көрсетеді. Бұл жол қиылысында қарапайым көлік құралдары үшін емтихан жауабы — тек тура жүруге рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или направо",
+   "Только налево или в обратном направлении",
+   "Разрешается во всех направлениях."
+  ],
+  "explanation": "Знак показывает, что пересекаемая дорога — с односторонним движением налево и выделенной полосой для маршрутных транспортных средств, движущихся направо. Для обычных транспортных средств на этом перекрёстке экзаменационный ответ — разрешено только движение прямо."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the right",
+   "Only to the left or in the opposite direction",
+   "Allowed in all directions."
+  ],
+  "explanation": "The sign shows that the crossing road is one-way to the left with a separate lane for route vehicles travelling to the right. For ordinary vehicles at this intersection the exam answer is that only straight ahead is allowed."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 423,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Осы көлік қиылысынан шығу Ережесін қай көлік жүргізушісі бұзады?",
+  "options": [
+   "Тек автобус жүргізушісі",
+   "Тек қызыл автомобиль жүргізушісі",
+   "Екі көлік құралдарының жүргізушілері бұзады",
+   "Ешкім бұзбайды."
+  ],
+  "explanation": "Айналмалы қозғалысы бар жол қиылысынан шығу — оңға бұрылу, ал оңға бұрылар алдында жүргізуші шеткі оң жақ қалыпқа алдын ала шығады (ЖЖҚ 52-тармағы). Автобус оң жақ жолақтан шығып келеді, ал қызыл автомобиль сол жақ жолақтан автобустың жолын кесіп шығады. Сондықтан тек қызыл автомобильдің жүргізушісі бұзады."
+ },
+ "ru": {
+  "question": "Водитель \tкакого \tтранспортного \tсредства \tнарушает \tПравила \tвыезда \tс \tданного перекрёстка?",
+  "options": [
+   "Только водитель автобуса",
+   "Только водитель красного автомобиля",
+   "Нарушают водители обоих транспортных средств",
+   "Никто не нарушает."
+  ],
+  "explanation": "Съезд с перекрёстка с круговым движением — это поворот направо, а перед поворотом направо водитель заранее занимает крайнее правое положение (п. 52 ПДД РК). Автобус съезжает из правой полосы, а красный автомобиль — из левой, пересекая путь автобуса. Поэтому нарушает только водитель красного автомобиля."
+ },
+ "en": {
+  "question": "The driver of which vehicle violates the rules of departure from this intersection?",
+  "options": [
+   "Only a bus driver",
+   "Only a red car driver",
+   "Drivers of both vehicles violate",
+   "Nobody violates."
+  ],
+  "explanation": "Leaving a roundabout is a right turn, and before turning right the driver moves to the extreme right position in advance (Rule 52). The bus exits from the right lane, while the red car exits from the left lane, cutting across the bus’s path. So only the red car’s driver is in breach."
+ }
+}

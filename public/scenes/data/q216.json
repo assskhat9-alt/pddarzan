@@ -1,0 +1,31 @@
+{
+ "id": 216,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген орында Сізге тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер маршруттық көлік құралдарына кедергі келтірмесе, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.27 «Тоқтауға тыйым салынған» белгісі маршруттықтардан басқа көлік құралдарының тоқтауына да, тұраққа қойылуына да тыйым салады. Тіпті тоқтауға болмайтындықтан, бұл жерде тұраққа қоюға одан бетер тыйым салынады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам стоянка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если не создаёт помех маршрутным транспортным средствам",
+   "Запрещается."
+  ],
+  "explanation": "Знак 3.27 «Остановка запрещена» запрещает и остановку, и стоянку транспортных средств, кроме маршрутных. Раз нельзя даже остановиться, то стоянка в этом месте тем более запрещена."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to park at the specified location?",
+  "options": [
+   "Allowed",
+   "Allowed, if there is no hampering of route vehicles movement",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.27 “No stopping” bans both stopping and parking for all vehicles except route vehicles. Since you may not even stop, parking here is certainly prohibited."
+ }
+}

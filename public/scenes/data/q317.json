@@ -1,0 +1,31 @@
+{
+ "id": 317,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге бұрылысты жасауға рұқсат етіледі ме?",
+  "options": [
+   "Жүк автомобиліне жол бермей, рұқсат етіледі",
+   "Жүк автомобиліне жол беріп, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның сол бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша бұл рельссіз көлік құралдарына барлық бағытта, соның ішінде кері бұрылуға рұқсат береді. Кері бұрылғанда жүргізуші тура жүріп келе жатқан қарсы көлік құралдарына жол береді (95-тармаққа ұқсас), сондықтан жүк көлігін өткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам выполнить разворот?",
+  "options": [
+   "Разрешается, не уступая дорогу грузовому автомобилю",
+   "Разрешается, уступив дорогу грузовому автомобилю",
+   "Запрещается."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы находитесь со стороны его левого бока. По пункту 33 ПДД РК это разрешает безрельсовым транспортным средствам движение во всех направлениях, в том числе разворот. Разворачиваясь, водитель уступает дорогу встречным транспортным средствам, движущимся прямо (по аналогии с п. 95), поэтому грузовик нужно пропустить."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to make a U-turn?",
+  "options": [
+   "Allowed without giving way to the heavy goods vehicle",
+   "Allowed after giving way to the heavy goods vehicle",
+   "Prohibited."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward, and you are on the controller’s left side. Under Rule 33 trackless vehicles may then go in all directions, including a U-turn. When turning back, the driver gives way to oncoming vehicles going straight (as in Rule 95), so you must let the truck pass."
+ }
+}

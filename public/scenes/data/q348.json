@@ -1,0 +1,28 @@
+{
+ "id": 348,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Көрсетілген жерде, Сізге жолаушыны отырғузуды жүзеге асыруға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жүру бөлігінің жиегіндегі 1.10 сары үзік сызығы тек тұраққа қоюға тыйым салады (ЖЖҚ 2-қосымшасы). Ол жолаушыны отырғызу үшін қысқа уақытқа тоқтауға тыйым салмайды, сондықтан тоқтауға болады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам осуществить посадку пассажира на указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Жёлтая прерывистая линия 1.10 у края проезжей части запрещает только стоянку (приложение 2 к ПДД РК). Кратковременная остановка для посадки пассажира ею не запрещена, поэтому остановиться можно."
+ },
+ "en": {
+  "question": "Are you allowed to pick up a passenger at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Yellow broken line 1.10 along the road edge bans only parking (Appendix 2 to the Rules). It does not ban a short stop to pick up a passenger, so you may stop."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 81,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, солға бұрылғанда, жүк көлігіне жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 95-тармағы: бағдаршамның рұқсат беретін сигналымен солға бұрылғанда рельссіз көлік құралының жүргізушісі қарсы бағыттан тура немесе оңға жүріп келе жатқан көлік құралдарына жол береді. Жүк көлігі қарсы бағыттан тура келеді, сондықтан оны өткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте налево, уступите ли Вы дорогу грузовому автомобилю?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 95 ПДД РК: при повороте налево по разрешающему сигналу светофора водитель безрельсового транспортного средства уступает дорогу транспортным средствам, движущимся со встречного направления прямо или направо. Грузовик едет навстречу прямо, поэтому его нужно пропустить."
+ },
+ "en": {
+  "question": "In this situation, when turning left, will you give way to a heavy goods vehicle?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 95: when turning left on a green light, the driver of a trackless vehicle gives way to oncoming vehicles going straight or turning right. The truck is coming straight towards you, so you must let it pass."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 87,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жол қиылысына шығуға рұқсат етіле ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Оңға немесе солға немесе кері бұрылуға рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жол қиылысынан кейін Сіздің бағытыңызда кептеліс пайда болған. ЖЖҚ 92-тармағы кептеліс жүргізушіні жол қиылысында тоқтауға және көлденең қозғалысқа кедергі келтіруге мәжбүрлейтін болса, қиылысқа шығуға тыйым салады. Тура жүруге болмайды, бірақ кептеліс жоқ бағытқа — оңға, солға бұрылу немесе кері бұрылу үшін қиылысқа шығуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам выехать на перекрёсток?",
+  "options": [
+   "Разрешается",
+   "Разрешается для поворота направо, или налево, или на разворот",
+   "Запрещается."
+  ],
+  "explanation": "За перекрёстком по Вашему направлению образовался затор. Пункт 92 ПДД РК запрещает выезжать на перекрёсток, если затор вынудит остановиться на нём и создать препятствие поперечному движению. Ехать прямо нельзя, но для поворота направо, налево или разворота, где затора нет, выезд на перекрёсток разрешён."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to enter the intersection?",
+  "options": [
+   "Allowed",
+   "Allowed to turn right, or left, or to make U-turn",
+   "Prohibited."
+  ],
+  "explanation": "There is a jam beyond the intersection in your direction. Rule 92 bans entering an intersection if a jam would force you to stop in it and block cross traffic. You may not go straight, but you may enter the intersection to turn right, left or make a U-turn where there is no jam."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 180,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, бағдаршамның жасыл жарығы қосылған кезде, Сіз:",
+  "options": [
+   "Бұрылысты аяқтап жатқан оқыту автомобиліне жол беріңіз",
+   "Оқыту автомобиліне жол бермей, қозғалысты бастайсыз."
+  ],
+  "explanation": "ЖЖҚ 99-тармағы: бағдаршамның рұқсат беретін сигналы қосылғанда жүргізуші жол қиылысы арқылы жүруді аяқтап келе жатқан көлік құралдарына жол береді. Оқу автомобилі кері бұрылуды аяқтап жатыр, сондықтан жасыл сигнал жанса да оны өткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации, при включении зелёного сигнала светофора, Вы:",
+  "options": [
+   "Уступите дорогу учебному автомобилю, завершающему разворот",
+   "Начнёте движение, не уступая дорогу учебному автомобилю."
+  ],
+  "explanation": "Пункт 99 ПДД РК: при включении разрешающего сигнала светофора водитель уступает дорогу транспортным средствам, завершающим движение через перекрёсток. Учебный автомобиль заканчивает разворот, поэтому, даже получив зелёный сигнал, нужно его пропустить."
+ },
+ "en": {
+  "question": "In this situation, when the green light is on, you:",
+  "options": [
+   "Give way to the driver instruction vehicle, completing the turn",
+   "Will start driving, without giving way to the driver instruction vehicle."
+  ],
+  "explanation": "Rule 99: when the light turns green, the driver gives way to vehicles completing their passage through the intersection. The learner car is finishing a U-turn, so you must let it pass even on green."
+ }
+}

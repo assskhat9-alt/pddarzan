@@ -1,0 +1,31 @@
+{
+ "id": 276,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, оңға бұрылған кезде Сіз:",
+  "options": [
+   "Тек мотоциклге жол беріңіз",
+   "Жеңіл автомобиль мен мотоциклге жол беріңіз",
+   "Қиылысты бірінші болып өтесіз."
+  ],
+  "explanation": "Бұл — маңызы бірдей жолдардың қиылысы. Мотоцикл сол жақтан жақындап келеді, ал ол үшін Сіз оң жақтағы кедергісіз, сондықтан ол Сізге жол береді (ЖЖҚ 103-тармағы). Қарсы келе жатқан жеңіл автомобиль солға бұрылып жатыр және қарсы бағыттан тура немесе оңға жүріп келе жатқан көлік құралдарына, яғни Сізге де жол береді (104-тармақ). Сондықтан Сіз бірінші өтесіз."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте направо, Вы:",
+  "options": [
+   "Уступите дорогу только мотоциклу",
+   "Уступите дорогу легковому автомобилю и мотоциклу",
+   "Проедете перекрёсток первым."
+  ],
+  "explanation": "Это перекрёсток равнозначных дорог. Мотоцикл приближается слева, и для него Вы — помеха справа, поэтому он уступает Вам (п. 103 ПДД РК). Встречный легковой автомобиль поворачивает налево и уступает транспортным средствам, движущимся со встречного направления прямо или направо (п. 104), то есть и Вам. Поэтому Вы проезжаете первым."
+ },
+ "en": {
+  "question": "In this situation, when turning right, you:",
+  "options": [
+   "Give way to the motorcycle only",
+   "Give way to the motor-car and motorcycle",
+   "Pass the interchange first."
+  ],
+  "explanation": "This is an intersection of equal roads. The motorcycle approaches from the left and you are on its right, so it gives way to you (Rule 103). The oncoming car is turning left and gives way to vehicles coming from the opposite direction going straight or right (Rule 104), including you. So you go first."
+ }
+}

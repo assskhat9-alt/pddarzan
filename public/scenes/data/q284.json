@@ -1,0 +1,31 @@
+{
+ "id": 284,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл \tжағдайда, \tкөрсетілген \tқиылыста \tқай \tбағыттағы \tқозғалыс \tбойынша, \tжаяу жүргіншілерге жол беруге міндеттісіз?",
+  "options": [
+   "Солға бұрылғанда",
+   "Оңға бұрылғанда",
+   "Аталған екі жағдайда да."
+  ],
+  "explanation": "ЖЖҚ 91-тармағы: оңға немесе солға бұрылғанда жүргізуші өзі бұрылатын жүру бөлігін кесіп өтіп жатқан жаяу жүргіншілерге жол береді. Жаяу жүргіншілер екі жолдан да өтіп жатыр, сондықтан басты жолмен келе жатсаңыз да, оларға солға бұрылғанда да, оңға бұрылғанда да жол беру керек."
+ },
+ "ru": {
+  "question": "В данной ситуации при каком направлении движения на указанном перекрёстке Вы обязаны уступить дорогу пешеходам?",
+  "options": [
+   "При повороте налево",
+   "При повороте направо",
+   "В обоих указанных случаях."
+  ],
+  "explanation": "Пункт 91 ПДД РК: при повороте направо или налево водитель уступает дорогу пешеходам, переходящим проезжую часть, на которую он поворачивает. Пешеходы переходят обе дороги, поэтому уступать им нужно и при повороте налево, и при повороте направо, даже если Вы едете по главной дороге."
+ },
+ "en": {
+  "question": "In this situation, at what traffic direction of the specified intersection, you are obliged to give way to pedestrians ?",
+  "options": [
+   "When turning left",
+   "When turning right",
+   "In both specified cases."
+  ],
+  "explanation": "Rule 91: when turning right or left, the driver gives way to pedestrians crossing the road being turned into. Pedestrians are crossing both roads, so you must give way to them whether turning left or right, even on the main road."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 395,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Рұқсат етілген ең жоғары салмағы 3,5 тоннадан асатын жүк көлігін жүргізге отырып Сізге тура бағытта орта жолақта жүруді жалғастуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 63-тармағы массасы 3,5 т-дан асатын жүк көліктеріне осы бағытта үш және одан көп жолағы бар жолдарда тек шеткі сол жақ жолақты пайдалануды шектейді. Ортаңғы жолақ бұл шектеуге кірмейді, сондықтан онымен тура жүруге болады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам продолжить движение в прямом направлении по средней полосе, управляя грузовым автомобилем с разрешённой максимальной массой более 3,5 тонн?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 63 ПДД РК ограничивает грузовикам массой более 3,5 т только использование крайней левой полосы на дорогах с тремя и более полосами в данном направлении. Средняя полоса этим ограничением не охвачена, поэтому ехать по ней прямо можно."
+ },
+ "en": {
+  "question": "Are you allowed to continue moving forward in the middle lane while driving a truck with a maximum authorized weight of more than 3.5 tons?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 63 restricts trucks over 3.5 t only from using the extreme left lane on roads with three or more lanes in one direction. The middle lane is not covered by this restriction, so you may drive straight in it."
+ }
+}

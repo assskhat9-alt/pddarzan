@@ -1,0 +1,31 @@
+{
+ "id": 123,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жеңіл машинаны басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Қарсы қозғалыс жолағына шығу қауіпсіздігіне көз жеткізгеннен кейін ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Ортасында кесіп өтуге болатын 1.5 үзік сызығы салынған, сондықтан басып озуға тыйым салынбаған. ЖЖҚ 77-тармағы басып озар алдында қарсы жолақтың жеткілікті қашықтықта бос екеніне, артта ешкім басып озуды бастамағанына және өз жолағыңа қауіпсіз қайта оралуға болатынына көз жеткізуді талап етеді."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам совершить обгон легкового автомобиля?",
+  "options": [
+   "Разрешается",
+   "Разрешается, только убедившись в безопасности выезда на полосу встречного движения",
+   "Запрещается."
+  ],
+  "explanation": "Посередине нанесена прерывистая линия 1.5, которую разрешается пересекать, поэтому обгон не запрещён. Пункт 77 ПДД РК требует перед обгоном убедиться, что встречная полоса свободна на достаточном расстоянии, сзади никто не начал обгон и можно безопасно вернуться на свою полосу."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake the motor-car?",
+  "options": [
+   "Allowed",
+   "Allowed, only if the move to the oncoming traffic lane is safe",
+   "Prohibited."
+  ],
+  "explanation": "There is a broken line 1.5 in the middle, which may be crossed, so overtaking is not banned. Rule 77 requires you to make sure before overtaking that the oncoming lane is clear for a sufficient distance, nobody behind has started overtaking and you can safely return to your lane."
+ }
+}

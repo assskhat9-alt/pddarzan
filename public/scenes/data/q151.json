@@ -1,0 +1,28 @@
+{
+ "id": 151,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, солға бұрылған кезде Сіз :",
+  "options": [
+   "Мотоциклге жол беру",
+   "Көше қиылысын бірінші болып өту."
+  ],
+  "explanation": "ЖЖҚ 104-тармағы: солға бұрылғанда рельссіз көлік құралының жүргізушісі қарсы бағыттан тура немесе оңға жүріп келе жатқан көлік құралдарына жол береді. Мотоцикл қарсы бағыттан келеді, сондықтан оны өткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте налево, Вам следует:",
+  "options": [
+   "Уступить дорогу мотоциклу",
+   "Проехать перекрёсток первым."
+  ],
+  "explanation": "Пункт 104 ПДД РК: при повороте налево водитель безрельсового транспортного средства уступает дорогу транспортным средствам, движущимся со встречного направления прямо или направо. Мотоцикл едет навстречу, поэтому его нужно пропустить."
+ },
+ "en": {
+  "question": "In this situation, when turning left, you should:",
+  "options": [
+   "Give way to the motorcycle",
+   "Cross the intersection first."
+  ],
+  "explanation": "Rule 104: when turning left, the driver of a trackless vehicle gives way to oncoming vehicles going straight or turning right. The motorcycle is coming towards you, so you must let it pass."
+ }
+}

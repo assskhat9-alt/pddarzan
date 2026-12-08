@@ -1,0 +1,34 @@
+{
+ "id": 514,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіз жол бересіз:",
+  "options": [
+   "Тек трамвайға",
+   "Тек жүк автомобиліне",
+   "Екі көлік құралдарына",
+   "Ешкімге."
+  ],
+  "explanation": "7.13 тақтайшасы бар 2.4 «Жол беріңіз» белгісі Сіздің екінші дәрежелі жолда екеніңізді, ал басты жолдың қарсы бағыт пен оң жақ арқылы өтетінін көрсетеді. Трамвай мен жүк көлігі басты жолмен келеді, сондықтан тура жүргенде Сіз екеуіне де жол бересіз (ЖЖҚ 101-тармағы)."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении Вы уступите:",
+  "options": [
+   "Только трамваю",
+   "Только грузовому автомобилю",
+   "Обоим транспортным средствам",
+   "Никому."
+  ],
+  "explanation": "Знак 2.4 «Уступите дорогу» с табличкой 7.13 показывает, что Вы на второстепенной дороге, а главная проходит через встречное направление и направо. Трамвай и грузовик едут по главной, поэтому, двигаясь прямо, Вы уступаете обоим (п. 101 ПДД РК)."
+ },
+ "en": {
+  "question": "When driving in the forward direction, you give way:",
+  "options": [
+   "Only to the tram",
+   "Only to the heavy goods vehicle",
+   "To both vehicles",
+   "To anyone."
+  ],
+  "explanation": "Sign 2.4 “Give way” with plate 7.13 shows you are on a secondary road, with the main road running through the opposite direction and to the right. The tram and the truck are on the main road, so going straight you give way to both (Rule 101)."
+ }
+}

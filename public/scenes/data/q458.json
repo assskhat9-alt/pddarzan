@@ -1,0 +1,28 @@
+{
+ "id": 458,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Велосипедшілерге жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Басымдық белгілері жоқ, жолдардың маңызы бірдей. Велосипедші — көлік құралының жүргізушісі, ол Сізге оң жақтан жақындап келеді. ЖЖҚ 103-тармағы бойынша жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді, сондықтан велосипедшіні өткізу керек."
+ },
+ "ru": {
+  "question": "Уступите ли Вы дорогу велосипедисту?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Знаков приоритета нет, и дороги равнозначны. Велосипедист — водитель транспортного средства, и он приближается к Вам справа. По пункту 103 ПДД РК водитель уступает дорогу транспортным средствам, приближающимся справа, поэтому велосипедиста нужно пропустить."
+ },
+ "en": {
+  "question": "Will you give way to a cyclist?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "There are no priority signs and the roads are equal. A cyclist is the driver of a vehicle and is approaching from your right. Under Rule 103 the driver gives way to vehicles approaching from the right, so you must let the cyclist through."
+ }
+}

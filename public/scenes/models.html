@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Көлік модельдері</title>
+<meta name="robots" content="noindex">
+<style>
+  html, body { margin: 0; height: 100%; background: #cfe0ee; font: 600 13px Inter, system-ui, sans-serif; }
+  #c { width: 100%; height: 100%; display: block; }
+  .bar { position: fixed; left: 12px; top: 10px; display: flex; gap: 6px; flex-wrap: wrap; max-width: 95vw; }
+  .bar button { border: 0; border-radius: 999px; padding: 6px 11px; background: rgba(255,255,255,.85); cursor: pointer; font: inherit; }
+  .bar button.on { background: #6c47ff; color: #fff; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="bar" id="bar"></div>
+<script type="module">
+  import * as THREE from 'three';
+  import { addSky, addLights, addGround } from './kit.js';
+  import { makeVehicle } from './kit-vehicles.js';
+  import { makeLabel } from './kit-props.js';
+
+  const KINDS = [
+    ['car', 'Седан'], ['hatch', 'Хэтчбек'], ['suv', 'Внедорожник'], ['police', 'Полиция'], ['taxi', 'Такси'],
+    ['learner', 'Оқу көлігі'], ['ambulance', 'Жедел жәрдем'], ['van', 'Фургон'], ['bus', 'Қала автобусы'],
+    ['coach', 'Қалааралық автобус'], ['truck', 'Жүк көлігі'], ['dump', 'Самосвал'], ['semi', 'Тягач + тіркеме'],
+    ['tractor', 'Трактор'], ['loader', 'Тиегіш'], ['moto', 'Мотоцикл'], ['moto-sidecar', 'Мотоцикл + коляска'],
+    ['scooter', 'Мопед'], ['bicycle', 'Велосипед'], ['tram', 'Трамвай']
+  ];
+  const canvas = document.getElementById('c');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const scene = new THREE.Scene();
+  addSky(scene); addLights(scene, renderer); addGround(scene);
+  const pad = new THREE.Mesh(new THREE.PlaneGeometry(400, 60), new THREE.MeshStandardMaterial({ color: 0x5b5e63, roughness: 0.9 }));
+  pad.rotation.x = -Math.PI / 2; pad.position.y = 0.01; pad.receiveShadow = true; scene.add(pad);
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 2000);
+
+  const items = [];
+  let x = 0;
+  for (const [k, name] of KINDS) {
+    const v = makeVehicle(k, { lights: true, beacon: k === 'police' || k === 'ambulance' ? 'blue' : null });
+    const L = v.userData.length || 4, W = v.userData.width || 2;
+    v.rotation.y = Math.PI / 2;               // side view along the row
+    x += Math.max(L, 3) / 2 + 2;
+    v.position.set(x, 0, 0);
+    scene.add(v);
+    const lab = makeLabel(name, { size: 0.9 });
+    lab.position.set(x, (k === 'semi' || k === 'coach' || k === 'bus' || k === 'tram' ? 4.6 : 3.3), 0);
+    scene.add(lab);
+    items.push({ k, v, x, L });
+    x += Math.max(L, 3) / 2 + 2;
+  }
+  const bar = document.getElementById('bar');
+  let focus = 0, t0 = performance.now();
+  items.forEach((it, i) => {
+    const b = document.createElement('button');
+    b.textContent = KINDS[i][1];
+    b.onclick = () => { focus = i; t0 = performance.now(); [...bar.children].forEach((c, j) => c.classList.toggle('on', j === i)); };
+    bar.appendChild(b);
+  });
+  bar.children[0].classList.add('on');
+
+  const resize = () => { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); };
+  addEventListener('resize', resize); resize();
+  window.__show = (i, ang) => { focus = i; t0 = performance.now() - ang * 1000 / 0.35; };
+  window.__front = (i) => { focus = i; t0 = performance.now() - ((Math.PI / 2 - 0.6) * 1000 / 0.35) - 300; };
+  const loop = (now) => {
+    requestAnimationFrame(loop);
+    const it = items[focus];
+    const a = (now - t0) / 1000 * 0.35 + 0.6;
+    const R = Math.max(6.5, it.L * 1.35);
+    camera.position.set(it.x + Math.cos(a) * R, 2.2 + it.L * 0.12, Math.sin(a) * R);
+    camera.lookAt(it.x, 1.0, 0);
+    for (const o of items) { o.v.userData.spin && o.v.userData.spin(now / 300); o.v.userData.beacon && o.v.userData.beacon(now / 1000); o.v.userData.blink && o.v.userData.blink('left', now / 1000); }
+    renderer.render(scene, camera);
+  };
+  requestAnimationFrame(loop);
+</script>
+</body>
+</html>

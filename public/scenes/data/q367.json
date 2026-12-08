@@ -1,0 +1,28 @@
+{
+ "id": 367,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сіз \tелді \tмекенде \tбелгіленген \tаялдамасы \tжоқ \tжерден \tқозғалысты \tбастайтын маршруттық көлік құралына жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 127-тармағы: елді мекендерде жүргізушілер белгіленген аялдамадан қозғала бастаған автобустар мен троллейбустарға жол береді. Мұнда автобус белгіленген аялдамасы жоқ жерден шығып келеді, сондықтан бұл қағида қолданылмайды және Сіз оған жол беруге міндетті емессіз."
+ },
+ "ru": {
+  "question": "Уступите \tли \tВы \tдорогу \tмаршрутному \tтранспортному \tсредству, \tначинающему движение от места, где нет обозначенной остановки в населённом пункте?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 127 ПДД РК: в населённых пунктах водители уступают дорогу автобусам и троллейбусам, начинающим движение от обозначенной остановки. Здесь автобус отъезжает от места, где обозначенной остановки нет, поэтому это правило не действует, и уступать ему Вы не обязаны."
+ },
+ "en": {
+  "question": "Will you give way to a route vehicle starting driving from the place without designated stop in a populated area?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 127: in built-up areas drivers give way to buses and trolleybuses pulling away from a designated stop. Here the bus is leaving a place with no designated stop, so the rule does not apply and you are not obliged to give way."
+ }
+}

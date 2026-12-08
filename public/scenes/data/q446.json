@@ -1,0 +1,31 @@
+{
+ "id": 446,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге автобусты басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тек көтерілу соңында тыйым салынады",
+   "Тек түнгі уақытта тыйым салынады."
+  ],
+  "explanation": "1.14 «Тік өрлеу» белгісі өздігінен басып озуға тыйым салмайды. ЖЖҚ 81-тармағының 6-тармақшасы өрлеудің соңында және көріну шектеулі басқа учаскелерде қарсы жолаққа шығып басып озуға тыйым салады. Сондықтан автобусты тек қарсы келе жатқандар көрінбейтін өрлеудің соңында басып озуға тыйым салынады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам совершить обгон автобуса?",
+  "options": [
+   "Разрешается",
+   "Запрещается, только в конце подъёма",
+   "Запрещается, только в тёмное время суток."
+  ],
+  "explanation": "Знак 1.14 «Крутой подъём» сам по себе обгон не запрещает. Пункт 81, пп. 6 ПДД РК запрещает обгон с выездом на встречную полосу в конце подъёма и на других участках с ограниченной видимостью. Поэтому обгонять автобус запрещено только в конце подъёма, где не видно встречных."
+ },
+ "en": {
+  "question": "Are you allowed to overtake the bus?",
+  "options": [
+   "Allowed",
+   "Prohibited, only at the end of uphill gradient",
+   "Prohibited, only during hours of darkness."
+  ],
+  "explanation": "Sign 1.14 “Steep ascent” does not ban overtaking by itself. Rule 81(6) bans overtaking into the oncoming lane at the end of a climb and on other sections with limited visibility. So overtaking the bus is banned only at the end of the climb, where oncoming traffic cannot be seen."
+ }
+}

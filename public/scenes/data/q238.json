@@ -1,0 +1,37 @@
+{
+ "id": 238,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек тура",
+   "Жаяу жүргіншілерге жол беріп, тек оңға қарай",
+   "Жаяу жүргіншілерге жол беріп, тек солға қарай",
+   "1 және 2-тармақшаларда аталған әрекеттер",
+   "1 және 3-тармақшаларда аталған әрекеттер."
+  ],
+  "explanation": "Реттеушінің қолдары төмен түсірілген, ал Сіз оның бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша бұл рельссіз көлік құралдарына тура және оңға жүруге, ал жаяу жүргіншілерге жүру бөлігінен өтуге рұқсат береді. Сондықтан тура жүруге болады, ал оңға бұрылғанда жаяу жүргіншілерге жол беру керек (91-тармақ)."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо, уступив дорогу пешеходам",
+   "Только налево, уступив дорогу пешеходам",
+   "Действия, перечисленные в п п 1 и 2",
+   "Действия, перечисленные в п п 1 и 3."
+  ],
+  "explanation": "Руки регулировщика опущены, и Вы находитесь со стороны его бока. По пункту 33 ПДД РК это разрешает безрельсовым транспортным средствам движение прямо и направо, а пешеходам — переход проезжей части. Поэтому можно ехать прямо, а поворачивая направо, нужно уступить пешеходам (п. 91)."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right, giving way to pedestrians",
+   "Only to the left, giving way to pedestrians",
+   "Actions listed in cl. 1 and 2",
+   "Actions listed in cl. 1 and 2."
+  ],
+  "explanation": "The traffic controller’s arms are down and you are at the controller’s side. Under Rule 33 this allows trackless vehicles to go straight and right, and pedestrians to cross. So you may go straight, and when turning right you must give way to pedestrians (Rule 91)."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 620,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге қай жерде бұрылысты орындауға тыйым салынады?",
+  "options": [
+   "Теміржол өткелінде",
+   "Темір жол өткелінің артында",
+   "Темір жол өткелінің алдында",
+   "Барлық аталған орындарда тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 58-тармағының 4-тармақшасы теміржол өткелдерінде кері бұрылуға тыйым салады. Басқа шектеулер болмаса, өткелге дейін және одан кейін бұл тармақ кері бұрылуға тыйым салмайды."
+ },
+ "ru": {
+  "question": "В каком месте Вам запрещается выполнить разворот?",
+  "options": [
+   "На железнодорожном переезде",
+   "За железнодорожным переездом",
+   "Перед железнодорожным переездом",
+   "Запрещается во всех указанных местах."
+  ],
+  "explanation": "Пункт 58, пп. 4 ПДД РК запрещает разворот на железнодорожных переездах. До переезда и после него разворот этим пунктом не запрещён, если нет других ограничений."
+ },
+ "en": {
+  "question": "In which place you are prohibited to make a U-turn?",
+  "options": [
+   "At the railway crossing",
+   "Behind the railway crossing",
+   "Before the railway crossing",
+   "Prohibited at all specified locations."
+  ],
+  "explanation": "Rule 58(4) bans U-turns on level crossings. Before and after the crossing this rule does not ban them if there are no other restrictions."
+ }
+}

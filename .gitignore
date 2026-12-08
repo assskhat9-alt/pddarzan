@@ -7,3 +7,10 @@ yarn-error.log*
 .env
 cloudflared.exe
 
+
+# local backups / sqlite temp
+public/images/backup_original/
+public/images/brand_backup/
+*.db-shm
+*.db-wal
+.claude/

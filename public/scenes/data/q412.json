@@ -1,0 +1,31 @@
+{
+ "id": 412,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Осы аудандардың қайсысында Сізге кедергілерді айналып өтуге болады?",
+  "options": [
+   "Тек оң жағынан",
+   "Тек сол жағынан",
+   "Екі жағынан да рұқсат етіледі."
+  ],
+  "explanation": "4.2.3 «Кедергіні оң немесе сол жақтан айналып өту» белгісі кедергіні кез келген жағынан айналып өтуге рұқсат береді. Сондықтан оны оң жақтан да, сол жақтан да айналып өтуге болады."
+ },
+ "ru": {
+  "question": "По каким из указанных направлений Вам разрешается объехать препятствие?",
+  "options": [
+   "Только с правой стороны",
+   "Только с левой стороны",
+   "Разрешается по обеим сторонам."
+  ],
+  "explanation": "Знак 4.2.3 «Объезд препятствия справа или слева» разрешает объезжать препятствие с любой стороны. Поэтому объехать его можно и справа, и слева."
+ },
+ "en": {
+  "question": "Along which of these routes are you allowed to drive around an obstacle?",
+  "options": [
+   "At the right-hand side only",
+   "At the left-hand side only",
+   "Allowed at both sides."
+  ],
+  "explanation": "Sign 4.2.3 “Pass on either side” allows going around the obstacle on either side. So you may pass it on the right or on the left."
+ }
+}

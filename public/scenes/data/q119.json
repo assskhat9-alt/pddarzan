@@ -1,0 +1,34 @@
+{
+ "id": 119,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда көлік құралдарының жүргізушілерінің қайсысы бекітілген тоқтау ережелерін бұзды?",
+  "options": [
+   "Мотоцикл жүргізушілері",
+   "Жеңіл автокөлік жүргізушісі",
+   "Барлығы бұзды",
+   "Ешкім бұзған жоқ."
+  ],
+  "explanation": "5.22 «Елді мекеннің басталуы» белгісі алда тұр, яғни екі көлік құралы да әлі елді мекеннен тыс жерде. ЖЖҚ 84-тармағы: тоқтауға жолдың оң жағында рұқсат етіледі, ал сол жағында — тек елді мекендерде белгілі бір жолдарда ғана. Жеңіл автомобиль оң жақта дұрыс тұр, ал мотоциклшілер жолдың сол жағында тоқтап, қағиданы бұзған."
+ },
+ "ru": {
+  "question": "В данной ситуации кто из водителей транспортных средств нарушил установленные правила остановки?",
+  "options": [
+   "Водители мотоциклов",
+   "Водитель легкового автомобиля",
+   "Все нарушили",
+   "Никто не нарушил."
+  ],
+  "explanation": "Знак 5.22 «Начало населённого пункта» стоит впереди, то есть оба транспортных средства ещё вне населённого пункта. Пункт 84 ПДД РК: остановка допускается на правой стороне дороги, а на левой — только в населённых пунктах на определённых дорогах. Легковой автомобиль стоит справа правильно, а мотоциклисты остановились на левой стороне и нарушили правила."
+ },
+ "en": {
+  "question": "In this situation, the driver of which vehicle violated the stop rules?",
+  "options": [
+   "Motorcycle drivers",
+   "A motor-car driver",
+   "Everyone violated",
+   "Nobody violated."
+  ],
+  "explanation": "Sign 5.22 “Start of built-up area” is ahead, so both vehicles are still outside the built-up area. Rule 84: stopping is allowed on the right side of the road, and on the left only in built-up areas on certain roads. The car is correctly stopped on the right, but the motorcyclists stopped on the left and broke the rules."
+ }
+}

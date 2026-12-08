@@ -1,0 +1,31 @@
+{
+ "id": 157,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда Сізге осы жол белгісінің алдында тұруға рұқсат етіле ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Рұқсат етіледі, тек жолаушыларды отырғызу және түсіру үшін ғана",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.28 «Тұраққа қоюға тыйым салынған» белгісі оның әрекет ету аймағының соңын көрсететін 7.2.3 тақтайшасымен орнатылған. Демек, белгінің алдындағы учаске тыйым аймағында, сондықтан онда тұраққа қоюға тыйым салынады, ал тоқтауға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам стоянка перед данным дорожным знаком?",
+  "options": [
+   "Разрешается",
+   "Разрешается, только для посадки и высадки пассажиров",
+   "Запрещается."
+  ],
+  "explanation": "Знак 3.28 «Стоянка запрещена» установлен с табличкой 7.2.3, которая указывает конец зоны его действия. Значит, участок перед знаком находится в зоне запрета, и стоянка там запрещена, а остановка — нет."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to park in front of this sign?",
+  "options": [
+   "Allowed",
+   "Allowed, only for boarding and alighting passengers",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.28 “No parking” is installed with plate 7.2.3, which marks the end of its zone. So the section before the sign is within the ban, and parking there is prohibited, although stopping is not."
+ }
+}

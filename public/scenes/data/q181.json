@@ -1,0 +1,31 @@
+{
+ "id": 181,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Мұндай жағдайда, жеңіл автокөліктің жүргізушісі елді мекенде аялдау ережелерін бұзды ма?",
+  "options": [
+   "Бұзды",
+   "Бұзған жоқ",
+   "Бұзған жоқ, егер тоқтау автомобильдің техникалық ақаулығына байланысты болса."
+  ],
+  "explanation": "Автомобиль 3.27 «Тоқтауға тыйым салынған» белгісі әрекет ететін аймақта тоқтаған. Ақаулық болған жағдайда да жүргізуші көлік құралын тоқтауға тыйым салынған жерден әкету үшін барлық шараларды қолдануға (ЖЖҚ 89-тармағы) және оны апаттық тоқтау белгісімен белгілеуге (45-тармақ) міндетті. Белгі қойылмаған, сондықтан тоқтау қағидасы бұзылған."
+ },
+ "ru": {
+  "question": "В данной ситуации нарушил ли водитель легкового автомобиля правила остановки в населённом пункте?",
+  "options": [
+   "Нарушил",
+   "Не нарушил",
+   "Не нарушил, если остановка связана с технической неисправностью автомобиля."
+  ],
+  "explanation": "Автомобиль остановился в зоне действия знака 3.27 «Остановка запрещена». Даже при неисправности водитель обязан принять все меры, чтобы убрать транспортное средство из места, где остановка запрещена (п. 89 ПДД РК), и обозначить его знаком аварийной остановки (п. 45). Знак не выставлен, поэтому правила остановки нарушены."
+ },
+ "en": {
+  "question": "In this situation, whether the motor-car driver violated the rules of stopping in the populated area?",
+  "options": [
+   "Violated",
+   "Not violated",
+   "Not violated if the stop is connected with technical malfunction of the vehicle."
+  ],
+  "explanation": "The car has stopped within the zone of sign 3.27 “No stopping”. Even with a breakdown the driver must take every measure to remove the vehicle from a no-stopping place (Rule 89) and mark it with a warning triangle (Rule 45). No triangle is placed, so the stopping rules are broken."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 106,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда жеңіл автокөлікті басқара отырып , Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат беріледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе оңға",
+   "Тек солға немесе оңға",
+   "Кез келген бағытта."
+  ],
+  "explanation": "4.1.1 «Тура жүру» белгісі тек тура жүруге рұқсат береді, ал жеңіл автомобиль бейнеленген 7.4 «Көлік құралының түрі» тақтайшасы оның әрекетін тек жеңіл автомобильдерге таратады. Сіз жеңіл автомобиль жүргізіп келесіз, сондықтан тек тура жүре аласыз."
+ },
+ "ru": {
+  "question": "В данной ситуации, управляя легковым автомобилем, в каких направлениях Вам можно продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или направо",
+   "Только налево или направо",
+   "В любом направлении."
+  ],
+  "explanation": "Знак 4.1.1 «Движение прямо» разрешает только движение прямо, а табличка 7.4 «Вид транспортного средства» с изображением легкового автомобиля распространяет его действие только на легковые автомобили. Вы управляете легковым автомобилем, поэтому можете ехать только прямо."
+ },
+ "en": {
+  "question": "In this situation, when driving a motor-car, in what directions are you allowed to continue moving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the right",
+   "Only to the left or to the right",
+   "In any direction."
+  ],
+  "explanation": "Sign 4.1.1 “Straight ahead” permits only straight travel, and plate 7.4 “Type of vehicle” showing a car limits it to passenger cars. You are driving a car, so you may only go straight."
+ }
+}

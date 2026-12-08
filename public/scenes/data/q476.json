@@ -1,0 +1,31 @@
+{
+ "id": 476,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Жүк көлігінің жүргізушісіне озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Қарсы көлік құралдары болмаған кезде рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Алдағы жеңіл автомобиль автобусты басып озып жатыр. ЖЖҚ 81-тармағының 5-тармақшасы басып озып немесе айналып өтіп жатқан көлік құралын басып озуға тыйым салады. Сондықтан қарсы келе жатқандар болмаса да, жүк автомобилінің жүргізушісіне басып озуға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли водителю грузового автомобиля совершить обгон?",
+  "options": [
+   "Разрешается",
+   "Разрешается, при отсутствии встречных транспортных средств",
+   "Запрещается."
+  ],
+  "explanation": "Легковой автомобиль впереди уже обгоняет автобус. Пункт 81, пп. 5 ПДД РК запрещает обгон транспортного средства, производящего обгон или объезд. Поэтому водителю грузового автомобиля обгонять нельзя, даже если встречных нет."
+ },
+ "en": {
+  "question": "Is the heavy goods vehicle driver allowed to overtake?",
+  "options": [
+   "Allowed",
+   "Allowed in the absence of oncoming vehicles",
+   "Prohibited."
+  ],
+  "explanation": "The car ahead is already overtaking the bus. Rule 81(5) bans overtaking a vehicle that is itself overtaking or going around an obstacle. So the truck driver may not overtake, even with no oncoming traffic."
+ }
+}

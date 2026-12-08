@@ -1,0 +1,31 @@
+{
+ "id": 740,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Көрсетілген қандай траектория бойынша Сізге қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек А және В траекториялар бойынша",
+   "Тек В және С траекториялар бойынша",
+   "Тек А және С траекториялар бойынша."
+  ],
+  "explanation": "4.1.4 «Тура немесе оңға жүру» белгісі тек осы бағыттарда жүруге рұқсат береді. «В» траекториясы — тура, «С» — оңға, ал «А» — солға, оған тыйым салынған."
+ },
+ "ru": {
+  "question": "По каким из указанных траекторий Вам разрешается продолжить движение?",
+  "options": [
+   "Только по траекториям «А» или «В»",
+   "Только по траекториям «В» или «С»",
+   "Только по траекториям «А» или «С»."
+  ],
+  "explanation": "Знак 4.1.4 «Движение прямо или направо» разрешает движение только в этих направлениях. Траектория «В» — прямо, «С» — направо, а «А» — налево, что запрещено."
+ },
+ "en": {
+  "question": "Along which of the indicated routes are you allowed to continue driving?",
+  "options": [
+   "Only along the routes - A or B",
+   "Only along the routes - B or C",
+   "Only along the routes - A or C."
+  ],
+  "explanation": "Sign 4.1.4 “Straight or right” permits travel only in these directions. Trajectory “B” is straight, “C” is right and “A” is left, which is prohibited."
+ }
+}

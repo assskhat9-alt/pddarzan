@@ -1,0 +1,31 @@
+{
+ "id": 795,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, жол қиылысын өтіп бара жатқан кезде,Сіз басшылыққа алуыңыз керек:",
+  "options": [
+   "Басымдық белгілері",
+   "Бағдаршам сигналдарымен",
+   "Екі нұсқа да дұрыс."
+  ],
+  "explanation": "ЖЖҚ 94-тармағы: жүру кезектілігі бағдаршам сигналдарымен анықталатын жол қиылысы реттелетін болып саналады. Онда басымдық белгілері әрекет етпейді және жүргізушілер бағдаршам сигналдарын басшылыққа алады. Басымдық белгілері тек бағдаршам сөніп тұрғанда немесе сары түспен жыпылықтағанда ғана қолданылады."
+ },
+ "ru": {
+  "question": "В данной ситуации, проезжая перекрёсток, Вы должны руководствоваться:",
+  "options": [
+   "Знаками приоритета",
+   "Сигналами светофора",
+   "Верны оба варианта."
+  ],
+  "explanation": "Пункт 94 ПДД РК: перекрёсток, где очерёдность движения определяется сигналами светофора, считается регулируемым. На нём знаки приоритета не действуют, и водители руководствуются сигналами светофора. Знаки приоритета применяются, только если светофор выключен или мигает жёлтым."
+ },
+ "en": {
+  "question": "In this situation, driving through the intersection, you should be guided by:",
+  "options": [
+   "Priority signs",
+   "Traffic lights",
+   "Both options are correct."
+  ],
+  "explanation": "Rule 94: an intersection where the order of movement is set by traffic lights is a regulated intersection. Priority signs do not apply there and drivers follow the lights. Priority signs apply only when the lights are off or flashing yellow."
+ }
+}

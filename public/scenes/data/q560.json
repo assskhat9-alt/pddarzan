@@ -1,0 +1,37 @@
+{
+ "id": 560,
+ "correctIndex": 4,
+ "kk": {
+  "question": "Ең жоғарғы рұқсат етілген салмағы 3,5 тоннадан асатын автобусты басқару кезінде қандай бағыт бойынша қозғалысты жалғастыруға болады?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе оңға",
+   "Тек тура немесе солға",
+   "Тек солға немесе кері бағытта",
+   "Тек тура, оңға немесе кері бағытта."
+  ],
+  "explanation": "4.4 «Жеңіл автомобильдердің жүруі» белгісі автобустарға кіруге рұқсат береді, сондықтан ол автобуспен келе жатқан Сізге кедергі емес. 5.7.1 белгісі қиылысатын жолдың оңға қарай бір жақты қозғалысы бар екенін көрсетеді, сондықтан солға бұрылу мүмкін емес. Емтихан жауабы бойынша тура, оңға жүруге немесе кері бұрылуға болады."
+ },
+ "ru": {
+  "question": "При управлении автобусом с разрешенной максимальной массой менее 3,5 тонн в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или направо",
+   "Только прямо или налево",
+   "Только налево или в обратном направлении",
+   "Только прямо, направо или в обратном направлении."
+  ],
+  "explanation": "Знак 4.4 «Движение легковых автомобилей» разрешает въезд автобусам, поэтому Вам на автобусе он не мешает. Знак 5.7.1 показывает, что пересекаемая дорога — с односторонним движением направо, поэтому поворот налево невозможен. По экзаменационному ответу можно ехать прямо, направо или развернуться."
+ },
+ "en": {
+  "question": "When driving a bus with a permitted maximum weight of less than 3.5 tons, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the right",
+   "Only in the forward direction or to the left",
+   "Only to the left or in the opposite direction",
+   "Only in the forward direction, to the right or in the opposite direction."
+  ],
+  "explanation": "Sign 4.4 “Passenger cars” allows buses, so it does not stop you in a bus. Sign 5.7.1 shows that the crossing road is one-way to the right, so a left turn is impossible. According to the exam answer you may go straight, right or make a U-turn."
+ }
+}

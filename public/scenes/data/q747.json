@@ -1,0 +1,31 @@
+{
+ "id": 747,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Егер \tСіздің \tқозғалыс \tбағытыңыздың \tжүру \tбөлігінде \tСізге \tқарсы \tқозғалатын автомобиль пайда болса, Сізге ұсынылады:",
+  "options": [
+   "Жылдамдықты арттыра отырып, автокөлікті оң жолақпен айналып өту",
+   "Қарсы автомобиль жүргізушісіне дыбыстық сигнал беру және тоқтату",
+   "Жылдамдықты төмендету, мүмкіндігінше оңға қарай қабылдау, қажет болған жағдайда тоқтау."
+  ],
+  "explanation": "Егер Сіздің жолағыңызбен қарсы автомобиль келе жатса, ең бастысы — маңдайдан соқтығысудан сақтану. ЖЖҚ 72-тармағы қауіп туындағанда жылдамдықты тоқтағанға дейін азайтуды талап етеді. Сондықтан жылдамдықты азайтып, барынша оңға шығып, қажет болса тоқтау керек."
+ },
+ "ru": {
+  "question": "Если \tна \tпроезжей \tчасти \tВашего \tнаправления \tдвижения \tпоявился \tавтомобиль, движущийся навстречу, Вам рекомендуется:",
+  "options": [
+   "Увеличив скорость, объехать автомобиль по правой полосе",
+   "Подать водителю встречного автомобиля звуковой сигнал и остановиться",
+   "Снизить \tскорость, \tпринять \tкак \tможно \tправее, \tа \tпри \tнеобходимости- остановиться."
+  ],
+  "explanation": "Если навстречу по Вашей полосе едет автомобиль, главное — избежать лобового столкновения. Пункт 72 ПДД РК требует при возникновении опасности снижать скорость вплоть до остановки. Поэтому нужно снизить скорость, принять как можно правее, а при необходимости остановиться."
+ },
+ "en": {
+  "question": "If a vehicle appears moving towards you on the carriageway of your traffic direction, you are recommended to:",
+  "options": [
+   "Increasing the speed, bypass the car along the right lane",
+   "Beep to the oncoming vehicle driver and stop",
+   "Reduce speed, take right as much as possible, and stop if required."
+  ],
+  "explanation": "If a car is coming towards you in your lane, the priority is to avoid a head-on collision. Rule 72 requires slowing down, if necessary to a stop, when danger arises. So slow down, keep as far right as possible and stop if necessary."
+ }
+}

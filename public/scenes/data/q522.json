@@ -1,0 +1,31 @@
+{
+ "id": 522,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге қай жерде тоқтау қажет?",
+  "options": [
+   "Жол белгісі",
+   "Темір жол өткелі шекарасының жанында",
+   "Көрсетілген орындардың кез келгенінде."
+  ],
+  "explanation": "Өткел арқылы поезд өтіп жатыр, сондықтан өткелге шығуға болмайды. ЖЖҚ 116-тармағы: жүргізуші стоп-сызықтың, 2.5 белгісінің немесе бағдаршамның, ал олар болмаса — теміржол өткелінің шекарасының жанында тоқтайды. Мұнда стоп-сызық та, бағдаршам да жоқ, сондықтан өткелдің шекарасында тоқтау керек."
+ },
+ "ru": {
+  "question": "В каком месте Вам необходимо остановиться?",
+  "options": [
+   "У дорожного знака",
+   "У границы железнодорожного переезда",
+   "В любом из указанных мест."
+  ],
+  "explanation": "Через переезд идёт поезд, поэтому выезжать на переезд нельзя. Пункт 116 ПДД РК: водитель останавливается у стоп-линии, знака 2.5 или светофора, а если их нет — у границы железнодорожного переезда. Здесь нет ни стоп-линии, ни светофора, поэтому останавливаться нужно у границы переезда."
+ },
+ "en": {
+  "question": "Where do you need to stop?",
+  "options": [
+   "At the road sign",
+   "At the border of the railway crossing",
+   "At any of the specified locations."
+  ],
+  "explanation": "A train is passing over the crossing, so you may not enter it. Rule 116: the driver stops at the stop line, sign 2.5 or the traffic light, and if there are none, at the boundary of the level crossing. There is neither a stop line nor a light here, so you stop at the boundary of the crossing."
+ }
+}

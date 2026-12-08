@@ -1,0 +1,31 @@
+{
+ "id": 360,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Тура \tбағыттағы \tқозғалысты \tжалғастырғысы \tкелетін \tқара \tтүсті \tавтомобильдің жүргізушісі:",
+  "options": [
+   "Бағдаршамның рұқсат беретін сигналын күтуі және белгіленген бағытта осы жолақтан қозғалысты жалғастыруы мүмкін",
+   "Осы бағыттағы бағдаршамның рұқсат беретін сигналына сәйкес оңға бұруы тиіс",
+   "Көрші жолаққа ауысып, бағдаршамның рұқсат беретін сигналын күте отырып, қозғалысты жалғастыруға болады."
+  ],
+  "explanation": "Мұнда қара автомобильдің жолағы тек оңға бұрылуға арналмаған, сондықтан тура жүргісі келетін жүргізуші жасыл бағыттауыш бойынша бұрылуға міндетті емес. Ол бағдаршамның негізгі рұқсат беретін сигналын күтіп, осы жолақтан тура жүруді жалғастыра алады (ЖЖҚ 24, 25-тармақтары)."
+ },
+ "ru": {
+  "question": "Водитель \tтемного \tавтомобиля, \tнамеревающийся \tпродолжить \tдвижение \tв \tпрямом направлении:",
+  "options": [
+   "Может дождаться разрешающего сигнала светофора и продолжить движение с этой полосы в намеченном направлении",
+   "Должен повернуть направо, согласно разрешающему сигналу светофора в данном направлении",
+   "Может перестроиться на соседнюю полосу и, дождавшись разрешающего сигнала светафора, продолжить движение."
+  ],
+  "explanation": "Здесь полоса тёмного автомобиля не предназначена только для поворота направо, поэтому водитель, который хочет ехать прямо, не обязан поворачивать по зелёной стрелке. Он может дождаться основного разрешающего сигнала светофора и продолжить движение прямо с этой полосы (пп. 24, 25 ПДД РК)."
+ },
+ "en": {
+  "question": "The dark car driver, intending to continue driving in the forward direction:",
+  "options": [
+   "Can wait for the permissive signal of the traffic light and continue driving from this lane in the intended direction",
+   "Should turn right, according to the permissive signal of the traffic light in this direction",
+   "Can change to the next lane, and continue driving after permissive signal of the traffic light."
+  ],
+  "explanation": "Here the dark car’s lane is not reserved for right turns only, so a driver wishing to go straight need not turn on the green arrow. They may wait for the main green signal and continue straight from this lane (Rules 24 and 25)."
+ }
+}

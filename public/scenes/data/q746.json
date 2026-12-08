@@ -1,0 +1,31 @@
+{
+ "id": 746,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Жаяу \tжүргіншілер \tөткелінде \tжаяу \tжүргіншілер \tболмаған \tкезде \tрұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 81-тармағының 3-тармақшасы жаяу жүргіншілер өткелдерінде тек онда жаяу жүргіншілер болғанда ғана басып озуға тыйым салады. Сондықтан өткелде жаяу жүргіншілер болмаса және басып озудың басқа шарттары сақталса, басып озуға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам совершить обгон?",
+  "options": [
+   "Разрешается",
+   "Разрешается при отсутствии пешеходов на пешеходном переходе",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 81, пп. 3 ПДД РК запрещает обгон на пешеходных переходах только при наличии на них пешеходов. Поэтому обогнать можно, если на переходе пешеходов нет и другие условия обгона соблюдены."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake?",
+  "options": [
+   "Allowed",
+   "Allowed in the absence of pedestrians at a pedestrian crossing",
+   "Prohibited."
+  ],
+  "explanation": "Rule 81(3) bans overtaking on pedestrian crossings only when there are pedestrians on them. So you may overtake if there are no pedestrians on the crossing and the other conditions for overtaking are met."
+ }
+}

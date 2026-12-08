@@ -1,0 +1,31 @@
+{
+ "id": 46,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сіз бұл жағдайда не істейсіз?",
+  "options": [
+   "Көршілес қозғалыс жолағына ауысып, белгіленген бағытта жүруді жалғастырыңыз",
+   "Қарсы қозғалыстың жүру бөлігіне шыға отырып, белгіленген бағытта қозғалысты жалғастырыңыз",
+   "Әрі қарай қозғалуға тыйым салынады."
+  ],
+  "explanation": "Алда жол жұмыстары жүріп жатыр (1.23 белгісі), ал сары түсті 5.34.1 «Басқа жүру бөлігіне қайта құрылудың алдын ала көрсеткіші» белгісі бөлу жолағы бар жолда жабық учаскені айналып өту бағытын көрсетеді. Оған сәйкес қарсы жүруге арналған сол жақ жүру бөлігіне өтіп, белгіленген бағытта жүруді жалғастыру керек."
+ },
+ "ru": {
+  "question": "Как Вы поступите в данной ситуации?",
+  "options": [
+   "Продолжите движение в намеченном направлении, перестроившись на соседнюю полосу движения",
+   "Продолжите движение в намеченном направлении с выездом на проезжую часть встречного движения",
+   "Дальнейшее движение запрещено."
+  ],
+  "explanation": "Впереди дорожные работы (знак 1.23), а жёлтый знак 5.34.1 «Предварительный указатель перестроения на другую проезжую часть» показывает направление объезда закрытого участка на дороге с разделительной полосой. По нему нужно перейти на левую проезжую часть, предназначенную для встречного движения, и продолжить движение в намеченном направлении."
+ },
+ "en": {
+  "question": "What will be your actions in this situation?",
+  "options": [
+   "Continue driving in the intended direction, changing your line to the next lane.",
+   "Continue driving in the intended direction, moving to the carriageway of oncoming traffic",
+   "No further movement allowed."
+  ],
+  "explanation": "There are road works ahead (sign 1.23), and the yellow sign 5.34.1 “Advance sign for changing to the other carriageway” shows the detour around the closed section of a divided road. Follow it onto the left carriageway, normally used by oncoming traffic, and continue in your direction."
+ }
+}

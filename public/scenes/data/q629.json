@@ -1,0 +1,28 @@
+{
+ "id": 629,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жеңіл автомобильдерді басқара отырып, Сіз:",
+  "options": [
+   "Жүк автомобиліне жол беріңіз",
+   "Бірінші болып жүріңіз."
+  ],
+  "explanation": "Кедергі — тұрған автомобиль — қарсы жақта. ЖЖҚ 83-тармағы: қарсы жүру қиындаса, өз жағында кедергі бар жүргізуші жол береді. Сондықтан қарсы келе жатқан жүк көлігі жол береді, ал Сіз бірінші өтесіз."
+ },
+ "ru": {
+  "question": "Управляя легковым автомобилем, Вы:",
+  "options": [
+   "Уступите дорогу грузовому автомобилю",
+   "Проедете первым."
+  ],
+  "explanation": "Препятствие — стоящий автомобиль — находится на встречной стороне. Пункт 83 ПДД РК: если встречный разъезд затруднён, дорогу уступает водитель, на стороне которого имеется препятствие. Поэтому уступает встречный грузовик, а Вы проезжаете первым."
+ },
+ "en": {
+  "question": "When driving a motor-car, you are:",
+  "options": [
+   "Give way to the heavy goods vehicle",
+   "Pass first."
+  ],
+  "explanation": "The obstacle, a stationary vehicle, is on the oncoming side. Rule 83: when passing oncoming traffic is difficult, the driver with the obstacle on their side gives way. So the oncoming truck gives way and you go first."
+ }
+}

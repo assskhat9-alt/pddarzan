@@ -1,0 +1,31 @@
+{
+ "id": 748,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Мотоцикл артынан қозғалғанда, Сізге ұсынылады:",
+  "options": [
+   "Қашықтықты азайту",
+   "Қашықтықты ұлғайту",
+   "Бір жолақ бойымен мотоциклмен қатар жүру."
+  ],
+  "explanation": "Мотоцикл кенет тежеуі немесе әсіресе тегіс емес жолда тұрақтылығын жоғалтуы мүмкін, ал оның тежеу жолы автомобильдікінен қысқа. ЖЖҚ 69-тармағы соқтығысудан сақтайтын арақашықтықты сақтауды талап етеді, сондықтан мотоциклдің артында оны ұлғайту ұсынылады."
+ },
+ "ru": {
+  "question": "При движении за мотоциклом Вам рекомендуется:",
+  "options": [
+   "Уменьшить дистанцию",
+   "Увеличить дистанцию",
+   "Двигаться рядом с мотоциклом по одной и той же полосе."
+  ],
+  "explanation": "Мотоцикл может резко затормозить или потерять устойчивость, особенно на неровной дороге, а тормозной путь у него короче, чем у автомобиля. Пункт 69 ПДД РК требует соблюдать дистанцию, позволяющую избежать столкновения, поэтому за мотоциклом её рекомендуется увеличить."
+ },
+ "en": {
+  "question": "When driving behind a motorcycle, you are recommended:",
+  "options": [
+   "Reduce the distance",
+   "Increase the distance",
+   "Drive next to the motorcycle along the same lane."
+  ],
+  "explanation": "A motorcycle may brake sharply or lose stability, especially on an uneven road, and it stops in a shorter distance than a car. Rule 69 requires a distance that avoids a collision, so it is advisable to increase it behind a motorcycle."
+ }
+}

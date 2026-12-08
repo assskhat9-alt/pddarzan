@@ -1,0 +1,31 @@
+{
+ "id": 369,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Көк жеңіл автомобилінің жүргізушісі белгіленген тұрақтың Ережелерін бұзады ма?",
+  "options": [
+   "Бұзады",
+   "Егер жүру бөлігінің ені 3 метрден кем болса, бұзбайды",
+   "Бұзбайды."
+  ],
+  "explanation": "7.6 тақтайшасы бар 5.15 «Тұрақ орны» белгісі тұраққа қою тәсілін — тротуарға шығып қоюды көрсетеді. Көк автомобиль дәл тақтайшада бейнеленгендей қойылған, сондықтан ол тұрақ қағидасын бұзбайды."
+ },
+ "ru": {
+  "question": "Нарушает ли водитель синего легкового автомобиля установленные правила стоянки?",
+  "options": [
+   "Нарушает",
+   "Не нарушает, если ширина проезжей части менее 3 метров",
+   "Не нарушает."
+  ],
+  "explanation": "Знак 5.15 «Место стоянки» с табличкой 7.6 указывает способ постановки на стоянку — с заездом на тротуар. Синий автомобиль поставлен именно так, как изображено на табличке, поэтому правила стоянки он не нарушает."
+ },
+ "en": {
+  "question": "Does the blue motor-car driver violate the established parking rules?",
+  "options": [
+   "Violate",
+   "Does not violate if the carriageway width is less than 3 meters",
+   "Does not violate."
+  ],
+  "explanation": "Sign 5.15 “Parking” with plate 7.6 shows the parking method — partly on the sidewalk. The blue car is parked exactly as the plate shows, so it is not breaking the parking rules."
+ }
+}

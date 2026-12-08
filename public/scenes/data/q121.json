@@ -1,0 +1,31 @@
+{
+ "id": 121,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жеңіл машинаны басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер жеңіл автомобиль жүргізушісі жылдамдықты 30 км/сағ дейін төмендеткен жағдайда рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Ортасында 1.11 сызығы салынған: Сіздің жолағыңыз жағынан тұтас, қарсы жолақ жағынан үзік. 1.11 сызығын үзік жағынан, ал тұтас жағынан тек басып озуды немесе айналып өтуді аяқтаған кезде ғана кесіп өтуге болады (ЖЖҚ 2-қосымшасы). Тұтас сызықты кесіп өтіп, басып озуды бастауға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам совершить обгон легкового автомобиля?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если водитель легкового автомобиля снизил скорость до 30 км/час",
+   "Запрещается."
+  ],
+  "explanation": "Посередине нанесена линия 1.11: сплошная со стороны Вашей полосы и прерывистая со стороны встречной. Линию 1.11 разрешается пересекать со стороны прерывистой, а со стороны сплошной — только при завершении обгона или объезда (приложение 2 к ПДД РК). Начинать обгон, пересекая сплошную, нельзя."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake the motor-car?",
+  "options": [
+   "Allowed",
+   "Allowed, if the motor-car driver lowered his speed to 30 km/h",
+   "Prohibited."
+  ],
+  "explanation": "Line 1.11 runs down the middle: solid on your side and broken on the oncoming side. Line 1.11 may be crossed from the broken side, and from the solid side only when completing an overtake or going around an obstacle (Appendix 2 to the Rules). You may not start overtaking by crossing the solid line."
+ }
+}

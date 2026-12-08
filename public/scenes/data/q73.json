@@ -1,0 +1,28 @@
+{
+ "id": 73,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, солға бұрылған кезде Сіз:",
+  "options": [
+   "Бірінші болып жүріңіз",
+   "Трамвайға жол беріңіз."
+  ],
+  "explanation": "ЖЖҚ 97-тармағы: бағдаршам сигналдары трамвайға және рельссіз көлік құралдарына бір мезгілде жүруге рұқсат етсе, трамвай жүру бағытына қарамастан басым болады. Трамвай да, Сіз де рұқсат беретін сигналмен жүріп келесіздер, сондықтан солға бұрылғанда трамвайға жол беру керек."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте налево, Вы:",
+  "options": [
+   "Проедете первым",
+   "Уступите дорогу трамваю."
+  ],
+  "explanation": "Пункт 97 ПДД РК: если сигналы светофора разрешают движение одновременно трамваю и безрельсовым транспортным средствам, трамвай имеет преимущество независимо от направления его движения. Трамвай и Вы движетесь на разрешающий сигнал, поэтому, поворачивая налево, нужно уступить трамваю."
+ },
+ "en": {
+  "question": "In this situation, when turning left, you are:",
+  "options": [
+   "Pass first",
+   "Give way to the tram."
+  ],
+  "explanation": "Rule 97: when the lights allow trams and trackless vehicles to move at the same time, the tram has priority whatever its direction. Both the tram and you are moving on a green signal, so when turning left you must give way to the tram."
+ }
+}

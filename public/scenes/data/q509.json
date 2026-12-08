@@ -1,0 +1,34 @@
+{
+ "id": 509,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Солға бұрылған кезде, Сіз жол бересіз:",
+  "options": [
+   "Тек трамвайға",
+   "Жарқылдауық маягі және арнайы дыбыс сигналы қосылған автомобильге ғана",
+   "Тек мотоциклге",
+   "Ешкімге."
+  ],
+  "explanation": "7.13 тақтайшасы басты жолдың солға бұрылатынын көрсетеді, ал Сіз сол жолмен бұрыласыз. Трамвай мен мотоцикл екінші дәрежелі жолдарда және Сізге жол береді (ЖЖҚ 101-тармағы). Бірақ шамшырағы мен дыбыстық сигналы қосулы жедел жәрдем көлігіне әрдайым жол беру керек (41-тармақ)."
+ },
+ "ru": {
+  "question": "При повороте налево Вы уступите:",
+  "options": [
+   "Только трамваю",
+   "Только автомобилю с включенным проблесковым маячком и специальным звуковым сигналом",
+   "Только мотоциклу",
+   "Никому."
+  ],
+  "explanation": "Табличка 7.13 показывает, что главная дорога поворачивает налево, и Вы поворачиваете по ней. Трамвай и мотоцикл находятся на второстепенных дорогах и уступают Вам (п. 101 ПДД РК). Но автомобилю скорой помощи с включёнными маячком и звуковым сигналом нужно уступить всегда (п. 41)."
+ },
+ "en": {
+  "question": "When turning left, you give way:",
+  "options": [
+   "Only to the tram",
+   "Only to the vehicle with a siren light and a special sound signal on",
+   "Only to the motorcycle",
+   "To anyone."
+  ],
+  "explanation": "Plate 7.13 shows that the main road turns left and you are turning along it. The tram and the motorcycle are on secondary roads and give way to you (Rule 101). But the ambulance with flashing lights and a siren must always be given way (Rule 41)."
+ }
+}

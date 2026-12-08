@@ -1,0 +1,31 @@
+{
+ "id": 639,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Жеңіл автомобилін басқара отырып, Сізге көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тек тәуліктің жарық уақытында рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Елді мекенде трамвай жолы жоқ, әр бағытта бір жолағы бар жолда сол жақта да тоқтауға жол беріледі (ЖЖҚ 84-тармағы). 4.7 белгісі тек ең төменгі жүру жылдамдығын шектейді және тоқтауға тыйым салмайды. Сондықтан сол жақта тоқтауға болады."
+ },
+ "ru": {
+  "question": "При управлении легковым автомобилем разрешается ли Вам остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Разрешается, только в светлое время суток",
+   "Запрещается."
+  ],
+  "explanation": "В населённом пункте на дороге с одной полосой для каждого направления без трамвайных путей остановка допускается и на левой стороне (п. 84 ПДД РК). Знак 4.7 ограничивает только минимальную скорость движения и остановку не запрещает. Поэтому остановиться слева можно."
+ },
+ "en": {
+  "question": "When driving a motor-car, are you allowed to stop at the indicated location?",
+  "options": [
+   "Allowed",
+   "Allowed, during daylight hours only",
+   "Prohibited."
+  ],
+  "explanation": "In a built-up area, on a road with one lane each way and no tram tracks, stopping is allowed on the left side too (Rule 84). Sign 4.7 limits only the minimum driving speed and does not ban stopping. So you may stop on the left."
+ }
+}

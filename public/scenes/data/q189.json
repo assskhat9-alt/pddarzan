@@ -1,0 +1,31 @@
+{
+ "id": 189,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "5 минутқа дейін рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жүру бөлігінің жиегінде 1.4 сары тұтас сызығы салынған. Ол тоқтауға тыйым салынған жерлерді белгілейді (ЖЖҚ 2-қосымшасы), сондықтан мұнда қысқа уақытқа да тоқтауға болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Разрешается до 5 минут",
+   "Запрещается."
+  ],
+  "explanation": "У края проезжей части нанесена жёлтая сплошная линия 1.4. Она обозначает места, где запрещена остановка (приложение 2 к ПДД РК), поэтому останавливаться здесь нельзя даже на короткое время."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to stop at the specified location?",
+  "options": [
+   "Allowed",
+   "Allowed, up to 5 minutes",
+   "Prohibited."
+  ],
+  "explanation": "A yellow solid line 1.4 runs along the edge of the road. It marks places where stopping is prohibited (Appendix 2 to the Rules), so you may not stop here even briefly."
+ }
+}

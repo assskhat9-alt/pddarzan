@@ -1,0 +1,31 @@
+{
+ "id": 506,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек солға немесе оңға",
+   "Тек солға немесе кері бағытта",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Қызыл сигнал жанып тұр, ал қосымша секциялардағы бағыттауыштар қосылмаған. Қызыл сигнал жүруге тыйым салады (ЖЖҚ 24-тармағы), ал сөніп тұрған қосымша секция бағыттауыш бағытында жүруге тыйым салады (25-тармақ). Сондықтан барлық бағытта жүруге тыйым салынады."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только налево или направо",
+   "Только налево или в обратном направлении",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Горит красный сигнал, а стрелки в дополнительных секциях не включены. Красный сигнал запрещает движение (п. 24 ПДД РК), а выключенная дополнительная секция запрещает движение в направлении стрелки (п. 25). Поэтому движение запрещено во всех направлениях."
+ },
+ "en": {
+  "question": "In which directions are you allowed to driving?",
+  "options": [
+   "Only to the left or to the right",
+   "Only to the left or in the opposite direction",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The red light is on and the arrows in the additional sections are not lit. Red forbids movement (Rule 24), and an unlit additional section forbids movement in its arrow’s direction (Rule 25). So movement is prohibited in all directions."
+ }
+}

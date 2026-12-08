@@ -1,0 +1,31 @@
+{
+ "id": 765,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сұр \tжеңіл \tавтомобиль \tжүргізушісінің \tбір \tжаққа \tсозылған \tсол \tқолы \tСізге \tнені хабарлайды?",
+  "options": [
+   "Тура бағытта қозғалысты жалғастыру туралы",
+   "Жеңіл автомобильге жол беру үшін өзінің тоқтауы туралы",
+   "Солға бұрылу немесе бұрылысты орындауы туралы."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: бүйірге созылған сол қол — сол жаққа маневр жасау сигналы. Сол жаққа маневр — солға бұрылу немесе кері бұрылу, сондықтан сұр автомобильдің жүргізушісі дәл осындай ниет туралы хабарлайды."
+ },
+ "ru": {
+  "question": "О чём информирует Вас вытянутая в сторону левая рука водителя серого легкового автомобиля?",
+  "options": [
+   "О продолжении движения в прямом направлении",
+   "О своей остановке, чтобы уступить дорогу легковому автомобилю",
+   "О намерении повернуть налево либо выполнить разворот."
+  ],
+  "explanation": "Пункт 48 ПДД РК: вытянутая в сторону левая рука — сигнал манёвра влево. Манёвр влево — это поворот налево или разворот, поэтому водитель серого автомобиля сообщает именно о таком намерении."
+ },
+ "en": {
+  "question": "What does the left hand of the gray motor-car driver inform you about?",
+  "options": [
+   "About the driving continuation in the forward direction",
+   "About the stop, to give way to a motor-car",
+   "About the intention to turn left or make a U-turn."
+  ],
+  "explanation": "Rule 48: the left arm stretched out is the signal for a manoeuvre to the left. A manoeuvre to the left is a left turn or a U-turn, so the grey car’s driver is signalling such an intention."
+ }
+}

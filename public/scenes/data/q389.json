@@ -1,0 +1,31 @@
+{
+ "id": 389,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге ең шеткі сол жолаққа шығуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Автобусты басып озу үшін ғана рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Бұл — үш жолағы бар екі жақты қозғалысты жол. ЖЖҚ 62-тармағы: мұндай жолдарда қарсы қозғалысқа арналған шеткі сол жақ жолаққа шығуға тыйым салынады. Ол арқылы ЖКО-ны айналып өтуге немесе автобусты басып озуға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выехать на крайнюю левую полосу?",
+  "options": [
+   "Разрешается",
+   "Разрешается только для обгона автобуса",
+   "Запрещается."
+  ],
+  "explanation": "Это дорога с двусторонним движением, имеющая три полосы. Пункт 62 ПДД РК: на таких дорогах выезжать на крайнюю левую полосу, предназначенную для встречного движения, запрещается. Объезжать ДТП или обгонять автобус по ней нельзя."
+ },
+ "en": {
+  "question": "Are you allowed to move to the left-hand lane?",
+  "options": [
+   "Allowed",
+   "Allowed only for overtaking the bus",
+   "Prohibited."
+  ],
+  "explanation": "This is a two-way road with three lanes. Rule 62: on such roads entering the extreme left lane, intended for oncoming traffic, is prohibited. You may not go around the accident or overtake the bus in it."
+ }
+}

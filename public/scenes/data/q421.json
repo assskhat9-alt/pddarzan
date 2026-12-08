@@ -1,0 +1,31 @@
+{
+ "id": 421,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге оңға бұрылуға рұқсат етіледі ме?",
+  "options": [
+   "Тыйым салынады",
+   "Бағдаршамның қосымша секциясына рұқсат беру сигналын қосқаннан кейін ғана рұқсат етіледі",
+   "Рұқсат етіледі."
+  ],
+  "explanation": "Бағдаршамда қазір сөніп тұрған оңға бағыттауышы бар қосымша секция бар. Қосымша секцияның сөніп тұрған сигналы бағыттауыш көрсеткен бағытта жүруге тыйым салуды білдіреді (ЖЖҚ 25-тармағы). Оңға тек осы бағыттауыш жанғаннан кейін ғана бұрылуға болады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить поворот направо?",
+  "options": [
+   "Запрещается",
+   "Разрешается, \tтолько \tпосле \tвключения \tразрешающего \tсигнала \tв дополнительной секции светофора",
+   "Разрешается."
+  ],
+  "explanation": "Светофор имеет дополнительную секцию со стрелкой направо, которая сейчас выключена. Выключенный сигнал дополнительной секции означает запрещение движения в направлении, указанном стрелкой (п. 25 ПДД РК). Поворачивать направо можно только после включения этой стрелки."
+ },
+ "en": {
+  "question": "Are you allowed to turn right?",
+  "options": [
+   "Prohibited",
+   "Allowed only after the permissive signal in the additional section of the traffic light is on",
+   "Allowed."
+  ],
+  "explanation": "The traffic light has an additional section with a right arrow, which is currently off. An unlit additional section means movement in the arrow’s direction is prohibited (Rule 25). You may turn right only after this arrow lights up."
+ }
+}

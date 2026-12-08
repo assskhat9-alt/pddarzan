@@ -1,0 +1,28 @@
+{
+ "id": 272,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл \tжағдайда, \tкөрсетілген \tжол \tқиылысында \tбелгіленген \tбағытта \tжүріп \tөту артықшылығыңыз бар ма?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Басымдық белгілері жоқ, бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді. Сіздің оң жағыңызда ешкім жоқ, ал сол жақтағы автомобиль Сізге жол беруі тиіс, сондықтан басымдық Сізде."
+ },
+ "ru": {
+  "question": "В данной ситуации имеете ли Вы преимущество проезда в намеченном направлении на указанном перекрёстке?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Знаков приоритета нет, это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: водитель уступает дорогу транспортным средствам, приближающимся справа. Справа от Вас никого нет, а автомобиль слева должен уступить Вам, поэтому преимущество у Вас."
+ },
+ "en": {
+  "question": "In this situation, do you have the passing priority in the intended direction at the indicated intersection?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "There are no priority signs, so this is an intersection of equal roads. Rule 103: the driver gives way to vehicles approaching from the right. There is nobody on your right, and the car on the left must give way to you, so you have priority."
+ }
+}

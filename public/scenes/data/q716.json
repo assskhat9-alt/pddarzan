@@ -1,0 +1,31 @@
+{
+ "id": 716,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз жаяу жүргіншілер өткелінен кейін кептеліс болған жағдайда не істеу керексіз?",
+  "options": [
+   "Жаяу жүргіншілер өткеліне дейін 5 метрден жақын емес тоқтау",
+   "Жаяу жүргіншілер жолында тоқтау",
+   "Жаяу жүргіншілер жолының алдында тікелей тоқтау."
+  ],
+  "explanation": "ЖЖҚ 109-тармағы: жаяу жүргіншілер өткелінен кейін жүргізушіні өткелде тоқтауға мәжбүрлейтін кептеліс болса, өткелге кіруге тыйым салынады. Сондықтан өткелдің дәл алдында тоқтап, оны алмау керек."
+ },
+ "ru": {
+  "question": "В данной ситуации как Вы должны поступить, если за пешеходным переходом образовался затор?",
+  "options": [
+   "Остановиться не ближе 5 метров до пешеходного перехода",
+   "Остановиться на пешеходном переходе",
+   "Остановиться непосредственно перед пешеходным переходом."
+  ],
+  "explanation": "Пункт 109 ПДД РК: запрещается въезжать на пешеходный переход, если за ним образовался затор, который вынудит водителя остановиться на переходе. Поэтому нужно остановиться непосредственно перед переходом и не занимать его."
+ },
+ "en": {
+  "question": "In this situation, what should you do if there is a traffic jam behind a pedestrian crossing?",
+  "options": [
+   "Stop no closer than 5 meters prior to the pedestrian crossing",
+   "Stop on the pedestrian crossing",
+   "Stop immediately prior to the pedestrian crossing."
+  ],
+  "explanation": "Rule 109: you must not drive onto a pedestrian crossing if a jam beyond it would force you to stop on the crossing. So stop right before the crossing and keep it clear."
+ }
+}

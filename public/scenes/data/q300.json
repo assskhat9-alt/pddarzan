@@ -1,0 +1,31 @@
+{
+ "id": 300,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге тракторды басып озуға рұқсат етіледі:",
+  "options": [
+   "Теміржол өткелінде",
+   "Темір жол өткелінің артында",
+   "Темір жол өткелі алдында 100 метр жақын қашықтықта."
+  ],
+  "explanation": "ЖЖҚ 81-тармағының 4-тармақшасы теміржол өткелдерінде және олардың алдында 100 метрден жақын жерде басып озуға тыйым салады. Трактор өткелдің дәл жанында, сондықтан басып озуды тек өткелден кейін бастауға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации Вам разрешается начать обгон трактора:",
+  "options": [
+   "На железнодорожном переезде",
+   "За железнодорожным переездом",
+   "На расстоянии ближе 100 метров перед железнодорожным переездом."
+  ],
+  "explanation": "Пункт 81, пп. 4 ПДД РК запрещает обгон на железнодорожных переездах и ближе 100 метров перед ними. Трактор уже у самого переезда, поэтому начать обгон можно только после переезда."
+ },
+ "en": {
+  "question": "In this situation, you are allowed to start overtaking the tractor:",
+  "options": [
+   "At the railway crossing",
+   "After the railway crossing",
+   "At a distance closer than 100 meters before the railway crossing."
+  ],
+  "explanation": "Rule 81(4) bans overtaking on level crossings and within 100 metres before them. The tractor is right at the crossing, so you may start overtaking only after the crossing."
+ }
+}

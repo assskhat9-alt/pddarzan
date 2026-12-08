@@ -1,0 +1,28 @@
+{
+ "id": 49,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жүк автомобилін басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 81-тармағының 2-тармақшасы реттелмейтін жол қиылыстарында бағытын өзгертетін басты жолмен және басты болып табылмайтын жолмен жүргенде басып озуға тыйым салады. Мұнда Сіз тура бағытталған басты жолмен (2.1 белгісі) келе жатырсыз, қарсы жолақ бос. Сондықтан жүк көлігін басып озуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам выполнить обгон грузового автомобиля?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 81, пп. 2 ПДД РК запрещает обгон на нерегулируемых перекрёстках при движении по главной дороге, меняющей направление, и по дороге, не являющейся главной. Здесь Вы едете по главной дороге (знак 2.1), которая идёт прямо, встречная полоса свободна. Поэтому обгон грузовика разрешается."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake a heavy goods vehicle?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 81(2) bans overtaking at unregulated intersections when driving on a main road that changes direction, or on a road that is not the main one. Here you are on a main road (sign 2.1) that goes straight on, and the oncoming lane is clear. So overtaking the truck is allowed."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 439,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Жеңіл автомобиль жүргізушісі қандай маневр жасайды?",
+  "options": [
+   "Айналып өту",
+   "Басып озу",
+   "Озық жүру",
+   "Орын ауыстыру."
+  ],
+  "explanation": "Қатар ауыстыру — бастапқы бағытты сақтай отырып, алып тұрған жүру жолағын ауыстыру (ЖЖҚ 1-тармағы, 41-тармақша). Жеңіл автомобиль автобусты басып озбай және кедергіні айналып өтпей көрші жолаққа өтіп жатыр, сондықтан ол қатар ауыстырады."
+ },
+ "ru": {
+  "question": "Какой маневр выполняет водитель легкового автомобиля?",
+  "options": [
+   "Объезд",
+   "Обгон",
+   "Опережение",
+   "Перестроение."
+  ],
+  "explanation": "Перестроение — это смена занимаемой полосы движения с сохранением первоначального направления (п. 1, пп. 41 ПДД РК). Легковой автомобиль переходит в соседнюю полосу, не обгоняя автобус и не объезжая препятствие, поэтому он выполняет перестроение."
+ },
+ "en": {
+  "question": "What maneuver is performed by the motor-car driver?",
+  "options": [
+   "Bypass",
+   "Overtaking",
+   "Passing",
+   "Lane-change."
+  ],
+  "explanation": "A lane change is moving to another lane while keeping the original direction (Rule 1(41)). The car moves into the next lane without overtaking the bus or going around an obstacle, so it is changing lanes."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 333,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда оңға бұрылған кезде Сіз жүк көлігіне жол беруге міндеттісіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Бұл — маңызы бірдей жолдардың қиылысы. Жүк көлігі Сізге сол жақтан жақындап келеді, ал ол үшін Сіз оң жақтағы кедергісіз, сондықтан ол Сізге жол беруі тиіс (ЖЖҚ 103-тармағы). Сонымен қатар оңға бұрылғанда Сіз жақын жолаққа шығасыз және оның жолын кеспейсіз."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tдолжны \tли \tВы \tуступить \tдорогу \tгрузовому \tавтомобилю \tпри повороте направо?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Это перекрёсток равнозначных дорог. Грузовик приближается к Вам слева, а для него Вы — помеха справа, поэтому он должен уступить Вам (п. 103 ПДД РК). Кроме того, поворачивая направо, Вы занимаете ближнюю полосу и не пересекаете его путь."
+ },
+ "en": {
+  "question": "In this situation, should you give way to the heavy goods vehicle when turning right?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "This is an intersection of equal roads. The truck approaches from your left and you are on its right, so it must give way to you (Rule 103). Besides, turning right you take the near lane and do not cross its path."
+ }
+}

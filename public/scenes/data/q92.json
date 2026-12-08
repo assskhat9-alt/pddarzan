@@ -1,0 +1,31 @@
+{
+ "id": 92,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жүк көлігін басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер басып озу темір жол өткелінен 100 метр бұрын аяқталса, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 81-тармағының 4-тармақшасы теміржол өткелдерінде және олардың алдында жүз метрден жақын жерде басып озуға тыйым салады. 1.2 белгісі алдағы өткел туралы ескертеді. Жүк көлігін басып озу тек ол өткелге 100 м-ден жақын келмей аяқталатын болса ғана рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам обогнать грузовой автомобиль?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если обгон будет завершён за 100 метров до железнодорожного переезда",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 81, пп. 4 ПДД РК запрещает обгон на железнодорожных переездах и ближе 100 метров перед ними. Знак 1.2 предупреждает о переезде впереди. Обгонять грузовик можно, только если обгон будет завершён не ближе 100 м до переезда."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake a heavy goods vehicle?",
+  "options": [
+   "Allowed",
+   "Allowed if overtaking is completed 100 meters before the railway crossing",
+   "Prohibited."
+  ],
+  "explanation": "Rule 81(4) bans overtaking on level crossings and within 100 metres before them. Sign 1.2 warns of a crossing ahead. You may overtake the truck only if you will finish no closer than 100 m to the crossing."
+ }
+}

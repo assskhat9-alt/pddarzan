@@ -1,0 +1,31 @@
+{
+ "id": 109,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Мотоцикл жүргізушісінің қолымен берілген бұл сигнал нені білдіреді?",
+  "options": [
+   "Жеңіл автокөлікті өткізу үшін тоқтайтыны туралы",
+   "Тура бағытта қозғалысты жалғастыруы туралы",
+   "Оңға бұрылуы туралы."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: оңға маневр жасау сигналы — оң жақ бұрылыс көрсеткішінің қосылуы, бүйірге созылған оң қол немесе бүйірге созылып, шынтақтан тік бұрышпен жоғары бүгілген сол қол. Мотоциклші бүгілген сол қолын көтерді, яғни оңға бұрылғалы жатыр."
+ },
+ "ru": {
+  "question": "Что означает данный сигнал рукой мотоциклиста?",
+  "options": [
+   "О намерении остановиться, чтобы пропустить легковой автомобиль",
+   "О намерении продолжить движение в прямом направлении",
+   "О намерении повернуть направо."
+  ],
+  "explanation": "Пункт 48 ПДД РК: сигналом манёвра вправо является включённый правый указатель поворота, вытянутая в сторону правая рука либо левая рука, вытянутая в сторону и согнутая в локте под прямым углом вверх. Мотоциклист поднял согнутую левую руку, то есть собирается повернуть направо."
+ },
+ "en": {
+  "question": "What does this hand signal of a motorcycle driver mean?",
+  "options": [
+   "An intention to stop to pass the motor-car",
+   "An intention to move in the forward direction",
+   "An intention to turn left."
+  ],
+  "explanation": "Rule 48: the signal for a manoeuvre to the right is the right indicator, the right arm stretched out, or the left arm stretched out and bent upward at a right angle at the elbow. The motorcyclist has raised a bent left arm, so they intend to turn right."
+ }
+}

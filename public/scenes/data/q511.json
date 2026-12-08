@@ -1,0 +1,34 @@
+{
+ "id": 511,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе оңға",
+   "Тек оңға",
+   "Барлық бағыттарда қозғалуға тыйым салынады."
+  ],
+  "explanation": "Бағдаршамның негізгі сигналы қызыл, ал қосымша секцияда оңға бағытталған жасыл бағыттауыш жанып тұр. ЖЖҚ 25-тармағы: бағыттауыш-сигнал тек көрсетілген бағытта жүруге рұқсат береді. Сондықтан басқа бағыттардағы көлік құралдарына жол беріп (96-тармақ), тек оңға бұрылуға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или направо",
+   "Только направо",
+   "Запрещается движение во всех направлениях."
+  ],
+  "explanation": "Основной сигнал светофора красный, а в дополнительной секции горит зелёная стрелка направо. Пункт 25 ПДД РК: сигнал-стрелка разрешает движение только в указанном направлении. Поэтому можно только повернуть направо, уступив транспортным средствам с других направлений (п. 96)."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the right",
+   "Only to the right",
+   "Traffic is prohibited in all directions."
+  ],
+  "explanation": "The main signal is red and a green right arrow is lit in the additional section. Rule 25: an arrow signal permits movement only in its direction. So you may only turn right, giving way to vehicles from other directions (Rule 96)."
+ }
+}

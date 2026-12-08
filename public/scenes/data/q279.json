@@ -1,0 +1,31 @@
+{
+ "id": 279,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, қатты бүйірлі жел кезінде жеңіл автомобиль жүргізушісіне қажет:",
+  "options": [
+   "Жылдам \tашық \tжер \tучаскесін \tөту \tүшін \tжол \tбелгісі \tталаптарына \tсәйкес жылдамдықты 90 км/сағ дейін арттыру",
+   "Жылдамдықты төмендету, мүмкіндігінше жолдың ортасына жылжу және екі қолмен рөль дөңгелегін екі қолмен ұстай отыра желдің күрт екпініне бірқалыпты қозғалу",
+   "Жылдамдықты төмендету, мүмкіндігінше жолдың ортасына жылжу және екі қолмен өль дөңгелегін екі қолмен ұстай отыра желдің күрт екпініне шұғыл қозғалу."
+  ],
+  "explanation": "ЖЖҚ 72-тармағы жылдамдықты жол және ауа райы жағдайларын ескере отырып таңдауды талап етеді, ал «90» деген 3.24 белгісі тек ең жоғарғысын шектейді және дәл солай жүруді талап етпейді. Қатты бүйір жел соққанда жылдамдықты азайтып, мүмкіндігінше жолдың ортасына қарай ығысып, рөлді екі қолмен ұстап, жел екпініне кенет емес, бірқалыпты әрекет ету керек."
+ },
+ "ru": {
+  "question": "В данной ситуации, при сильном боковом ветре, водителю легкового автомобиля необходимо:",
+  "options": [
+   "Увеличить скорость до 90 км/час, согласно требованиям дорожного знака, чтобы проехать быстрее открытый участок местности",
+   "Снизить скорость, по возможности сместиться к центру дороги и, удерживая обеими руками рулевое колесо, плавно реагировать на резкие порывы ветра",
+   "Снизить скорость, по возможности сместиться к центру дороги и, удерживая обеими руками рулевое колесо, резко реагировать на резкие порывы ветра."
+  ],
+  "explanation": "Пункт 72 ПДД РК требует выбирать скорость с учётом дорожных и метеорологических условий, а знак 3.24 «90» лишь ограничивает максимум и не требует ехать именно так. При сильном боковом ветре нужно снизить скорость, по возможности сместиться к центру дороги, держать руль обеими руками и плавно, без рывков, реагировать на порывы ветра."
+ },
+ "en": {
+  "question": "In this situation, with a strong side wind, the motor-car driver should:",
+  "options": [
+   "Increase the speed up to 90 km/h, according to the requirements of the road sign, in order to drive past an open area faster",
+   "Slow down, if possible move to the road center and hold the steering wheel with both hands to react smoothly to sudden gusts of wind",
+   "Slow down, if possible move to the road center and hold the steering wheel with both hands to react sharply to sudden gusts of wind."
+  ],
+  "explanation": "Rule 72 requires choosing a speed that suits road and weather conditions, and sign 3.24 “90” only limits the maximum without requiring that speed. In a strong crosswind, slow down, move towards the middle of the road if possible, hold the wheel with both hands and react to gusts smoothly, not sharply."
+ }
+}

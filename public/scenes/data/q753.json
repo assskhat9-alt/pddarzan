@@ -1,0 +1,31 @@
+{
+ "id": 753,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бүйір тіркемесісіз мотоцикл артынан қозғалғанда, Сізге ұсынылады:",
+  "options": [
+   "Қашықтықты азайту",
+   "Қашықтықты ұлғайту",
+   "Бір жолақ бойымен мотоциклмен бірге жүру."
+  ],
+  "explanation": "Бүйір тіркемесі жоқ мотоцикл тұрақтылығы азырақ және кедір-бұдырды айналып өту үшін кенет тежеуі немесе бұлтаруы мүмкін. ЖЖҚ 69-тармағы қауіпсіз арақашықтықты сақтауды талап етеді, сондықтан оның артында оны ұлғайту ұсынылады."
+ },
+ "ru": {
+  "question": "При движении за мотоциклом без бокового прицепа Вам рекомендуется:",
+  "options": [
+   "Уменьшить дистанцию",
+   "Увеличить дистанцию",
+   "Двигаться рядом с мотоциклом по одной и той же полосе."
+  ],
+  "explanation": "Мотоцикл без бокового прицепа менее устойчив и может резко затормозить или вильнуть, объезжая неровность. Пункт 69 ПДД РК требует соблюдать безопасную дистанцию, поэтому за ним рекомендуется её увеличить."
+ },
+ "en": {
+  "question": "When driving a motorcycle without a sidecar, you are recommended:",
+  "options": [
+   "Reduce the distance",
+   "Increase the distance",
+   "Drive next to the motorcycle along the same lane."
+  ],
+  "explanation": "A motorcycle without a sidecar is less stable and may brake or swerve suddenly to avoid a bump. Rule 69 requires a safe distance, so it is advisable to increase it behind one."
+ }
+}

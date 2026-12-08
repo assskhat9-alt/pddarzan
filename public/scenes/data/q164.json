@@ -1,0 +1,28 @@
+{
+ "id": 164,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда Сізге көрсетілген жерде аялдауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 84-тармағы: жолдың сол жағында тоқтауға елді мекендерде ортасында трамвай жолы жоқ, әр бағытта бір жүру жолағы бар жолдарда жол беріледі. Қаладағы бұл жолда әр бағытта бір жолақтан бар, сондықтан сол жақта тоқтауға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 84 ПДД РК: на левой стороне дороги остановка допускается в населённых пунктах на дорогах с одной полосой движения для каждого направления без трамвайных путей посередине. Эта дорога в городе имеет по одной полосе в каждом направлении, поэтому остановиться слева разрешается."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to stop at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 84: stopping on the left side of the road is allowed in built-up areas on roads with one lane in each direction and no tram tracks in the middle. This town road has one lane each way, so stopping on the left is allowed."
+ }
+}

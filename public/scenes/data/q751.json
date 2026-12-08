@@ -1,0 +1,31 @@
+{
+ "id": 751,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Егер Сізді басып озатын автомобиль жүргізушісі Сіздің автомобиліңіз бен алдыңызда жүріп келе жатқан автомобиль арасындағы аз қашықтықтан басып озуды аяқтай алмаса, Сізге ұсынылады:",
+  "options": [
+   "Жылдамдықты \tарттыру \tжәне \tалда \tкеле \tжатқан \tавтомобильге \tдейін қашықтықты азайту",
+   "Жылдамдықты \tазайту \tжәне \tалда \tкеле \tжатқан \tавтомобильге \tдейін қашықтықты арттыру",
+   "Мүмкіндігінше \tоңға \tқарай \tқабылдау \tжәне \tқажет \tболған \tжағдайда \tжол жиегіне шығу."
+  ],
+  "explanation": "ЖЖҚ 80-тармағы басып озылатын көлік құралының жүргізушісіне басып озуға кедергі келтіруге тыйым салады. Егер басып озушыға жолаққа қайту үшін орын жетпесе, ол маневрді қауіпсіз аяқтай алуы үшін жылдамдықты азайтып, алдағы автомобильге дейінгі арақашықтықты ұлғайту керек."
+ },
+ "ru": {
+  "question": "Если водитель обгоняющего Вас автомобиля не может завершить обгон из-за малой дистанции между Вашим автомобилем и автомобилем, движущимся впереди, Вам рекомендуется:",
+  "options": [
+   "Увеличить \tскорость \tи \tуменьшить \tдистанцию \tдо \tдвижущегося \tвпереди автомобиля",
+   "Уменьшить \tскорость \tи \tувеличить \tдистанцию \tдо \tдвижущегося \tвпереди автомобиля",
+   "Принять как можно правее и, при необходимости, съехать на обочину."
+  ],
+  "explanation": "Пункт 80 ПДД РК запрещает водителю обгоняемого транспортного средства препятствовать обгону. Если обгоняющему не хватает места, чтобы вернуться в полосу, нужно снизить скорость и увеличить дистанцию до впереди идущего автомобиля, чтобы он мог безопасно завершить манёвр."
+ },
+ "en": {
+  "question": "If the car driver that overtakes you cannot complete the overtaking due to the small distance between your car and the car moving in front, you are recommended:",
+  "options": [
+   "Increase speed and reduce distance to the vehicle in front",
+   "Reduce speed and increase distance to the vehicle in front",
+   "Take right as much as possible and, if necessary, pull over to the shoulder."
+  ],
+  "explanation": "Rule 80 forbids the driver being overtaken from hindering the overtake. If the overtaking driver has no room to return to the lane, slow down and increase the gap to the car ahead so they can finish the manoeuvre safely."
+ }
+}

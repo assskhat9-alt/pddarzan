@@ -1,0 +1,28 @@
+{
+ "id": 592,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Ұйымдасқан көлік легінде қозғалыс үшін орын алуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 12-тармағының 7-тармақшасы жүргізушіге ұйымдасқан (соның ішінде жаяу) колонналарды кесіп өтуге және олардың ішінен орын алуға тыйым салады. Автобустар колоннасының ішіне кіруге болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам занять место для движения в организованной транспортной колонне?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 12, пп. 7 ПДД РК запрещает водителю пересекать организованные (в том числе пешие) колонны и занимать место в них. Встраиваться в колонну автобусов нельзя."
+ },
+ "en": {
+  "question": "Are you allowed to take a place in an organized transport convoy?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 12(7) bans the driver from cutting through organised convoys (including pedestrian ones) and taking a place in them. You may not join the convoy of buses."
+ }
+}

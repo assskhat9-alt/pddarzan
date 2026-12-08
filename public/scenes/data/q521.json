@@ -1,0 +1,31 @@
+{
+ "id": 521,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Ең жоғары рұқсат етілген жүк салмағы 3,5 тоннадан асатын автокөлікті басқара отырып, Сізге қандай жолды жүргізуді жалғастыруға болады?",
+  "options": [
+   "Мүмкіндігінше жүріс бөлігінің сол жақ шетіне жақынырақ",
+   "Кез келген жолақ бойынша",
+   "Екінші жолақтан алыс емес."
+  ],
+  "explanation": "5.3 «Автомобильдерге арналған жол» белгісі жолға автомагистральдарға арналған талаптарды таратады (ЖЖҚ 120-тармағы). 118-тармақтың 2-тармақшасы рұқсат етілген ең үлкен массасы 3,5 т-дан асатын жүк автомобильдеріне екінші жолақтан әрі жүруге тыйым салады."
+ },
+ "ru": {
+  "question": "По какой полосе Вам разрешается продолжить движение при управлении грузовым автомобилем с разрешённой максимальной массой более 3,5 тонн?",
+  "options": [
+   "Как можно ближе к левому краю проезжей части",
+   "По любой полосе",
+   "Не далее второй полосы."
+  ],
+  "explanation": "Знак 5.3 «Дорога для автомобилей» распространяет на дорогу требования для автомагистралей (п. 120 ПДД РК). Пункт 118, пп. 2 запрещает грузовым автомобилям с разрешённой максимальной массой более 3,5 т двигаться далее второй полосы."
+ },
+ "en": {
+  "question": "Along which lane are you allowed to continue moving, when driving a heavy goods vehicle with a permitted maximum weight of more than 3.5 tons?",
+  "options": [
+   "As close as possible to the left edge of the carriageway",
+   "Along any lane",
+   "No further than the second lane."
+  ],
+  "explanation": "Sign 5.3 “Road for motor vehicles” extends motorway requirements to this road (Rule 120). Rule 118(2) bans trucks with a permitted maximum mass over 3.5 t from going beyond the second lane."
+ }
+}

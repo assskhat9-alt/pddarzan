@@ -1,0 +1,31 @@
+{
+ "id": 683,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Жүк көлігінің шанағында жолаушыларды тасымалдау кезінде, Сізге осы белгіден өткеннен кейін қозғалысты қандай ең жоғары жылдамдықпен жалғастыруға рұқсат етіледі?",
+  "options": [
+   "60 км / сағ артық емес",
+   "70 км / сағ артық емес",
+   "80 км / сағ артық емес."
+  ],
+  "explanation": "ЖЖҚ 75-тармағының 1-тармақшасы жүк автомобилінің шанағында жолаушы тасымалдағандағы жылдамдықты 60 км/сағ-пен шектейді. Елді мекеннен шығу бұл шекті арттырмайды."
+ },
+ "ru": {
+  "question": "С \tкакой \tмаксимальной \tскоростью \tпри \tперевозке \tпассажиров \tв \tкузове \tгрузового автомобиля Вам разрешается продолжить движение после проезда данного знака?",
+  "options": [
+   "Не более 60 км/час",
+   "Не более 70 км/час",
+   "Не более 80 км/час."
+  ],
+  "explanation": "Пункт 75, пп. 1 ПДД РК ограничивает скорость при перевозке пассажиров в кузове грузового автомобиля 60 км/ч. Выезд из населённого пункта этот предел не увеличивает."
+ },
+ "en": {
+  "question": "With what maximum speed are you allowed to continue driving after passing this sign, when transporting passengers in the rare of a heavy goods vehicle",
+  "options": [
+   "no more than 60 km/h",
+   "no more than 70 km/h",
+   "no more than 80 km/h."
+  ],
+  "explanation": "Rule 75(1) limits the speed to 60 km/h when carrying passengers in a truck body. Leaving a built-up area does not raise this limit."
+ }
+}

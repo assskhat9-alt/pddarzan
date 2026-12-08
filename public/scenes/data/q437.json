@@ -1,0 +1,34 @@
+{
+ "id": 437,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіз жол бересіз:",
+  "options": [
+   "Тек трамвайға",
+   "Трамвайға және жүк автомобиліне",
+   "Барлық көлік құралдарына",
+   "Ешкімге."
+  ],
+  "explanation": "7.13 тақтайшасы басты жолдың солға, трамвай келе жатқан жаққа бұрылатынын, ал оң жақтағы жолдың екінші дәрежелі екенін көрсетеді. Тура жүргенде Сіз басты жолдан шығасыз, ал трамвай басты жолмен келеді және Сізбен тең жағдайда басым болады (ЖЖҚ 102, 103-тармақтары). Оң жақтағы жүк көлігі екінші дәрежелі жолда және Сізге жол береді."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении Вы уступите:",
+  "options": [
+   "Только трамваю",
+   "Трамваю и грузовому автомобилю",
+   "Всем транспортным средствам",
+   "Никому."
+  ],
+  "explanation": "Табличка 7.13 показывает, что главная дорога поворачивает налево, туда, откуда едет трамвай, а дорога справа — второстепенная. Двигаясь прямо, Вы съезжаете с главной, а трамвай едет по главной и на равнозначных для Вас условиях имеет преимущество (пп. 102, 103 ПДД РК). Грузовик справа на второстепенной дороге и уступает Вам."
+ },
+ "en": {
+  "question": "When driving in the forward direction, you give way:",
+  "options": [
+   "Only to the tram",
+   "To the tram and heavy goods vehicle",
+   "To all vehicles",
+   "To anyone."
+  ],
+  "explanation": "Plate 7.13 shows that the main road turns left, where the tram is coming from, and the road on the right is secondary. Going straight you leave the main road, while the tram is on the main road and has priority over you on equal terms (Rules 102 and 103). The truck on the right is on a secondary road and gives way to you."
+ }
+}

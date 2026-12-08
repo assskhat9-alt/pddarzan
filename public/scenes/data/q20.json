@@ -1,0 +1,31 @@
+{
+ "id": 20,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Мұндай жағдайда, Сізге сұр түсті жеңіл автокөліктің жүргізушісі қолмен көрсеткен белгісімен не туралы хабардар етеді?",
+  "options": [
+   "Оның тоқтайтыны туралы",
+   "Оның тура жүретіні туралы",
+   "Оның қауіптілік туралы ескерту ниеті туралы."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: тежеу сигналы стоп-сигналмен немесе жоғары көтерілген қолмен беріледі. Сұр автомобильдің жүргізушісі қолын жоғары көтерді, яғни жылдамдықты азайтып, тоқтағалы жатқанын ескертеді."
+ },
+ "ru": {
+  "question": "В данной ситуации о чём информирует Вас таким сигналом рукой водитель серого легкового автомобиля?",
+  "options": [
+   "О его намерении остановиться",
+   "О его намерении проехать прямо",
+   "О его намерении предупредить Вас об опасности."
+  ],
+  "explanation": "Пункт 48 ПДД РК: сигнал торможения подаётся стоп-сигналом либо поднятой вверх рукой. Водитель серого автомобиля поднял руку вверх, то есть предупреждает, что собирается снизить скорость и остановиться."
+ },
+ "en": {
+  "question": "In this situation, what is the driver of a gray motor-car informing you about with such a hand signal?",
+  "options": [
+   "About his intention to stop",
+   "About his intention to move in the forward direction",
+   "About his intention to warn you about the danger."
+  ],
+  "explanation": "Rule 48: the braking signal is given by the brake lights or by a hand raised upward. The driver of the grey car has raised a hand, warning that they are about to slow down and stop."
+ }
+}

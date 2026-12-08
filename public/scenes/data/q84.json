@@ -1,0 +1,28 @@
+{
+ "id": 84,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге бұл қиылыста оңға бұрылуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "5.19 «Тұйық жол» белгісі оң жақтағы жолдың өтпейтінін ғана хабарлайды. Ол кіруге немесе бұрылуға тыйым салмайды. Сондықтан оңға бұрылуға болады, тек ол жолдан әрі қарай өту мүмкін емес."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам поворот направо на данном перекрёстке?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Знак 5.19 «Тупик» лишь сообщает, что дорога справа не имеет сквозного проезда. Он не запрещает въезд или поворот. Поэтому повернуть направо можно, просто дальше этой дороги проезда нет."
+ },
+ "en": {
+  "question": "Are you allowed to turn right at this intersection?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Sign 5.19 “Dead end” only informs you that the road to the right has no through route. It does not ban entering or turning. So you may turn right; the road simply goes nowhere further."
+ }
+}

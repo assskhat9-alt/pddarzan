@@ -1,0 +1,31 @@
+{
+ "id": 8,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда мотоциклді икемді тіркеуде сүйреуге рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады",
+   "Көктайғақ кезінде ғана тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 145-тармағының 4-тармақшасы бүйір тіркемесі жоқ мотоциклмен сүйретуге, сондай-ақ мұндай мотоциклді сүйретуге тыйым салады. Суретте екі мотоциклдің де бүйір тіркемесі жоқ, сондықтан кез келген ауа райында сүйретуге болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли буксировка мотоцикла на гибкой сцепке?",
+  "options": [
+   "Разрешается",
+   "Запрещается",
+   "Запрещается только в гололедицу."
+  ],
+  "explanation": "Пункт 145, пп. 4 ПДД РК запрещает буксировку мотоциклом без бокового прицепа, а также буксировку такого мотоцикла. На рисунке оба мотоцикла без коляски, поэтому буксировка запрещена при любой погоде."
+ },
+ "en": {
+  "question": "In this situation, is it allowed to tow a motorcycle using a flexible hitch?",
+  "options": [
+   "Allowed",
+   "Prohibited",
+   "Prohibited, only in icy conditions."
+  ],
+  "explanation": "Rule 145(4) prohibits towing by a motorcycle without a sidecar, and towing such a motorcycle. Both motorcycles in the picture have no sidecar, so towing is prohibited in any weather."
+ }
+}

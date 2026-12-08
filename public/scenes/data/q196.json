@@ -1,0 +1,28 @@
+{
+ "id": 196,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 4-тармақшасы жүру бөлігінің қарсы жиегінде тұрған көлік құралына дейінгі қашықтық 3 м-ден аз болса, тоқтауға тыйым салады. Мұнда Сіз тоқтайтын орын мен қарсыда тұрған автомобильдің арасында дәл 3 м қалады, яғни одан аз емес, сондықтан тоқтауға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 87, пп. 4 ПДД РК запрещает остановку, если расстояние до транспортного средства, стоящего у противоположного края проезжей части, менее 3 м. Здесь между Вашим местом остановки и стоящим напротив автомобилем остаётся ровно 3 м, то есть не меньше, поэтому остановка разрешена."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to stop at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 87(4) bans stopping if the distance to a vehicle standing at the opposite edge of the road is less than 3 m. Here exactly 3 m remains between your stopping place and the car opposite, which is not less, so stopping is allowed."
+ }
+}

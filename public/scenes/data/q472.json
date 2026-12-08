@@ -1,0 +1,28 @@
+{
+ "id": 472,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Қозғалыс реттеушсінің осы сигналымен Сізге бұрылысты орындауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның сол бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша бұл кезде рельссіз көлік құралдарына барлық бағытта, соның ішінде кері бұрылуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить разворот при таком сигнале регулировщика?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы находитесь со стороны его левого бока. По пункту 33 ПДД РК при этом безрельсовым транспортным средствам разрешено движение во всех направлениях, в том числе разворот."
+ },
+ "en": {
+  "question": "Are you allowed to make a U-turn with this traffic controller's signal?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward, and you are on the controller’s left side. Under Rule 33 trackless vehicles may then go in all directions, including a U-turn."
+ }
+}

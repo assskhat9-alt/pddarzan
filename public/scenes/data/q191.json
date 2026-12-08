@@ -1,0 +1,34 @@
+{
+ "id": 191,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, көрсетілген траекториялардың қайсысында Сізге қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек А траекториясы бойынша",
+   "Тек В траекториясы бойынша",
+   "Тек С траекториясы бойынша",
+   "Барлық көрсетілген траекториялар бойынша рұқсат етіледі."
+  ],
+  "explanation": "Жол қиылысының алдында аралшықта тек тура жүруге рұқсат беретін 4.1.1 «Тура жүру» белгісі орнатылған, оның әрекеті осы қиылысқа таралады. «А» және «В» траекториялары — солға бұрылу, оларға тыйым салынған. Тек «С» траекториясына рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации по какой из указанных траекторий Вам разрешается продолжить движение?",
+  "options": [
+   "Только по траектории «А»",
+   "Только по траектории «В»",
+   "Только по траектории «С»",
+   "Разрешается по всем указанным траекториям."
+  ],
+  "explanation": "Перед перекрёстком на островке установлен знак 4.1.1 «Движение прямо», который разрешает только движение прямо, и его действие распространяется на этот перекрёсток. Траектории «А» и «В» — повороты налево, а они запрещены. Разрешена только траектория «С»."
+ },
+ "en": {
+  "question": "In this situation, along which of the indicated routes are you allowed to continue driving?",
+  "options": [
+   "Only along the route - A",
+   "Only along the route - B",
+   "Only along the route - C",
+   "Allowed along all specified routes."
+  ],
+  "explanation": "Sign 4.1.1 “Straight ahead” on the island before the intersection allows only straight-ahead travel and applies to this intersection. Trajectories “A” and “B” are left turns, which are prohibited. Only trajectory “C” is allowed."
+ }
+}

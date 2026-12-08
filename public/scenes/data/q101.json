@@ -1,0 +1,34 @@
+{
+ "id": 101,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Бұл жағдайда Сізге қозғалысты қандай бағытта жалғастыруға болады?",
+  "options": [
+   "Барлық бағыттарда болады",
+   "Тек оңға қарай",
+   "Тек тура немесе оңға",
+   "Тек оңға, тура және кері бағытта."
+  ],
+  "explanation": "5.7.1 «Бір жақты қозғалысы бар жолға шығу» белгісі қиылысатын жолдағы қозғалыстың тек оңға қарай ұйымдастырылғанын көрсетеді. Солға бұрылу ағынға қарсы шығуды білдірер еді, сондықтан ол мүмкін емес. Оңға бұрылуға, тура жүруге немесе кері бұрылуға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации в каких направлениях Вам можно продолжить движение?",
+  "options": [
+   "Можно во всех направлениях",
+   "Можно, только направо",
+   "Можно, только прямо или направо",
+   "Можно, только направо, прямо или в обратном направлении."
+  ],
+  "explanation": "Знак 5.7.1 «Выезд на дорогу с односторонним движением» показывает, что движение по пересекаемой дороге организовано только направо. Поворот налево означал бы выезд навстречу потоку, поэтому он невозможен. Повернуть направо, проехать прямо или развернуться можно."
+ },
+ "en": {
+  "question": "In this situation, in what directions are you allowed to continue moving?",
+  "options": [
+   "Allowed in all directions",
+   "Allowed only to the right",
+   "Allowed only in the forward direction and to the right",
+   "Allowed only to the right, forward and in the opposite direction."
+  ],
+  "explanation": "Sign 5.7.1 “Entry to a one-way road” shows that traffic on the crossing road moves only to the right. Turning left would mean driving against the flow, so it is impossible. You may turn right, go straight or make a U-turn."
+ }
+}

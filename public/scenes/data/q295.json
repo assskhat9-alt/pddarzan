@@ -1,0 +1,37 @@
+{
+ "id": 295,
+ "correctIndex": 4,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек тура және оңға",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның оң бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша оң бүйір мен арқа жағынан барлық көлік құралдарының жүруіне тыйым салынған, сондықтан ешбір бағытта жүруге болмайды."
+ },
+ "ru": {
+  "question": "В данной ситуации в каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только прямо и направо",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы находитесь со стороны его правого бока. По пункту 33 ПДД РК со стороны правого бока и спины движение всех транспортных средств запрещено, поэтому ехать нельзя ни в каком направлении."
+ },
+ "en": {
+  "question": "In this situation, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only in the forward direction and to the right",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward, and you are on the controller’s right side. Under Rule 33 all vehicles on the right side and behind the controller are prohibited from moving, so you may not go in any direction."
+ }
+}

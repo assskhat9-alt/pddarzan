@@ -1,0 +1,31 @@
+{
+ "id": 652,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сіз оңға бұрылуды бастай аласыз ба?",
+  "options": [
+   "Иә",
+   "Иә, егерСіздің маневріңіз жүк көлігіне кедергі келтірмесе",
+   "Жоқ."
+  ],
+  "explanation": "2.4 «Жол беріңіз» белгісі қиылысатын жолмен жүріп келе жатқан көлік құралдарына жол беруге міндеттейді. Бұл міндетті түрде тұру керек дегенді білдірмейді: маневріңіз жүк автомобиліне кедергі келтірмесе, оңға бұрылуға кірісуге болады."
+ },
+ "ru": {
+  "question": "Можете ли Вы приступить к правому повороту?",
+  "options": [
+   "Да",
+   "Да, если Ваш манёвр не создаст помех грузовому автомобилю",
+   "Нет."
+  ],
+  "explanation": "Знак 2.4 «Уступите дорогу» обязывает уступить транспортным средствам, движущимся по пересекаемой дороге. Это не значит, что нужно обязательно стоять: приступить к повороту направо можно, если Ваш манёвр не создаст помех грузовому автомобилю."
+ },
+ "en": {
+  "question": "Are you allowed to start the right turn?",
+  "options": [
+   "Yes",
+   "Yes, if your maneuver does not hamper the heavy goods vehicle movement",
+   "No."
+  ],
+  "explanation": "Sign 2.4 “Give way” requires giving way to vehicles on the crossing road. This does not mean you must wait: you may begin turning right if your manoeuvre will not hinder the truck."
+ }
+}

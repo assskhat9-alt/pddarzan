@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene review</title>
+<meta name="robots" content="noindex">
+<style>
+  body { margin: 0; background: #111; color: #eee; font: 600 13px Inter, system-ui, sans-serif; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 6px; }
+  .cell { position: relative; aspect-ratio: 16 / 9; background: #222; overflow: hidden; }
+  .cell b { position: absolute; left: 6px; top: 4px; z-index: 5; background: rgba(0,0,0,.6); padding: 2px 6px; border-radius: 4px; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div class="grid" id="grid"></div>
+<script type="module">
+  // /scenes/review.html?q=13,14,15&answer=3  → plays the question clips; with answer=N switches
+  // every scene to its answer clip N seconds after the question clip ended.
+  import { mountScene } from './kit.js';
+  const p = new URLSearchParams(location.search);
+  const ids = (p.get('q') || '').split(',').filter(Boolean);
+  const players = [];
+  for (const id of ids) {
+    const cell = document.createElement('div');
+    cell.className = 'cell';
+    cell.innerHTML = `<b>#${id}</b>`;
+    document.getElementById('grid').appendChild(cell);
+    try {
+      const mod = await import(`./q${id}.js`);
+      players.push({ id, player: mountScene(cell, mod.build) });
+    } catch (e) {
+      cell.innerHTML += `<pre style="color:#f88;white-space:pre-wrap;padding:30px 8px">${e.message}</pre>`;
+    }
+  }
+  window.__review = {
+    answer() { players.forEach(x => x.player.playAnswer()); },
+    restart() { players.forEach(x => x.player.restart()); }
+  };
+</script>
+</body>
+</html>

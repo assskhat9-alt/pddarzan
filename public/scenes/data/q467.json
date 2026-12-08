@@ -1,0 +1,31 @@
+{
+ "id": 467,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Автобусты басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер басып озу қиылысқа дейін аяқталатын болса, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "1.6 белгісі маңызы бірдей жолдардың қиылысы туралы ескертеді, яғни Сіз басты жолмен келе жатқан жоқсыз. ЖЖҚ 81-тармағының 2-тармақшасы реттелмейтін жол қиылыстарында басты болып табылмайтын жолмен жүргенде басып озуға тыйым салады. Сондықтан басып озуды қиылысқа дейін аяқтап үлгерсеңіз ғана жасауға болады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам совершить обгон автобуса?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если обгон будет завершен до перекрестка",
+   "Запрещается."
+  ],
+  "explanation": "Знак 1.6 предупреждает о перекрёстке равнозначных дорог, то есть Вы едете не по главной дороге. Пункт 81, пп. 2 ПДД РК запрещает обгон на нерегулируемых перекрёстках при движении по дороге, не являющейся главной. Поэтому обгонять можно, только если Вы успеете завершить обгон до перекрёстка."
+ },
+ "en": {
+  "question": "Are you allowed to overtake the bus?",
+  "options": [
+   "Allowed",
+   "Allowed if overtaking will be completed before the intersection",
+   "Prohibited."
+  ],
+  "explanation": "Sign 1.6 warns of an intersection of equal roads, so you are not on a main road. Rule 81(2) bans overtaking at unregulated intersections when driving on a road that is not the main one. So you may overtake only if you finish before the intersection."
+ }
+}

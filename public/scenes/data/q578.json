@@ -1,0 +1,31 @@
+{
+ "id": 578,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда Сізге жол-көлік апатының орнын айналып өтуге рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Қарсы көлік құралдарына алдын ала жол беріп, басқаша айналып өту мүмкін емес болғандықтан рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жолдың ортасында кесіп өтуге тыйым салынған қос тұтас сызық салынған (ЖЖҚ 2-қосымшасы). ЖКО болған жерді айналып өту үшін ол арқылы қарсы жаққа шығуға тура келер еді, сондықтан басқаша өту мүмкін болмаса да, мұндай айналып өтуге тыйым салынады. Полицияның нұсқауын күту керек."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tразрешается \tли \tВам \tобъезд \tместа \tдорожно-транспортного происшествия?",
+  "options": [
+   "Разрешается",
+   "Разрешается, \tтак \tкак \tпо-другому объехать \tневозможно, \tпредварительно уступив дорогу встречным транспортным средствам",
+   "Запрещается."
+  ],
+  "explanation": "Посередине дороги нанесена двойная сплошная линия, которую пересекать запрещено (приложение 2 к ПДД РК). Чтобы объехать место ДТП, пришлось бы выехать через неё на встречную сторону, поэтому такой объезд запрещён, даже если иначе проехать нельзя. Нужно дождаться указаний полиции."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to bypass the traffic accident scene?",
+  "options": [
+   "Allowed",
+   "Allowed, after giving way to oncoming vehicles, as it is impossible to drive around in any other way",
+   "Prohibited."
+  ],
+  "explanation": "A double solid line runs down the middle of the road, and it may not be crossed (Appendix 2 to the Rules). Going around the accident would mean crossing it onto the oncoming side, so this is prohibited even if there is no other way through. Wait for the police’s instructions."
+ }
+}

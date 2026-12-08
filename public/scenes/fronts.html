@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алдыңғы бөліктер</title>
+<meta name="robots" content="noindex">
+<style>html, body { margin: 0; height: 100%; background: #cfe0ee; } canvas { width: 100%; height: 100%; display: block; }</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script type="module">
+  // Heavy vehicles side by side, facing the camera, to compare their fronts (?set=cars for cars and vans).
+  import * as THREE from 'three';
+  import { addSky, addLights, addGround } from './kit.js';
+  import { makeVehicle } from './kit-vehicles.js';
+  import { makeLabel } from './kit-props.js';
+  const sets = {
+    heavy: [['bus', 'Қала автобусы'], ['coach', 'Қалааралық'], ['truck', 'Жүк көлігі'], ['dump', 'Самосвал'], ['semi', 'Тягач']],
+    cars: [['car', 'Седан'], ['hatch', 'Хэтчбек'], ['suv', 'Внедорожник'], ['van', 'Фургон'], ['ambulance', 'Жедел жәрдем']]
+  };
+  const list = sets[new URLSearchParams(location.search).get('set') || 'heavy'];
+  const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.shadowMap.enabled = true;
+  const scene = new THREE.Scene();
+  addSky(scene); addLights(scene, renderer); addGround(scene);
+  const gap = list === sets.heavy ? 5.2 : 3.4;
+  list.forEach(([k, name], i) => {
+    const v = makeVehicle(k, { lights: true });
+    const x = (i - (list.length - 1) / 2) * gap;
+    v.rotation.y = Math.PI;                   // front faces +Z (towards the camera)
+    v.position.set(x, 0, v.userData.length / 2);
+    scene.add(v);
+    const lab = makeLabel(name, { size: 0.55 });
+    lab.position.set(x, list === sets.heavy ? 4.3 : 2.9, 0.5);
+    scene.add(lab);
+  });
+  const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 4000);
+  const resize = () => { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); };
+  addEventListener('resize', resize); resize();
+  const far = list === sets.heavy ? 34 : 19;
+  const loop = (now) => {
+    requestAnimationFrame(loop);
+    const a = Math.sin(now / 4000) * 0.12;
+    camera.position.set(Math.sin(a) * far, list === sets.heavy ? 3.2 : 2.2, Math.cos(a) * far);
+    camera.lookAt(0, list === sets.heavy ? 1.8 : 1.0, 0);
+    renderer.render(scene, camera);
+  };
+  requestAnimationFrame(loop);
+</script>
+</body>
+</html>

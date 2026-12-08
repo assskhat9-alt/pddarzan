@@ -1,0 +1,31 @@
+{
+ "id": 39,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда көрсетілген траекториялардың қайсысы бойынша оңға бұрылыс жасауға рұқсат етіледі?",
+  "options": [
+   "Тек А траекториясы бойынша",
+   "Тек В траекториясы бойынша",
+   "Екі траекториясы бойынша."
+  ],
+  "explanation": "ЖЖҚ 53-тармағы: бұрылыс жүру бөліктерінің қиылысынан шыққан кезде көлік құралы қарсы жүру жағында болмайтындай етіп және маневр кезінде алып тұрған жолаққа сәйкес жолақпен жасалады. Шеткі оң жақ жолақтан оңға бұрылғанда Сіз қиылысатын жолдың шеткі оң жақ жолағына шығасыз — бұл «В» траекториясы."
+ },
+ "ru": {
+  "question": "В данной ситуации по какой из указанных траекторий Вам разрешается выполнить поворот направо?",
+  "options": [
+   "Только по траектории «А»",
+   "Только по траектории «В»",
+   "По обеим траекториям."
+  ],
+  "explanation": "Пункт 53 ПДД РК: поворот осуществляется так, чтобы при выезде с пересечения проезжих частей транспортное средство не оказалось на стороне встречного движения, и по полосе, соответствующей занимаемой при манёвре. Поворачивая направо из крайней правой полосы, Вы выезжаете в крайнюю правую полосу пересекаемой дороги — это траектория «В»."
+ },
+ "en": {
+  "question": "In this situation, along which of the indicated routes are you allowed to turn right?",
+  "options": [
+   "Only along the route - A",
+   "Only along the route - B",
+   "Along both routes."
+  ],
+  "explanation": "Rule 53: a turn is made so that the vehicle does not end up on the oncoming side when leaving the intersection, and into the lane that matches the one used for the manoeuvre. Turning right from the right-hand lane you enter the right-hand lane of the other road — trajectory “B”."
+ }
+}

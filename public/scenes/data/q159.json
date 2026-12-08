@@ -1,0 +1,34 @@
+{
+ "id": 159,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдай көрсетілген траекториялардың қайсысында Сізге оңға бұрылуға рұқсат етіледі?",
+  "options": [
+   "Тек А траекториясы бойынша",
+   "Тек В траекториясы бойынша",
+   "Көрсетілген екі траекториялар бойынша рұқсат етіледі",
+   "Көрсетілген екі траекториялар бойынша тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 53-тармағы: бұрылыс қиылыстан шыққан кезде көлік құралы қарсы жүру жағында болмайтындай етіп жасалады. Екі траектория да қиылысатын жолдың оң жағына апарады және қарсы жолаққа шығармайды, сондықтан оңға кез келгенімен бұрылуға болады."
+ },
+ "ru": {
+  "question": "В данной ситуации по каким из указанных траекторий Вам разрешается повернуть направо?",
+  "options": [
+   "Только по траектории «А»",
+   "Только по траектории «В»",
+   "Разрешается по обеим указанным траекториям",
+   "Запрещается по обеим указанным траекториям."
+  ],
+  "explanation": "Пункт 53 ПДД РК: поворот осуществляется так, чтобы при выезде с пересечения транспортное средство не оказалось на стороне встречного движения. Обе траектории ведут на правую сторону пересекаемой дороги и не уводят на встречную полосу, поэтому повернуть направо можно по любой из них."
+ },
+ "en": {
+  "question": "In this situation, along which of the indicated routes are you allowed to turn right?",
+  "options": [
+   "Only along the route - A",
+   "Only along the route - B",
+   "Allowed along both routes",
+   "Prohibited along both routes."
+  ],
+  "explanation": "Rule 53: a turn is made so that the vehicle does not end up on the oncoming side when leaving the intersection. Both trajectories lead to the right side of the other road and do not take you into the oncoming lane, so you may turn right along either."
+ }
+}

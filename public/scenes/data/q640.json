@@ -1,0 +1,28 @@
+{
+ "id": 640,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Жеңіл автомобилін басқара отырып, Сізге көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 84-тармағы: елді мекендерде ортасында трамвай жолы жоқ, әр бағытта бір жүру жолағы бар жолдарда сол жақта да тоқтауға және тұраққа қоюға жол беріледі. Мұнда басқа тыйым жоқ, сондықтан тұраққа қоюға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "При управлении легковым автомобилем разрешается ли Вам стоянка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 84 ПДД РК: в населённых пунктах на дорогах с одной полосой движения для каждого направления без трамвайных путей посередине остановка и стоянка допускаются и на левой стороне. Других запретов здесь нет, поэтому стоянка разрешена."
+ },
+ "en": {
+  "question": "When driving a motor-car, are you allowed to stop at the indicated location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 84: in built-up areas, on roads with one lane each way and no tram tracks in the middle, stopping and parking are allowed on the left side too. There are no other restrictions here, so parking is allowed."
+ }
+}

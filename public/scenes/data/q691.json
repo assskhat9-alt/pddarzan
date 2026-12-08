@@ -1,0 +1,31 @@
+{
+ "id": 691,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жүк көлігінің жүргізушісіне көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер жүк автомобилі басқа жүргізушілерден жол белгісін жаппаса, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 8-тармақшасы көлік құралы басқа жүргізушілерден бағдаршам сигналдарын немесе жол белгілерін жауып қалатын жерде тоқтауға тыйым салады. Биік жүк көлігі белгіні жауып қалуы мүмкін, сондықтан мұнда тек белгі көрінетін болса ғана тоқтауға болады."
+ },
+ "ru": {
+  "question": "Разрешается ли водителю грузового автомобиля остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Разрешается, \tесли \tгрузовой \tавтомобиль \tне \tзакроет \tот \tдругих \tводителей дорожный знак",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 87, пп. 8 ПДД РК запрещает остановку там, где транспортное средство закроет от других водителей сигналы светофора или дорожные знаки. Высокий грузовик может загородить знак, поэтому останавливаться здесь можно, только если знак останется виден."
+ },
+ "en": {
+  "question": "Is a heavy goods vehicle driver allowed to stop at the indicated location?",
+  "options": [
+   "Allowed",
+   "Allowed if the heavy goods vehicle does not close the road sign from other drivers",
+   "Prohibited."
+  ],
+  "explanation": "Rule 87(8) bans stopping where the vehicle would hide traffic lights or road signs from other drivers. A tall truck could block the sign, so you may stop here only if the sign stays visible."
+ }
+}

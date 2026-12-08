@@ -1,0 +1,31 @@
+{
+ "id": 75,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда Cіз жол қиылысын аяқтайсыз:",
+  "options": [
+   "Бірінші",
+   "Екінші, тек автобусқа жол бересіз",
+   "Соңғы."
+  ],
+  "explanation": "1.6 белгісі — маңызы бірдей жолдардың қиылысы. Солға бұрылғанда Сіз қарсы келе жатқан автобусқа жол бересіз (ЖЖҚ 104-тармағы). Автобус, өз кезегінде, өзіне оң жақтан жақындап келе жатқан жүк көлігіне жол береді (103-тармақ). Жүк көлігі өтпейінше автобус жүрмейді, ал автобус өтпейінше Сіз жүре алмайсыз. Сондықтан Сіз қиылыстан соңғы болып өтесіз."
+ },
+ "ru": {
+  "question": "В данной ситуации Вы завершите проезд перекрёстка:",
+  "options": [
+   "Первым",
+   "Вторым, уступив дорогу только автобусу",
+   "Последним."
+  ],
+  "explanation": "Знак 1.6 — перекрёсток равнозначных дорог. Поворачивая налево, Вы уступаете встречному автобусу (п. 104 ПДД РК). Автобус, в свою очередь, уступает грузовику, который приближается к нему справа (п. 103). Пока грузовик не проехал, не поедет автобус, а пока не проехал автобус, не можете ехать Вы. Поэтому Вы завершаете проезд последним."
+ },
+ "en": {
+  "question": "In this situation, you complete the passage of the intersection:",
+  "options": [
+   "First",
+   "Second, giving way to the bus",
+   "Last."
+  ],
+  "explanation": "Sign 1.6 means an intersection of equal roads. Turning left, you give way to the oncoming bus (Rule 104). The bus in turn gives way to the truck approaching it from the right (Rule 103). The bus cannot go until the truck has passed, and you cannot go until the bus has passed. So you clear the intersection last."
+ }
+}

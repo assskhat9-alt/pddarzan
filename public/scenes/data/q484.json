@@ -1,0 +1,34 @@
+{
+ "id": 484,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе оңға",
+   "Барлық бағыттарда рұқсат етіледі",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Реттеуші Сізге арқасымен немесе оң бүйірімен тұр — бұл жақтардан барлық көлік құралдарының жүруіне тыйым салынған (ЖЖҚ 33-тармағы). Сондықтан ешбір бағытта жүруге болмайды."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или направо",
+   "Разрешается во всех направлениях",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Регулировщик стоит к Вам спиной или правым боком — с этих сторон движение всех транспортных средств запрещено (п. 33 ПДД РК). Поэтому ехать нельзя ни в каком направлении."
+ },
+ "en": {
+  "question": "In which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the right",
+   "Allowed in all directions",
+   "Prohibited in all directions."
+  ],
+  "explanation": "The traffic controller has back or right side towards you — from these sides all vehicles are prohibited from moving (Rule 33). So you may not go in any direction."
+ }
+}

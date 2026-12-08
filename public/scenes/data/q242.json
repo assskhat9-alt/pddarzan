@@ -1,0 +1,28 @@
+{
+ "id": 242,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге жаяу жүргіншілер өтпесінен автомобильді басып озуға \tрұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 81-тармағының 3-тармақшасы жаяу жүргіншілер өткелдерінде басып озуға тек онда жаяу жүргіншілер болғанда ғана тыйым салады. Бұл өткелде жаяу жүргіншілер жоқ, сондықтан жеңіл автомобильді басып озуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам совершить обгон легкового автомобиля на пешеходном переходе?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 81, пп. 3 ПДД РК запрещает обгон на пешеходных переходах только при наличии на них пешеходов. На этом переходе пешеходов нет, поэтому обгон легкового автомобиля разрешается."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to overtake a car at a pedestrian crossing?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 81(3) bans overtaking on pedestrian crossings only when there are pedestrians on them. There are none on this crossing, so overtaking the car is allowed."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 381,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Көрсетілген орындардың қайсысында, елді мекенде Сізге аялдауға рұқсат етіледі?",
+  "options": [
+   "Тек-А және В",
+   "Тек-В және С",
+   "Тек-А және С."
+  ],
+  "explanation": "5.5 белгісі бұл жолдың бір жақты қозғалысы бар екенін көрсетеді, ал елді мекендерде мұндай жолдарда тоқтауға жүру бөлігінің оң жиегінде де, сол жиегінде де жол беріледі (ЖЖҚ 84-тармағы). «А» (сол жиекте) және «С» (оң жиекте) орындары сай келеді. «В» орны жүру бөлігінің ортасында, ал онда тоқтауға болмайды."
+ },
+ "ru": {
+  "question": "В каком из указанных мест в населённом пункте Вам разрешается остановка?",
+  "options": [
+   "Только «А» и «В»",
+   "Только «В» и «С»",
+   "Только «А» и «С»."
+  ],
+  "explanation": "Знак 5.5 показывает, что это дорога с односторонним движением, а на таких дорогах в населённых пунктах остановка допускается и справа, и слева у края проезжей части (п. 84 ПДД РК). Места «А» (у левого края) и «С» (у правого края) подходят. Место «В» — посреди проезжей части, а там останавливаться нельзя."
+ },
+ "en": {
+  "question": "At which of the specified locations of the populated area are you allowed to stop?",
+  "options": [
+   "Only - A and B",
+   "Only - B and C",
+   "Only - A and C."
+  ],
+  "explanation": "Sign 5.5 shows a one-way road, and on such roads in built-up areas stopping is allowed at both the right and left edges of the carriageway (Rule 84). Places “A” (left edge) and “C” (right edge) are fine. Place “B” is in the middle of the carriageway, where you may not stop."
+ }
+}

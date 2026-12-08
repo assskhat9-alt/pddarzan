@@ -785,6 +785,26 @@ body {
   transform: scale(1.01);
 }
 
+.q-scene-box {
+  position: relative;
+  margin-bottom: 1.5rem;
+  aspect-ratio: 16 / 9;
+  max-height: 460px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #cfe0ee;
+  border: 1px solid var(--border);
+}
+
+.q-scene-box iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
 .q-image-hint {
   font-size: 0.6875rem;
   color: var(--text-muted);

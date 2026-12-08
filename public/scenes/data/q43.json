@@ -1,0 +1,31 @@
+{
+ "id": 43,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Белгіленген Ережеге сәйкес, осылайша жүкті тасымалдауға рұқсат етіледі ме?",
+  "options": [
+   "Иә",
+   "Жоқ",
+   "Иә, тек күндізгі уақытта."
+  ],
+  "explanation": "ЖЖҚ 163-тармағы: көлік құралының габаритінен артынан бір метрден артық шығып тұрған жүк «Ірі көлемді жүк» таныту белгісімен белгіленеді. Мұнда жүк 1,2 м шығып тұр, ал белгі жоқ, сондықтан оны бұлай күндіз де, түнде де тасуға болмайды."
+ },
+ "ru": {
+  "question": "Допускается ли перевозка груза таким образом, согласно установленным правилам?",
+  "options": [
+   "Да",
+   "Нет",
+   "Да, только в светлое время суток."
+  ],
+  "explanation": "Пункт 163 ПДД РК: груз, выступающий за габариты транспортного средства сзади более чем на 1 м, обозначается опознавательным знаком «Крупногабаритный груз». Здесь груз выступает на 1,2 м, а знака нет, поэтому так перевозить его нельзя ни днём, ни ночью."
+ },
+ "en": {
+  "question": "Is cargo hauling allowed in this way according to the established Rules?",
+  "options": [
+   "Yes",
+   "No",
+   "Yes, during daylight hours only."
+  ],
+  "explanation": "Rule 163: a load sticking out more than 1 m behind the vehicle must be marked with the “Oversized load” sign. Here the load sticks out 1.2 m with no sign, so it may not be carried this way by day or night."
+ }
+}

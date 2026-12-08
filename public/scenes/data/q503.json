@@ -1,0 +1,31 @@
+{
+ "id": 503,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек оңға",
+   "Тек тура немесе оңға",
+   "Барлық бағыттарда рұқсат етіледі."
+  ],
+  "explanation": "Контурлы бағыттауышы бар негізгі жасыл сигнал тура жүруге рұқсат береді (ЖЖҚ 26-тармағы), ал оң жақ қосымша секциядағы жасыл бағыттауыш оңға бұрылуға рұқсат береді (25-тармақ). Сондықтан тура немесе оңға жүруге болады."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только направо",
+   "Только прямо или направо",
+   "Разрешается во всех направлениях."
+  ],
+  "explanation": "Основной зелёный сигнал с контурной стрелкой разрешает движение прямо (п. 26 ПДД РК), а зелёная стрелка в правой дополнительной секции разрешает поворот направо (п. 25). Поэтому можно ехать прямо или направо."
+ },
+ "en": {
+  "question": "In which directions are you allowed to driving?",
+  "options": [
+   "Only to the right",
+   "Only in the forward direction or to the right",
+   "Allowed in all directions."
+  ],
+  "explanation": "The main green signal with an outline arrow permits straight ahead (Rule 26), and the green arrow in the right additional section permits a right turn (Rule 25). So you may go straight or right."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 693,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Рұқсат етілген бағдаршам сигналы қосылғанда Сіз:",
+  "options": [
+   "Дереу қозғалысты бастаңыз",
+   "Жол қиылысы арқылы қозғалысын аяқтап жатқан көлік құралдарының және Сіздің қозғалыс бағытыңыздағы жүріс бөлігінен өтуді аяқтамаған жаяу жүргіншілердің жоқтығына көз жеткізгеннен кейін ғана қозғалысты бастаңыз."
+  ],
+  "explanation": "ЖЖҚ 99-тармағы: бағдаршамның рұқсат беретін сигналы қосылғанда жүргізуші жол қиылысы арқылы жүруді аяқтап келе жатқан көлік құралдарына және осы бағыттың жүру бөлігінен өтуді аяқтамаған жаяу жүргіншілерге жол береді. Сондықтан тек осыған көз жеткізгенде ғана қозғалуға болады."
+ },
+ "ru": {
+  "question": "При включении разрешающего сигнала светофора Вы:",
+  "options": [
+   "Незамедлительно начнёте движение",
+   "Начнёте движение, только убедившись в отсутствии транспортных средств, завершающих движение через перекрёсток, и пешеходов, не закончивших переход проезжей части Вашего направления движения."
+  ],
+  "explanation": "Пункт 99 ПДД РК: при включении разрешающего сигнала светофора водитель уступает дорогу транспортным средствам, завершающим движение через перекрёсток, и пешеходам, не закончившим переход проезжей части данного направления. Поэтому трогаться можно, только убедившись в этом."
+ },
+ "en": {
+  "question": "When a permissive signal of traffic light is switched on, you:",
+  "options": [
+   "Immediately start driving",
+   "Start driving only by making sure that there are no vehicles completing the traffic at the intersection, and pedestrians who have not completed crossing the carriageway of your traffic direction."
+  ],
+  "explanation": "Rule 99: when the light turns green, the driver gives way to vehicles completing their passage through the intersection and pedestrians still crossing in that direction. So you may move off only after making sure of this."
+ }
+}

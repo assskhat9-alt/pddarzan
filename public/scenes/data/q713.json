@@ -1,0 +1,28 @@
+{
+ "id": 713,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз жаяу жүргіншілерді өткізуге міндеттісіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 106-тармағы: жүргізуші реттелмейтін жаяу жүргіншілер өткелі арқылы оның жүру бағытындағы жүру бөлігін кесіп өтіп жатқан жаяу жүргіншілерге жол береді. Жаяу жүргіншілер өткелде тұр, сондықтан оларды өткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации обязаны ли Вы пропустить пешеходов?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 106 ПДД РК: водитель уступает дорогу пешеходам, переходящим проезжую часть его направления движения по нерегулируемому пешеходному переходу. Пешеходы уже на переходе, поэтому их нужно пропустить."
+ },
+ "en": {
+  "question": "In this situation, are you required to give way to pedestrians?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 106: the driver gives way to pedestrians crossing the road in the driver’s direction on an unregulated pedestrian crossing. The pedestrians are already on the crossing, so you must let them pass."
+ }
+}

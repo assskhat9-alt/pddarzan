@@ -1,0 +1,28 @@
+{
+ "id": 725,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Елді мекеннен тыс жерде жүрген кезде Сіз аялдама пунктінен қозғалысты бастаған автобусқа жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "ЖЖҚ 127-тармағы белгіленген аялдамадан қозғала бастаған автобустар мен троллейбустарға тек елді мекендерде жол беруге міндеттейді. Елді мекеннен тыс жерде бұл қағида қолданылмайды, сондықтан Сіз автобусқа жол беруге міндетті емессіз."
+ },
+ "ru": {
+  "question": "При \tдвижении \tвне \tнаселённого \tпункта \tуступите \tли \tВы \tдорогу \tавтобусу, начинающему движение от остановочного пункта?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Пункт 127 ПДД РК обязывает уступать дорогу автобусам и троллейбусам, начинающим движение от обозначенной остановки, только в населённых пунктах. Вне населённого пункта это правило не действует, поэтому уступать автобусу Вы не обязаны."
+ },
+ "en": {
+  "question": "When driving outside a populated area, will you give way to a bus starting driving from a stopping point?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Rule 127 requires giving way to buses and trolleybuses pulling away from a designated stop only in built-up areas. Outside a built-up area this rule does not apply, so you are not obliged to give way to the bus."
+ }
+}

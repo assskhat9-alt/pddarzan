@@ -1,0 +1,34 @@
+{
+ "id": 690,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жолдың жүріс бөлігінен толық шығу үшін жол жағасының ені жеткіліксіз болған кезде, көрсетілген жерде тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Авариялық жарық сигнализациясын қосу арқылы рұқсат етіледі",
+   "100 метрден астам жолдың көрінуі кезінде рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Елді мекеннен тыс жерде тоқтауға жол жиегінде жол беріледі, ал оның ені толық шығуға жетпесе, автомобиль ішінара жүру бөлігінде қалады. ЖЖҚ 44-тармағы бұл жағдайда басқа жүргізушілерді ескерту үшін апаттық жарық сигнализациясын қосуды талап етеді."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить остановку в указанном месте, когда ширина обочины недостаточна для полного съезда с проезжей части?",
+  "options": [
+   "Разрешается",
+   "Разрешается, включив аварийную световую сигнализацию",
+   "Разрешается, при видимости дороги более 100 метров",
+   "Запрещается."
+  ],
+  "explanation": "Вне населённого пункта остановка допускается на обочине, а если её ширины не хватает для полного съезда, автомобиль частично остаётся на проезжей части. Пункт 44 ПДД РК требует в этом случае включить аварийную световую сигнализацию, чтобы предупредить других водителей."
+ },
+ "en": {
+  "question": "Are you allowed to stop at the specified location, when the shoulder is not wide enough for a full exit from the carriageway?",
+  "options": [
+   "Allowed",
+   "Allowed after turning on the hazard warning lights",
+   "Allowed when the visibility of the road is more than 100 meters",
+   "Prohibited."
+  ],
+  "explanation": "Outside built-up areas you may stop on the shoulder, and if it is too narrow to pull off completely, the car stays partly on the carriageway. Rule 44 then requires switching on the hazard lights to warn other drivers."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 22,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Мұндай жағдайда қандай көлік құралының жүргізушісі бір мезгілде қайта ауысуы кезінде жол беруге міндетті?",
+  "options": [
+   "Жеңіл автокөлік жүргізушісі",
+   "Мотоцикл жүргізушісі",
+   "Қағидамен регламенттелмейді."
+  ],
+  "explanation": "ЖЖҚ 51-тармағы: бірге келе жатқан көлік құралдары бір мезгілде қатар ауыстырғанда, жүргізуші оң жақта келе жатқан көлік құралына жол береді. Мотоцикл жеңіл автомобильдің оң жағында, сондықтан жолды автомобиль жүргізушісі береді."
+ },
+ "ru": {
+  "question": "В данной ситуации водитель какого транспортного средства обязан уступить дорогу при одновременном перестроении?",
+  "options": [
+   "Водитель легкового автомобиля",
+   "Водитель мотоцикла",
+   "Правилами не регламентируется."
+  ],
+  "explanation": "Пункт 51 ПДД РК: при одновременном перестроении транспортных средств, движущихся попутно, водитель уступает дорогу транспортному средству, находящемуся справа. Мотоцикл находится справа от легкового автомобиля, поэтому уступает водитель автомобиля."
+ },
+ "en": {
+  "question": "In this situation, the driver of which vehicle is obliged to give way when simultaneously changing lanes?",
+  "options": [
+   "A motor-car driver",
+   "A motorcycle driver",
+   "Not regulated by the rules."
+  ],
+  "explanation": "Rule 51: when vehicles travelling in the same direction change lanes at the same time, the driver gives way to the vehicle on the right. The motorcycle is to the right of the car, so the car driver gives way."
+ }
+}

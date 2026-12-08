@@ -1,0 +1,28 @@
+{
+ "id": 290,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Ең жоғары рұқсат етілген салмағы 3,5 тонннан асатын көлік құралын басқара отырып, Сізге көрсетілген жол учаскесінде жүк көлігін басып озуға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.22 «Жүк автомобильдеріне басып озуға тыйым салынған» белгісі тек рұқсат етілген ең үлкен массасы 3,5 т-дан асатын жүк автомобильдеріне қолданылады. Сіздің жүк көлігіңіз 3,5 т-дан жеңіл, сондықтан тыйым оған әсер етпейді және басып озуға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам, управляя грузовым автомобилем с разрешённой максимальной массой менее 3,5 тонн, совершить обгон грузового автомобиля на указанном участке дороги?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Знак 3.22 «Обгон грузовым автомобилям запрещён» распространяется только на грузовые автомобили с разрешённой максимальной массой более 3,5 т. Ваш грузовик легче 3,5 т, поэтому на него запрет не действует, и обгон разрешён."
+ },
+ "en": {
+  "question": "Are you allowed to overtake a heavy goods vehicle at a specified road section, when driving the heavy goods vehicle with a permitted maximum weight of less than 3.5 tons?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.22 “No overtaking by trucks” applies only to trucks with a permitted maximum mass over 3.5 t. Your truck is lighter than 3.5 t, so the ban does not apply and overtaking is allowed."
+ }
+}

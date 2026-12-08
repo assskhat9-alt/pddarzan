@@ -1,0 +1,28 @@
+{
+ "id": 717,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сіз бұл жағдайда не істейсіз?",
+  "options": [
+   "Ақ таяғы бар жаяу жүргіншіге жол беріңіз",
+   "Жаяу жүргіншіге жол бермей жүруді жалғастырыңыз."
+  ],
+  "explanation": "ЖЖҚ 110-тармағы: барлық жағдайда, соның ішінде жаяу жүргіншілер өткелдерінен тыс жерде де, жүргізуші ақ таяқпен сигнал беретін көру қабілетін толық жоғалтқан жаяу жүргіншілерді өткізеді. Сондықтан ақ таяғы бар жаяу жүргіншіні өткізу керек."
+ },
+ "ru": {
+  "question": "Как Вы поступите в данной ситуации?",
+  "options": [
+   "Уступите дорогу пешеходу с белой тростью",
+   "Продолжите движение, не уступая дороги пешеходу."
+  ],
+  "explanation": "Пункт 110 ПДД РК: во всех случаях, в том числе и вне пешеходных переходов, водитель пропускает пешеходов с полной потерей зрения, подающих сигнал белой тростью. Поэтому пешехода с белой тростью нужно пропустить."
+ },
+ "en": {
+  "question": "What will be your actions in this situation?",
+  "options": [
+   "Give way to the pedestrian with a white walking stick",
+   "Continue driving without giving way to the pedestrian."
+  ],
+  "explanation": "Rule 110: in all cases, including away from crossings, the driver lets through pedestrians with total loss of sight who signal with a white cane. So you must let the pedestrian with the white cane pass."
+ }
+}

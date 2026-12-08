@@ -1,0 +1,31 @@
+{
+ "id": 330,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге осы жол белгілерінің ауданында жолаушыларды отырғызу немесе түсіру үшін тоқтауға рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "5 минуттан артық уақытқа рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "3.28 «Тұраққа қоюға тыйым салынған» белгісі орнатылған — ол тек тұраққа қоюға тыйым салады. Оның әрекет ету аймағында басқа талаптар бұзылмаса, тоқтауға, соның ішінде жолаушыларды отырғызу мен түсіру үшін тоқтауға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам выполнить остановку для посадки или высадки пассажиров в зоне действия данных дорожных знаков?",
+  "options": [
+   "Разрешается",
+   "Разрешается, на время более 5 мин",
+   "Запрещается."
+  ],
+  "explanation": "Установлен знак 3.28 «Стоянка запрещена» — он запрещает только стоянку. Остановка, в том числе для посадки и высадки пассажиров, в зоне его действия разрешена, если не нарушаются другие требования."
+ },
+ "en": {
+  "question": "Are you allowed to stop for passengers pick up and drop off in the zone of action od these road signs?",
+  "options": [
+   "Allowed",
+   "Allowed for more than 5 minutes",
+   "Prohibited."
+  ],
+  "explanation": "Sign 3.28 “No parking” is installed, and it bans only parking. Stopping, including to pick up and drop off passengers, is allowed within its zone if no other requirement is broken."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": 372,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Сізге аулаға оғ жақтан кіруге рұқсат етіледі ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Жол учаскесінің басында орнатылған 4.1.1 «Тура жүру» белгісі ең жақын жол қиылысына дейін әрекет етеді және іргелес аумақтарға оңға бұрылуға тыйым салмайды (ЖЖҚ 1-қосымшасы). Аула — іргелес аумақ, сондықтан оған оңға бұрылып кіруге болады."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам въехать во двор с правой стороны?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Знак 4.1.1 «Движение прямо», установленный в начале участка дороги, действует до ближайшего перекрёстка и не запрещает поворот направо на прилегающие территории (приложение 1 к ПДД РК). Двор — прилегающая территория, поэтому въехать в него направо можно."
+ },
+ "en": {
+  "question": "Are you allowed to enter the common area on the right side?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Sign 4.1.1 “Straight ahead”, placed at the start of a road section, applies up to the next intersection and does not ban turning right into adjacent areas (Appendix 1 to the Rules). A yard is an adjacent area, so you may turn right into it."
+ }
+}

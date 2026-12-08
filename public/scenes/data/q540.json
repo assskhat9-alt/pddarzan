@@ -1,0 +1,34 @@
+{
+ "id": 540,
+ "correctIndex": 3,
+ "kk": {
+  "question": "Жеңіл автокөлікті басқара отырып, Сізге одан әрі қарай қозғалыс рұқсат етіледі ме?",
+  "options": [
+   "Тек тура",
+   "Тек тура немесе оңға",
+   "Тек оңға, солға немесе кері бағытта",
+   "Кез келген бағытта."
+  ],
+  "explanation": "4.4 «Жеңіл автомобильдердің жүруі» белгісі жеңіл автомобильдерге жүруге рұқсат береді және олардың жүру бағытын шектемейді. Сондықтан жеңіл автомобильмен кез келген бағытта жүруге болады."
+ },
+ "ru": {
+  "question": "При управлении легковым автомобилем в каком направлении Вы можете продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только прямо или направо",
+   "Только направо, налево или в обратном направлении",
+   "В любом направлении."
+  ],
+  "explanation": "Знак 4.4 «Движение легковых автомобилей» разрешает движение легковым автомобилям и не ограничивает направление их движения. Поэтому на легковом автомобиле можно ехать в любом направлении."
+ },
+ "en": {
+  "question": "When driving a motor-car, in which direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only in the forward direction or to the right",
+   "Only to the right, left or in the opposite direction",
+   "In any direction."
+  ],
+  "explanation": "Sign 4.4 “Passenger cars” allows passenger cars and does not restrict their direction. So in a car you may go in any direction."
+ }
+}

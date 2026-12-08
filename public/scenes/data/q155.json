@@ -1,0 +1,31 @@
+{
+ "id": 155,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, оңға бұрылған кезде Сізге:",
+  "options": [
+   "Аялдамасыз жол қиылысын өту",
+   "Жаяу жүргіншілерге жол беру",
+   "Жолдың қиылысатын бөлігінің алдына тоқтау және бағдаршамның рұқсат ету сигналын күту."
+  ],
+  "explanation": "Бағдаршамның негізгі сигналы қызыл, ал қосымша секциядағы жасыл бағыттауыш тек солға жүруге рұқсат береді (ЖЖҚ 25-тармағы). Бұл сигнал оңға бұрылуға рұқсат бермейді, сондықтан қиылысатын жүру бөлігінің алдында тоқтап (36-тармақ), рұқсат беретін сигналды күту керек."
+ },
+ "ru": {
+  "question": "В данной ситуации, при повороте направо, Вам следует:",
+  "options": [
+   "Проехать перекресток без остановки",
+   "Уступить дорогу пешеходам",
+   "Остановиться перед пересекаемой частью дороги и дождаться разрешающего сигнала светофора."
+  ],
+  "explanation": "Основной сигнал светофора красный, а зелёная стрелка в дополнительной секции разрешает движение только налево (п. 25 ПДД РК). Поворот направо этим сигналом не разрешён, поэтому нужно остановиться перед пересекаемой проезжей частью (п. 36) и ждать разрешающего сигнала."
+ },
+ "en": {
+  "question": "In this situation, when turning right, you should:",
+  "options": [
+   "Cross the intersection without stop",
+   "Give way to the pedestrians",
+   "Stop in front of the intersected part of the road and wait for the traffic light permission signal."
+  ],
+  "explanation": "The main signal is red, and the green arrow in the additional section permits only a left turn (Rule 25). It does not permit a right turn, so you must stop before the crossing road (Rule 36) and wait for a permissive signal."
+ }
+}

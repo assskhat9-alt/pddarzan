@@ -1,0 +1,31 @@
+{
+ "id": 426,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Тура бағыттағы қозғалыс кезінде, Сіз жеңіл автомобильге жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ, өйткені Сіз жол қиылысын трамваймен бірге бір уақытта өтесіз",
+   "Жоқ."
+  ],
+  "explanation": "Бұл — маңызы бірдей жолдардың қиылысы. ЖЖҚ 103-тармағы: жүргізуші оң жақтан жақындап келе жатқан көлік құралдарына жол береді. Жеңіл автомобиль оң жақтан жақындап келеді, сондықтан сол жақтағы трамвай да қиылыстан өтіп жатса да, оған жол беру керек."
+ },
+ "ru": {
+  "question": "При движении в прямом направлении уступите ли Вы дорогу легковому автомобилю?",
+  "options": [
+   "Да",
+   "Нет, так как Вы проедете перекрёсток одновременно с трамваем",
+   "Нет."
+  ],
+  "explanation": "Это перекрёсток равнозначных дорог. Пункт 103 ПДД РК: водитель уступает дорогу транспортным средствам, приближающимся справа. Легковой автомобиль приближается справа, поэтому ему нужно уступить, даже если трамвай слева тоже едет через перекрёсток."
+ },
+ "en": {
+  "question": "When driving in the forward direction, will you give way to the motor-car?",
+  "options": [
+   "Yes",
+   "No, as you will pass the intersection simultaneously with the tram",
+   "No."
+  ],
+  "explanation": "This is an intersection of equal roads. Rule 103: the driver gives way to vehicles approaching from the right. The car approaches from the right, so you must give way to it, even though the tram on the left is also crossing."
+ }
+}

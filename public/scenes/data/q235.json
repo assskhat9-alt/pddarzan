@@ -1,0 +1,28 @@
+{
+ "id": 235,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз қарсы жолдағы көлікке жол бересіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Көпірдің алдында 2.6 «Қарсы жүру басымдығы» белгісі орнатылған. Ол қарсы жүруді қиындататын болса, тар учаскеге кіруге тыйым салады және тар учаскеде немесе оның қарсы кіреберісінде тұрған қарсы көлік құралдарына жол беруге міндеттейді. Қарсы келе жатқан автомобиль көпірде тұр, сондықтан оны өткізу керек."
+ },
+ "ru": {
+  "question": "В данной ситуации уступите ли Вы дорогу встречному транспортному средству?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Перед мостом установлен знак 2.6 «Преимущество встречного движения». Он запрещает въезжать на узкий участок, если это затруднит встречное движение, и обязывает уступить дорогу встречным транспортным средствам, находящимся на узком участке или на противоположном подъезде к нему. Встречный автомобиль уже на мосту, поэтому его нужно пропустить."
+ },
+ "en": {
+  "question": "In this situation, will you give way to the oncoming vehicle?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "Sign 2.6 “Priority for oncoming traffic” stands before the bridge. It forbids entering the narrow section if this would hinder oncoming traffic and requires giving way to oncoming vehicles on the narrow section or at its far entrance. The oncoming car is already on the bridge, so you must let it pass."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 711,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Бұл жағдайда, тұрған автобусқа жақындағанда, Сіз:",
+  "options": [
+   "Қозғалысты жалғастырыңыз",
+   "Балаларды \tөткізу \tүшін \tтоқтау \tқажет \tболған \tкезде \tжылдамдықты төмендетіңіз",
+   "Сол \tжақ \tбұрылыс \tкөрсеткішін \tқосып, \tдыбыс \tсигналын \tберіп, \tжүруді жалғастырыңыз."
+  ],
+  "explanation": "ЖЖҚ 112-тармағы: «Балаларды тасымалдау» таныту белгісі бар тоқтаған көлік құралына жақындағанда жүргізуші жылдамдықты азайтады, қажет болса тоқтайды және балалар тобын өткізеді."
+ },
+ "ru": {
+  "question": "В данной ситуации, приближаясь к стоящему автобусу, Вы:",
+  "options": [
+   "Продолжите движение",
+   "Снизите скорость, чтобы при необходимости остановиться и пропустить группу детей",
+   "Продолжите движение, включив левый указатель поворота и подав звуковой сигнал."
+  ],
+  "explanation": "Пункт 112 ПДД РК: приближаясь к остановившемуся транспортному средству, имеющему опознавательный знак «Перевозка детей», водитель снижает скорость, при необходимости останавливается и пропускает группу детей."
+ },
+ "en": {
+  "question": "In this situation, when approaching the standing bus, you:",
+  "options": [
+   "Continue driving",
+   "Slow down to stop and give way to children if required",
+   "Continue driving with turning on the left turn indicator and beeping."
+  ],
+  "explanation": "Rule 112: when approaching a stopped vehicle bearing the “Children on board” sign, the driver slows down, stops if necessary and lets the group of children pass."
+ }
+}

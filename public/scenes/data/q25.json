@@ -1,0 +1,28 @@
+{
+ "id": 25,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда жүк көлігінің жүргізушісі бекітілген Тұрақ ережелерін бұзады ма?",
+  "options": [
+   "Бұзады",
+   "Бұзбайды."
+  ],
+  "explanation": "ЖЖҚ 85-тармағы: тротуардың шетіне оған толық немесе ішінара кіріп тұраққа қоюға тек жеңіл автомобильдерге, мотоциклдерге, мопедтерге және велосипедтерге рұқсат етіледі. Жүк фургоны тротуарға шығып тұр, ал оған бұлай етуге болмайды. Тұтас сызыққа дейінгі 3 м қашықтық мұнда бұзушылық емес: ол 3 м-ден аз болғанда ғана тоқтауға тыйым салынады (87-тармақ, 4-тармақша)."
+ },
+ "ru": {
+  "question": "В данной ситуации нарушает ли водитель грузового автомобиля установленные правила стоянки?",
+  "options": [
+   "Нарушает",
+   "Не нарушает."
+  ],
+  "explanation": "Пункт 85 ПДД РК: стоянка на краю тротуара с полным или частичным заездом на него разрешается только легковым автомобилям, мотоциклам, мопедам и велосипедам. Грузовой фургон заехал на тротуар, а это ему запрещено. Расстояние 3 м до сплошной линии здесь не нарушение: остановка запрещена, только если оно меньше 3 м (п. 87, пп. 4)."
+ },
+ "en": {
+  "question": "In this situation, does the driver of a heavy goods vehicle violate the parking rules?",
+  "options": [
+   "Violates",
+   "Doesn't violate."
+  ],
+  "explanation": "Rule 85: parking on the edge of the sidewalk with full or partial mounting is allowed only for passenger cars, motorcycles, mopeds and bicycles. The van has driven onto the sidewalk, which it may not do. The 3 m gap to the solid line is not the problem: stopping is banned only when it is less than 3 m (Rule 87(4))."
+ }
+}

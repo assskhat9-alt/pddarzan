@@ -1,0 +1,34 @@
+{
+ "id": 408,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Көрсетілген орындардың қайсысында Сізге тоқтатуға болады?",
+  "options": [
+   "Тек-А немесе В",
+   "Тек-В немесе С",
+   "Барлық көрсетілген орындарда рұқсат етіледі",
+   "Барлық көрсетілген орындарда тыйым салынады."
+  ],
+  "explanation": "Елді мекенде трамвай жолы жоқ, әр бағытта бір жолағы бар жолда сол жақта да тоқтауға жол беріледі (ЖЖҚ 84-тармағы). Көрсетілген барлық орын жаяу жүргіншілер өткеліне 5 м-ден жақын емес (87-тармақ, 5-тармақша), сондықтан емтихан жауабы бойынша барлық жерде тоқтауға рұқсат етіледі."
+ },
+ "ru": {
+  "question": "В каком из указанных мест Вам разрешается остановка?",
+  "options": [
+   "Только «А» или «В»",
+   "Только «В» или «С»",
+   "Разрешается на всех указанных местах",
+   "Запрещается на всех указанных местах."
+  ],
+  "explanation": "В населённом пункте на дороге с одной полосой для каждого направления без трамвайных путей остановка допускается и на левой стороне (п. 84 ПДД РК). Все указанные места находятся не ближе 5 м до пешеходного перехода (п. 87, пп. 5), поэтому по экзаменационному ответу остановка разрешена везде."
+ },
+ "en": {
+  "question": "At which of these locations are you allowed to stop?",
+  "options": [
+   "Only - A and B",
+   "Only - B and C",
+   "Allowed at all specified locations",
+   "Prohibited at all specified locations."
+  ],
+  "explanation": "In a built-up area, on a road with one lane each way and no tram tracks, stopping is allowed on the left side too (Rule 84). All the places shown are no closer than 5 m to the pedestrian crossing (Rule 87(5)), so according to the exam answer stopping is allowed everywhere."
+ }
+}

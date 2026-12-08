@@ -1,0 +1,31 @@
+{
+ "id": 462,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Қиылыста тоқтауды қаласаңыз, оңға бұрылыс көрсеткішін қай кезде қосуға тиіссіз?",
+  "options": [
+   "Тек жол \tқиылысына кіргеннен \tкейін \tғана, себебі оңға \tбұрылуға \tтыйым салынған",
+   "Алдын ала, жол қозғалысының басқа қатысушыларын жаңылыстырмау үшін аялдама алдында",
+   "Бұл жағдайда оң жақ бұрылыс көрсеткішін қосу қажет емес."
+  ],
+  "explanation": "ЖЖҚ 48-тармағы: бұрылыс көрсеткішімен сигнал алдын ала беріледі және басқа жол жүрісіне қатысушыларды жаңылыстырмауы тиіс. Мұнда оңға бұрылуға 3.18.1 белгісімен тыйым салынған, сондықтан оң жақ көрсеткішті Сіздің бұрылмай, қиылыстан кейін тоқтайтыныңыз түсінікті болатындай етіп қосу керек."
+ },
+ "ru": {
+  "question": "Когда Вы должны включить указатель правого поворота при намерении остановиться за перекрёстком?",
+  "options": [
+   "Только после въезда на перекрёсток, так как поворот направо запрещён",
+   "Заблаговременно, перед остановкой, чтобы не вводить в заблуждение других участников дорожного движения",
+   "В данной ситуации включение правого указателя поворота не требуется."
+  ],
+  "explanation": "Пункт 48 ПДД РК: сигнал указателем поворота подаётся заблаговременно и не должен вводить в заблуждение других участников движения. Поворот направо здесь запрещён знаком 3.18.1, поэтому включать правый указатель нужно так, чтобы было понятно, что Вы останавливаетесь за перекрёстком, а не поворачиваете."
+ },
+ "en": {
+  "question": "When should you enable the right turn indicator when you intend to stop at the intersection?",
+  "options": [
+   "Only after entering the intersection, since the right turn is prohibited",
+   "In advance, before making a stop, so as not to mislead other road users",
+   "In this situation, turning on the right indicator is not required."
+  ],
+  "explanation": "Rule 48: a turn signal is given in advance and must not mislead other road users. A right turn is banned here by sign 3.18.1, so switch on the right indicator in a way that makes it clear you are stopping beyond the intersection, not turning."
+ }
+}

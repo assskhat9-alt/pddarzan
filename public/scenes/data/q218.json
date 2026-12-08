@@ -1,0 +1,34 @@
+{
+ "id": 218,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, реттеушінің осындай жағдайында Сізге солға бұрылуға рұқсат етіле ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Рұқсат етіледі, жаяу жүргіншілерге жол берумен",
+   "Рұқсат етіледі, жаяу жүргіншілерге жол бермеумен",
+   "Тыйым салынады."
+  ],
+  "explanation": "Реттеуші оң қолын алға созды, ал Сіз оның сол бүйірі жағындасыз. ЖЖҚ 33-тармағы бойынша бұл рельссіз көлік құралдарына барлық бағытта жүруге рұқсат береді. Мұндай сигнал кезінде жаяу жүргіншілерге тек реттеушінің арқа жағынан өтуге рұқсат етіледі, ал сол жақтағы жол оның алдында, сондықтан онда жаяу жүргіншілер жүрмейді және оларға жол берудің қажеті жоқ."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам повернуть налево при таком положении регулировщика?",
+  "options": [
+   "Разрешается",
+   "Разрешается, уступив дорогу пешеходам",
+   "Разрешается, не уступая дорогу пешеходам",
+   "Запрещается."
+  ],
+  "explanation": "Регулировщик вытянул правую руку вперёд, и Вы находитесь со стороны его левого бока. По пункту 33 ПДД РК это разрешает безрельсовым транспортным средствам движение во всех направлениях. Пешеходам при таком сигнале разрешено переходить только за спиной регулировщика, а дорога слева находится перед ним, поэтому пешеходы там не идут, и уступать им не нужно."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to turn left when a traffic controller is in this position?",
+  "options": [
+   "Allowed",
+   "Allowed, giving way to the pedestrians",
+   "Allowed, not giving way to the pedestrians",
+   "Prohibited."
+  ],
+  "explanation": "The traffic controller has extended the right arm forward, and you are on the controller’s left side. Under Rule 33 this allows trackless vehicles to go in all directions. With this signal pedestrians may cross only behind the controller’s back, and the road to the left is in front of the controller, so no pedestrians are crossing there and you need not give way to them."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": 375,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге қандай бағытта қозғалысты жалғастыруға рұқсат етіледі?",
+  "options": [
+   "Тек тура",
+   "Тек оңға",
+   "Тек тура немесе оңға",
+   "Қозғалуға тыйым салынады."
+  ],
+  "explanation": "Реттеушінің қолдары төмен түсірілген, ал Сіз оның бүйірі жағындасыз: рельссіз көлік құралдарына тура және оңға жүруге рұқсат етіледі (ЖЖҚ 33-тармағы). Оның үстіне 5.7.1 белгісі қиылысатын жолдағы қозғалыстың оңға қарай бір жақты екенін көрсетеді. Сондықтан тек тура немесе оңға жүруге болады."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только прямо",
+   "Только направо",
+   "Только прямо или направо",
+   "Движение запрещено."
+  ],
+  "explanation": "Руки регулировщика опущены, и Вы находитесь со стороны его бока: безрельсовым транспортным средствам разрешено движение прямо и направо (п. 33 ПДД РК). Знак 5.7.1 к тому же показывает, что движение по пересекаемой дороге одностороннее направо. Поэтому можно ехать только прямо или направо."
+ },
+ "en": {
+  "question": "In what direction are you allowed to continue driving?",
+  "options": [
+   "Only in the forward direction",
+   "Only to the right",
+   "Only in the forward direction or to the right",
+   "Traffic is prohibited."
+  ],
+  "explanation": "The traffic controller’s arms are down and you are at the controller’s side, so trackless vehicles may go straight and right (Rule 33). Sign 5.7.1 also shows that the crossing road is one-way to the right. So you may only go straight or right."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": 547,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жол учаскесінің қай жағында «Тоқтауға тыйым салынған» белгісі қолданылады:",
+  "options": [
+   "Белгіні орнату орнына дейін жолдың оң жағына ғана",
+   "Белгіні орнату орнынан жолдың оң жағына ғана",
+   "Осы белгі болған кезде жолдың кез келген жағына.."
+  ],
+  "explanation": "3.27 «Тоқтауға тыйым салынған» белгісі тек ол орнатылған жол жағында және ол орнатылған жерден бастап — ең жақын жол қиылысына дейін немесе тақтайшамен көрсетілген орынға дейін әрекет етеді (ЖЖҚ 1-қосымшасы). Сондықтан тоқтауға белгіден кейін оң жақта тыйым салынады."
+ },
+ "ru": {
+  "question": "На какую сторону участка дороги распространяется действие знака \t«Остановка запрещена»:",
+  "options": [
+   "Только на правую сторону дороги до места установки знака",
+   "Только на правую сторону дороги от места установки знака",
+   "На любую сторону дороги при наличии данного знака."
+  ],
+  "explanation": "Знак 3.27 «Остановка запрещена» действует только на той стороне дороги, на которой он установлен, и от места его установки — до ближайшего перекрёстка или до места, указанного табличкой (приложение 1 к ПДД РК). Поэтому остановка запрещена на правой стороне после знака."
+ },
+ "en": {
+  "question": "On which side of the road section to be applied the sign \"Stopping prohibited\":",
+  "options": [
+   "Only on the right side of the road, till the place of sign installation",
+   "Only on the right side of the road from the place of sign installation",
+   "On either side of the road with this sign."
+  ],
+  "explanation": "Sign 3.27 “No stopping” applies only to the side of the road where it stands, from the sign up to the next intersection or the point shown by a plate (Appendix 1 to the Rules). So stopping is banned on the right side after the sign."
+ }
+}

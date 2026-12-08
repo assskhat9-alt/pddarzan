@@ -1,0 +1,34 @@
+{
+ "id": 346,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Ортаңғы жолақ бойынша қандай бағытта Сізге қозғалысты \tжалғастыруға рұқсат беріледі?",
+  "options": [
+   "Тек солға",
+   "Тек тура",
+   "Тек оңға",
+   "Тек солға немесе кері бағытта."
+  ],
+  "explanation": "5.8.1 «Жолақтар бойынша жүру бағыттары» белгісі әр жолақта рұқсат етілген бағыттарды көрсетеді: ортаңғы жолақпен — тек тура. Мұндай белгі болғанда маневрлер тиісті жолақтармен жасалады (ЖЖҚ 52-тармағы)."
+ },
+ "ru": {
+  "question": "В каком направлении Вам можно продолжить движение по средней полосе?",
+  "options": [
+   "Только налево",
+   "Только прямо",
+   "Только направо",
+   "Только налево или в обратном направлении."
+  ],
+  "explanation": "Знак 5.8.1 «Направления движения по полосам» показывает разрешённые направления на каждой полосе: по средней полосе — только прямо. При наличии такого знака манёвры выполняются по соответствующим полосам (п. 52 ПДД РК)."
+ },
+ "en": {
+  "question": "In which direction are you allowed to continue driving in the middle lane?",
+  "options": [
+   "Only to the left",
+   "Only in the forward direction",
+   "Only to the right",
+   "Only to the left or in the opposite direction."
+  ],
+  "explanation": "Sign 5.8.1 “Lane directions” shows the permitted directions for each lane: from the middle lane only straight ahead. Where this sign is installed, manoeuvres are made from the matching lanes (Rule 52)."
+ }
+}

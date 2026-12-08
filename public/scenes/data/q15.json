@@ -1,0 +1,31 @@
+{
+ "id": 15,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда жолдың тар учаскесіне Сізге бірінші болып кіруге рұқсат етіле ме?",
+  "options": [
+   "Рұқсат етіледі",
+   "Егер Сіз трактордың қозғалысын қиындатпасаңыз, рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "Көпірдің алдында 2.7 «Қарсы жүру алдындағы басымдық» белгісі орнатылған: осы тар учаскеде Сіз қарсы көлік құралдарына қарағанда басымдыққа ие боласыз. Қарсы келе жатқан трактор Сізге жол беруге міндетті, сондықтан Сіз бірінші кіре аласыз."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам въехать на узкий участок дороги первым?",
+  "options": [
+   "Разрешается",
+   "Разрешается, если Вы не затрудните движение трактору",
+   "Запрещается."
+  ],
+  "explanation": "Перед мостом установлен знак 2.7 «Преимущество перед встречным движением»: на этом узком участке Вы пользуетесь преимуществом по отношению к встречным транспортным средствам. Встречный трактор обязан уступить Вам, поэтому Вы можете въехать первым."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to be the first to enter the narrow section of the road?",
+  "options": [
+   "Allowed",
+   "Allowed if you do not hamper the tractor movement",
+   "Prohibited."
+  ],
+  "explanation": "Sign 2.7 “Priority over oncoming traffic” stands before the bridge: on this narrow section you have priority over oncoming vehicles. The oncoming tractor must give way, so you may enter first."
+ }
+}

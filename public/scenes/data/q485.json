@@ -1,0 +1,28 @@
+{
+ "id": 485,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Көрсетілген жерде Сізге тоқтауға болады ма?",
+  "options": [
+   "Рұқсат етіледі",
+   "Тыйым салынады."
+  ],
+  "explanation": "ЖЖҚ 87-тармағының 4-тармақшасы тоқтаған көлік құралы мен тұтас жол таңбасының арасы 3 м-ден аз болатын жерде тоқтауға тыйым салады. Мұнда сызыққа дейін шамамен 1 м қалады, сондықтан тоқтауға болмайды."
+ },
+ "ru": {
+  "question": "Разрешается ли Вам остановка в указанном месте?",
+  "options": [
+   "Разрешается",
+   "Запрещается."
+  ],
+  "explanation": "Пункт 87, пп. 4 ПДД РК запрещает остановку там, где расстояние между остановившимся транспортным средством и сплошной линией разметки менее 3 м. Здесь до линии остаётся около 1 м, поэтому останавливаться нельзя."
+ },
+ "en": {
+  "question": "Are you allowed to stop at the specified location?",
+  "options": [
+   "Allowed",
+   "Prohibited."
+  ],
+  "explanation": "Rule 87(4) bans stopping where the distance between the stopped vehicle and a solid line is less than 3 m. Here only about 1 m would remain, so you may not stop."
+ }
+}

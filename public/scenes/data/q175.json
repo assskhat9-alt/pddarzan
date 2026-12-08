@@ -1,0 +1,28 @@
+{
+ "id": 175,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Тура бағытта жүрген кезде, Сіз қызыл жеңіл автомобиль жүргізушісіне жол беруге міндеттісіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Сіз жолақты ауыстырмай тура келе жатырсыз, ал қызыл автомобиль Сіздің жолағыңызға қайта құрылғалы жатыр. ЖЖҚ 51-тармағы: қатар ауыстыру кезінде жүргізуші жүру бағытын өзгертпей қатарлас келе жатқан көлік құралдарына жол береді. Сондықтан жолды Сіз емес, ол беруі тиіс."
+ },
+ "ru": {
+  "question": "Обязаны ли Вы уступить дорогу водителю красного легкового автомобиля при движении в прямом направлении?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Вы едете прямо, не меняя полосы, а красный автомобиль собирается перестроиться в Вашу полосу. Пункт 51 ПДД РК: при перестроении водитель уступает дорогу транспортным средствам, движущимся попутно без изменения направления движения. Поэтому уступать должен он, а не Вы."
+ },
+ "en": {
+  "question": "Are you obliged to give way to the red motor-car driver when driving in the forward direction?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "You are going straight without changing lanes, and the red car is about to move into your lane. Rule 51: a driver changing lanes gives way to vehicles travelling in the same direction without changing course. So it must give way, not you."
+ }
+}

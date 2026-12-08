@@ -1,0 +1,31 @@
+{
+ "id": 507,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Сізге қандай бағыттарда қозғалысты жалғастыруға рұқсат етіледі ?",
+  "options": [
+   "Тек оңға",
+   "Тек тура немесе оңға",
+   "Барлық бағыттарда тыйым салынады."
+  ],
+  "explanation": "Қызыл сигнал жүруге тыйым салады (ЖЖҚ 24-тармағы), ал қосымша секция бойынша оңға тек жасыл бағыттауыш жанғанда ғана бұрылуға болады. Секция сөніп тұр, бұл оның бағыты бойынша жүруге тыйым салуды білдіреді (25-тармақ). Сондықтан қазір ешқайда жүруге болмайды."
+ },
+ "ru": {
+  "question": "В каком направлении Вам разрешается продолжить движение?",
+  "options": [
+   "Только направо",
+   "Только прямо или направо",
+   "Запрещается во всех направлениях."
+  ],
+  "explanation": "Красный сигнал запрещает движение (п. 24 ПДД РК), а поворот направо по дополнительной секции возможен только при включённой зелёной стрелке. Секция выключена, а это означает запрещение движения в её направлении (п. 25). Поэтому сейчас ехать нельзя никуда."
+ },
+ "en": {
+  "question": "In which directions are you allowed to driving?",
+  "options": [
+   "Only to the right",
+   "Only in the forward direction or to the right",
+   "Prohibited in all directions."
+  ],
+  "explanation": "Red forbids movement (Rule 24), and turning right on the additional section is possible only when its green arrow is lit. The section is off, which means movement in its direction is forbidden (Rule 25). So for now you may not go anywhere."
+ }
+}

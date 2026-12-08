@@ -1,0 +1,28 @@
+{
+ "id": 248,
+ "correctIndex": 0,
+ "kk": {
+  "question": "Бұл жағдайда, Сіз қарсы келе жатқан жеңіл автомобильге жол беруге міндеттісіз бе?",
+  "options": [
+   "Жоқ",
+   "Иә."
+  ],
+  "explanation": "Тастар қарсы жолақта жатыр, яғни кедергі қарсы келе жатқан автомобильдің жағында. ЖЖҚ 83-тармағы бойынша өз жағында кедергі бар жүргізуші жол береді, сондықтан қарсы келе жатқан автомобиль Сізді өткізуі тиіс."
+ },
+ "ru": {
+  "question": "В \tданной \tситуации \tобязаны \tли \tВы \tуступить \tдорогу \tвстречному \tлегковому автомобилю?",
+  "options": [
+   "Нет",
+   "Да."
+  ],
+  "explanation": "Камни лежат на встречной полосе, то есть препятствие на стороне встречного автомобиля. По пункту 83 ПДД РК уступает тот водитель, на стороне которого препятствие, поэтому встречный автомобиль должен пропустить Вас."
+ },
+ "en": {
+  "question": "In this situation, are you obliged to give way to the oncoming car?",
+  "options": [
+   "No",
+   "Yes."
+  ],
+  "explanation": "The rocks are in the oncoming lane, so the obstacle is on the oncoming car’s side. Under Rule 83 the driver with the obstacle on their side gives way, so the oncoming car must let you pass."
+ }
+}

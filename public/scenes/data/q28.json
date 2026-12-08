@@ -1,0 +1,31 @@
+{
+ "id": 28,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда Сіз жеңіл автомобильге жол беруге міндеттісіз бе?",
+  "options": [
+   "Міндеттісіз",
+   "Иә, міндеттісіз, себебі ол оң жағынан жақындап келеді",
+   "Міндетті емессіз."
+  ],
+  "explanation": "Сіз автомагистральмен (5.1 белгісі) келе жатырсыз, ал жеңіл автомобиль оған оң жақтан екпін алу жолағымен кіріп келеді. ЖЖҚ 57-тармағы: жолға екпін алу жолағымен кірген жүргізуші осы жолмен жүріп келе жатқан көлік құралдарына жол бере отырып, көрші жолаққа қайта құрылады. Демек, жолды Сіз емес, ол береді."
+ },
+ "ru": {
+  "question": "В данной ситуации обязаны ли Вы уступить дорогу легковому автомобилю?",
+  "options": [
+   "Обязаны",
+   "Да, обязаны, так как он приближается с правой стороны",
+   "Не обязаны."
+  ],
+  "explanation": "Вы едете по автомагистрали (знак 5.1), а легковой автомобиль въезжает на неё справа по полосе разгона. Пункт 57 ПДД РК: при въезде на дорогу по полосе разгона водитель перестраивается на соседнюю полосу, уступая дорогу транспортным средствам, движущимся по этой дороге. Значит, уступает он, а не Вы."
+ },
+ "en": {
+  "question": "In this situation, are you obliged to give way to the motor-car?",
+  "options": [
+   "Are obliged",
+   "Yes, obligated, as he approaches from the right side",
+   "Not required."
+  ],
+  "explanation": "You are on a motorway (sign 5.1) and the car is joining from the right via an acceleration lane. Rule 57: a driver joining from an acceleration lane moves into the adjacent lane, giving way to vehicles already on the road. So the car gives way, not you."
+ }
+}

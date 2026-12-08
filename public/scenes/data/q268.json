@@ -1,0 +1,31 @@
+{
+ "id": 268,
+ "correctIndex": 2,
+ "kk": {
+  "question": "Бұл жағдайда, Сізге орта жолаққа шығуға рұқсат етіледі ме?",
+  "options": [
+   "Айналып өту үшін рұқсат етіледі",
+   "Солға бұрылар алдында ауысу үшін рұқсат етіледі",
+   "Басып озу, айналып өту, солға бұрылу және бұрылыс үшін рұқсат етіледі."
+  ],
+  "explanation": "Екі жақты қозғалысы бар үш жолақты жолда ортаңғы жолақ екі бағытқа да басып озу, айналып өту, солға бұрылу және кері бұрылу үшін қызмет етеді, ал шеткі сол жақ жолаққа шығуға тыйым салынған (ЖЖҚ 62-тармағы). 1.19 «Екі жақты қозғалыс» белгісі ортаңғы жолақпен қарсы келе жатқандардың да жүре алатынын еске салады. Бұл ереже ЖЖҚ-ның бұрынғы редакциясында тікелей жазылған."
+ },
+ "ru": {
+  "question": "В данной ситуации разрешается ли Вам выезжать на среднюю полосу?",
+  "options": [
+   "Разрешается для объезда",
+   "Разрешается для перестроения перед поворотом налево",
+   "Разрешается для обгона, объезда, поворта налево и разворота."
+  ],
+  "explanation": "На трёхполосной дороге с двусторонним движением средняя полоса служит обоим направлениям для обгона, объезда, поворота налево и разворота, а выезд на крайнюю левую полосу запрещён (п. 62 ПДД РК). Знак 1.19 «Двустороннее движение» напоминает, что по средней полосе могут ехать и встречные. Прямо это правило записано в прежней редакции ПДД."
+ },
+ "en": {
+  "question": "In this situation, are you allowed to move to the middle lane?",
+  "options": [
+   "Allowed for bypass",
+   "Allowed for the lane-change before turning left",
+   "Allowed for overtaking, bypass, left turn and U-turn."
+  ],
+  "explanation": "On a three-lane two-way road, the middle lane serves both directions for overtaking, going around obstacles, turning left and U-turns, while entering the extreme left lane is prohibited (Rule 62). Sign 1.19 “Two-way traffic” reminds you that oncoming vehicles may use the middle lane too. The earlier wording of the Rules stated this expressly."
+ }
+}

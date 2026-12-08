@@ -1,0 +1,28 @@
+{
+ "id": 479,
+ "correctIndex": 1,
+ "kk": {
+  "question": "Жол қиылысында бұрылысты орындау кезінде, Сіз автобусқа жол беру керексіз бе?",
+  "options": [
+   "Иә",
+   "Жоқ."
+  ],
+  "explanation": "Сізге бағдаршамның рұқсат беретін сигналы, ал сол жақтағы автобусқа тыйым салатын сигнал жанып тұр: ол стоп-сызықтың алдында тоқтауы тиіс (ЖЖҚ 36-тармағы). Сондықтан жол қиылысында кері бұрылғанда автобусқа жол берудің қажеті жоқ."
+ },
+ "ru": {
+  "question": "При выполнении разворота на перекрёстке должны ли Вы уступить дорогу автобусу?",
+  "options": [
+   "Да",
+   "Нет."
+  ],
+  "explanation": "Для Вас горит разрешающий сигнал светофора, а для автобуса слева — запрещающий: он должен остановиться перед стоп-линией (п. 36 ПДД РК). Поэтому, разворачиваясь на перекрёстке, уступать автобусу не нужно."
+ },
+ "en": {
+  "question": "When making a U-turn at the intersection, do you have to give way to the bus?",
+  "options": [
+   "Yes",
+   "No."
+  ],
+  "explanation": "You have a green light and the bus on the left has a red one, so it must stop at the stop line (Rule 36). So when making a U-turn at the intersection you need not give way to the bus."
+ }
+}
