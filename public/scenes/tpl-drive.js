@@ -289,6 +289,22 @@ function addRamp(scene, edgeX, ramp, tex, whiteMat) {
   };
   const edgeOuter = L, edgeInner = R;                           // path runs towards -Z, so L is the far (right-hand) edge
   strip(edgeOuter, 0.14, 0.05, false); strip(edgeInner, 0.14, 0.05, true);
+  // low metal guardrails (W-beam) along both edges of the slip road while it is still apart from the carriageway
+  const steel = new THREE.MeshStandardMaterial({ color: 0xaeb4ba, roughness: 0.45, metalness: 0.7 }), postM = new THREE.MeshStandardMaterial({ color: 0x5a5f64, roughness: 0.8 });
+  const rail = (pts, off) => {
+    const sel = pts.filter(([, z]) => z > (ramp.railUntil ?? -95));
+    let last = null;
+    sel.forEach(([x, z], i) => {
+      if (i === 0 || i === sel.length - 1) return;
+      const [px, pz] = sel[i - 1], dx = x - px, dz = z - pz, len = Math.hypot(dx, dz) || 1, ox = x + off, a = Math.atan2(dx, dz);
+      const b = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.32, len + 0.05), steel);
+      b.position.set(ox, 0.62, (z + pz) / 2); b.rotation.y = a; b.position.x = (x + px) / 2 + off; scene.add(b);
+      if (!last || Math.hypot(x - last[0], z - last[1]) > 4) {
+        const post = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.8, 0.1), postM); post.position.set(ox + (off > 0 ? 0.06 : -0.06), 0.4, z); scene.add(post); last = [x, z];
+      }
+    });
+  };
+  rail(edgeOuter, 0.55); rail(edgeInner, -0.55);
 }
 
 export function driveScene(cfg) {

@@ -11,7 +11,7 @@ const CAR = [[100, 230], [68, 160], [46, 100], [24, 40], [13.6, -20], [10.8, -70
 export const build = driveScene({
   world: { type: 'multilane', lanes: ['up', 'up', 'down', 'down'], laneW: 3.75, seed: 28, ramp: { pts: RAMP } },
   duration: 7, answerDuration: 8,
-  gantries: [{ z: -60, x0: -7.5, x1: 7.5, items: [{ x: 1.9, code: '5.1', size: 2.0 }, { x: 5.6, code: '5.1', size: 2.0 }] }],
+  gantries: [{ z: -330, x0: -7.5, x1: 7.5, items: [{ x: 1.9, code: '5.1', size: 2.0 }, { x: 5.6, code: '5.1', size: 2.0 }] }],
   me: { path: [[5.6, 150], [5.6, -900]], intro: [[0, 0], [7, 158]], answer: [[0, 158], [8, 360]] },
   actors: [
     { kind: 'car', color: 0xd62828, path: CAR,
