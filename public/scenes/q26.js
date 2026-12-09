@@ -9,9 +9,11 @@ export const build = driveScene({
   duration: 7, answerDuration: 8,
   // vertical pole at the road edge, a horizontal arm (90°) out over the road; the light hangs on the arm towards
   // the middle of the road and the main-road sign hangs right beside the light, on the same arm
-  props: [{ type: 'pole', x: 6.2, z: 10.1, h: 5.0 }],
-  lights: [{ x: 2.5, z: 10.1, poleH: 3.9, intro: 'green', mount: [6.2, 10.1] }, { x: -4.8, z: -6, intro: 'green' }],
-  signs: [{ code: '2.1', x: 3.55, z: 10.1, poleH: 3.86, mount: [6.2, 10.1] }],
+  props: [{ type: 'pole', x: 6.2, z: 10.1, h: 5.0 }, { type: 'pole', x: -6.2, z: -10.1, h: 5.0 }],
+  lights: [{ x: 2.5, z: 10.1, poleH: 3.9, intro: 'green', mount: [6.2, 10.1] }, { x: -4.8, z: -6, intro: 'green' },
+    { x: -2.5, z: -10.1, poleH: 3.9, rotY: Math.PI, intro: 'green', mount: [-6.2, -10.1] }],   // same installation for the oncoming direction
+  signs: [{ code: '2.1', x: 3.55, z: 10.1, poleH: 3.86, mount: [6.2, 10.1] },
+    { code: '2.1', x: -3.55, z: -10.1, poleH: 3.86, rotY: Math.PI, mount: [-6.2, -10.1] }],
   peds: [
     { x: -6.0, z: -9.0, rotY: Math.PI, walk: [0, 1.25], look: { top: 0x3d5a80 } },
     { x: -7.0, z: -10.5, rotY: Math.PI, walk: [0, 1.3], look: { top: 0xb5523b, h: 1.64 } }
