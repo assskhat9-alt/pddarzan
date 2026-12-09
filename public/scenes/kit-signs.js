@@ -195,10 +195,19 @@ const DRAW = {
   // 1.2 Level crossing without barrier (warning triangle with a locomotive)
   '1.2': (g) => {
     warn(g);
+    // steam locomotive facing left: flared chimney, dome, boiler, cab with a window, wheels, cowcatcher, rail
     g.fillStyle = BLACK;
-    g.fillRect(170, 300, 170, 60); g.fillRect(300, 250, 50, 60); g.fillRect(190, 270, 30, 40);
-    for (const x of [195, 245, 295]) { g.beginPath(); g.arc(x, 375, 20, 0, Math.PI * 2); g.fill(); }
-    g.fillRect(150, 395, 212, 10);
+    g.beginPath(); g.roundRect(168, 298, 150, 54, 10); g.fill();                       // boiler
+    g.fillRect(152, 304, 22, 48);                                                       // smokebox front
+    g.beginPath(); g.moveTo(174, 300); g.lineTo(180, 266); g.lineTo(168, 250); g.lineTo(212, 250);
+    g.lineTo(200, 266); g.lineTo(206, 300); g.closePath(); g.fill();                    // chimney
+    g.beginPath(); g.arc(250, 300, 17, Math.PI, 0); g.fill();                           // dome
+    g.fillRect(300, 238, 64, 116); g.fillRect(292, 228, 80, 14);                        // cab + roof
+    g.fillStyle = WHITE; g.fillRect(316, 256, 32, 30); g.fillStyle = BLACK;             // cab window
+    g.fillRect(150, 350, 218, 14);                                                      // frame
+    g.beginPath(); g.moveTo(152, 362); g.lineTo(136, 388); g.lineTo(166, 388); g.closePath(); g.fill();   // cowcatcher
+    for (const [x, r] of [[192, 21], [242, 21], [334, 22]]) { g.beginPath(); g.arc(x, 370, r, 0, Math.PI * 2); g.fill(); }
+    g.fillRect(132, 394, 248, 10);                                                      // rail
     return 'triangle';
   },
   // 1.1 Level crossing with barrier (fence)
