@@ -7,9 +7,10 @@ const LEFT_TURN = [[1.4, 55], [1.4, 14], [1.3, 6], [0.4, 0.5], [-3, -1.3], [-9, 
 export const build = driveScene({
   world: { type: 'junction', seed: 26 },
   duration: 7, answerDuration: 8,
-  lights: [{ x: 4.6, z: 10.1, intro: 'green' }, { x: -4.8, z: -6, intro: 'green' }],
-  // as in the picture: ONE traffic-light pole; the light on it (nearer the road) and the main-road sign right beside it, a bit further out
-  signs: [{ code: '2.1', x: 5.55, z: 10.1, poleH: 3.3, mount: [4.6, 10.1] }],
+  lights: [{ x: 5.1, z: 10.1, poleH: 2.9, intro: 'green', mount: [5.6, 10.1] }, { x: -4.8, z: -6, intro: 'green' }],
+  // as on real Kazakh junctions: ONE tall pole; the main-road sign fixed on the pole near its top,
+  // the traffic light hung on the side of the same pole (road side), just below the sign
+  signs: [{ code: '2.1', x: 5.6, z: 10.1, poleH: 4.0 }],
   peds: [
     { x: -6.0, z: -9.0, rotY: Math.PI, walk: [0, 1.25], look: { top: 0x3d5a80 } },
     { x: -7.0, z: -10.5, rotY: Math.PI, walk: [0, 1.3], look: { top: 0xb5523b, h: 1.64 } }
