@@ -7,13 +7,16 @@ const LEFT_TURN = [[1.4, 55], [1.4, 14], [1.3, 6], [0.4, 0.5], [-3, -1.3], [-9, 
 export const build = driveScene({
   world: { type: 'junction', seed: 26 },
   duration: 7, answerDuration: 8,
-  lights: [{ x: 4.8, z: 10.1, intro: 'green' }, { x: -4.8, z: -6, intro: 'green' }],
-  signs: [{ code: '2.1', x: 4.8, z: 14 }],
+  // vertical pole at the road edge, a horizontal arm (90°) out over the road; the light hangs on the arm towards
+  // the middle of the road and the main-road sign hangs right beside the light, on the same arm
+  props: [{ type: 'pole', x: 6.2, z: 10.1, h: 5.0 }],
+  lights: [{ x: 2.5, z: 10.1, poleH: 3.9, intro: 'green', mount: [6.2, 10.1] }, { x: -4.8, z: -6, intro: 'green' }],
+  signs: [{ code: '2.1', x: 3.55, z: 10.1, poleH: 3.86, mount: [6.2, 10.1] }],
   peds: [
     { x: -6.0, z: -9.0, rotY: Math.PI, walk: [0, 1.25], look: { top: 0x3d5a80 } },
     { x: -7.0, z: -10.5, rotY: Math.PI, walk: [0, 1.3], look: { top: 0xb5523b, h: 1.64 } }
   ],
-  me: { path: LEFT_TURN, intro: [[0, 0], [3.5, 20], [7, 33]], answer: [[0, 33], [2, 40], [4.6, 42], [6, 47], [8, 60]], blink: 'left' },
+  me: { path: LEFT_TURN, intro: [[0, 0], [3.5, 18], [7, 28]], answer: [[0, 28], [2, 38], [4.6, 42], [6, 47], [8, 60]], blink: 'left' },
   actors: [
     { kind: 'suv', color: 0xf2f2f2, lights: true, path: [[-1.75, -120], [-1.75, 150]], intro: [[0, 40], [7, 88]], answer: [[0, 88], [4, 125], [8, 160]] }
   ]
