@@ -14,13 +14,13 @@ export const build = driveScene({
   //  - yellow main-road diamond on a short bracket on the RIGHT side of the pole, upper section.
   props: [{ type: 'pole', x: 6.0, z: 10.1, h: 6.0 }],
   lights: [
-    { x: 5.45, z: 10.1, poleH: 2.1, scale: 1.12, rotY: 0.12, intro: 'green', mount: [6.0, 10.1] },
+    { x: 6.0, z: 10.3, poleH: 2.1, scale: 1.12, intro: 'green', mount: [6.0, 10.1] },
     { x: 3.85, z: 10.1, poleH: 3.45, scale: 0.85, intro: 'green', mount: [6.0, 10.1] },
     { x: -4.8, z: -6, intro: 'green' }
   ],
   signs: [
     { code: '5.8.1.three', x: 4.45, z: 10.05, poleH: 4.0, size: 1.3, mount: [6.0, 10.1] },
-    { code: '2.1', x: 6.75, z: 10.1, poleH: 3.55, rotY: -0.12, mount: [6.0, 10.1] }
+    { code: '2.1', x: 7.08, z: 10.3, poleH: 2.4, mount: [6.0, 10.1] }
   ],
   peds: [
     { x: -6.0, z: -9.0, rotY: Math.PI, walk: [0, 1.25], look: { top: 0x3d5a80 } },
