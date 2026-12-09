@@ -9,7 +9,7 @@ export const build = driveScene({
   duration: 7, answerDuration: 8,
   lights: [{ x: 4.4, z: 10.1, intro: 'green', mount: [6.3, 10.1] }, { x: -4.8, z: -6, intro: 'green' }],
   // as in the picture: the pole stands at the edge with the main-road sign on it; the light hangs on an arm nearer the road
-  signs: [{ code: '2.1', x: 6.3, z: 10.1, poleH: 3.3 }],
+  signs: [{ code: '2.1', x: 6.3, z: 10.1, poleH: 4.15 }],
   peds: [
     { x: -6.0, z: -9.0, rotY: Math.PI, walk: [0, 1.25], look: { top: 0x3d5a80 } },
     { x: -7.0, z: -10.5, rotY: Math.PI, walk: [0, 1.3], look: { top: 0xb5523b, h: 1.64 } }
