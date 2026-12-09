@@ -8,7 +8,8 @@ export const build = driveScene({
   world: { type: 'junction', seed: 26 },
   duration: 7, answerDuration: 8,
   lights: [{ x: 4.8, z: 10.1, intro: 'green' }, { x: -4.8, z: -6, intro: 'green' }],
-  signs: [{ code: '2.1', x: 4.8, z: 14 }],
+  // as in the picture: the main-road sign hangs on the traffic light's pole, to the right of the light head
+  signs: [{ code: '2.1', x: 5.75, z: 10.1, poleH: 3.35, mount: [4.8, 10.1] }],
   peds: [
     { x: -6.0, z: -9.0, rotY: Math.PI, walk: [0, 1.25], look: { top: 0x3d5a80 } },
     { x: -7.0, z: -10.5, rotY: Math.PI, walk: [0, 1.3], look: { top: 0xb5523b, h: 1.64 } }
