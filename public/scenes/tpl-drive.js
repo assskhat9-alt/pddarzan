@@ -465,6 +465,12 @@ export function driveScene(cfg) {
         for (const s of [-1, 1]) box(0.05, 0.5, 11, 0x3f8f3a, s * 9, 0.25, 0);
         continue;
       }
+      if (pr.type === 'pole') {                      // tall grey street pole { x, z, h, r } for signs/lights hung on it (mount: [x, z])
+        const m = new THREE.Mesh(new THREE.CylinderGeometry((pr.r || 0.11) * 0.85, pr.r || 0.11, pr.h || 6.8, 12), mat.std(0x9aa0a6, 0.45, 0.6));
+        m.position.set(pr.x, (pr.h || 6.8) / 2, pr.z); m.castShadow = true;
+        scene.add(m);
+        continue;
+      }
       if (pr.type === 'dimension') {                 // yellow double-headed measuring arrow painted on the road { x0, x1, z, color }
         const x0 = Math.min(pr.x0, pr.x1), x1 = Math.max(pr.x0, pr.x1), hl = 0.9, hw = 0.75, bw = 0.3;
         const s = new THREE.Shape();
