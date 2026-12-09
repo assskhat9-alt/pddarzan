@@ -223,14 +223,14 @@ const DRAW = {
   },
   // 1.4.x Approach to a level crossing (red diagonal stripes on white, 3/2/1)
   '1.4': (g, n = '3') => {
-    g.fillStyle = WHITE; g.fillRect(176, 8, 160, 496);
-    g.strokeStyle = '#222'; g.lineWidth = 4; g.strokeRect(176, 8, 160, 496);
-    g.save(); g.beginPath(); g.rect(176, 8, 160, 496); g.clip();
+    // white plate with a rounded black edge; stripes rise to the right, centred as on the real plates
+    g.fillStyle = WHITE; g.beginPath(); g.roundRect(166, 20, 180, 472, 26); g.fill();
+    g.strokeStyle = BLACK; g.lineWidth = 10; g.stroke();
+    g.save(); g.beginPath(); g.roundRect(171, 25, 170, 462, 22); g.clip();
     g.fillStyle = RED;
-    const k = +n;
-    for (let i = 0; i < k; i++) {
-      const y = 70 + i * 140;
-      g.beginPath(); g.moveTo(176, y + 60); g.lineTo(336, y); g.lineTo(336, y + 50); g.lineTo(176, y + 110); g.closePath(); g.fill();
+    const offs = { 1: [0], 2: [-50, 50], 3: [-90, 0, 90] }[+n] || [0];
+    for (const o of offs) {
+      g.beginPath(); g.moveTo(160, 290 + o); g.lineTo(350, 180 + o); g.lineTo(350, 230 + o); g.lineTo(160, 340 + o); g.closePath(); g.fill();
     }
     g.restore();
     return 'rect';
