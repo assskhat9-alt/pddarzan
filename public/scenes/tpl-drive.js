@@ -269,7 +269,7 @@ export function driveScene(cfg) {
       if (s.mount) {                                 // sign hung on another pole (e.g. a traffic light's): no own pole, a short arm instead
         const own = g.children.find(c => c.geometry && c.geometry.type === 'CylinderGeometry');
         if (own) g.remove(own);
-        const ay = (s.y ?? H) + (s.poleH ?? 2.3), dx = s.x - s.mount[0], dz = s.z - s.mount[1], L = Math.hypot(dx, dz);
+        const ay = (s.y ?? H) + (s.poleH ?? 2.3) + (s.size || 0.75) * 1.45 * 0.5, dx = s.x - s.mount[0], dz = s.z - s.mount[1], L = Math.hypot(dx, dz);
         const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, L, 8), mat.std(0x8a9096, 0.5, 0.6));
         arm.rotation.z = Math.PI / 2; arm.rotation.y = -Math.atan2(dz, dx);
         arm.position.set((s.x + s.mount[0]) / 2, ay, (s.z + s.mount[1]) / 2 - 0.06);
