@@ -447,6 +447,26 @@ export function driveScene(cfg) {
         for (const s of [-1, 1]) box(0.05, 0.5, 11, 0x3f8f3a, s * 9, 0.25, 0);
         continue;
       }
+      if (pr.type === 'house') {                     // private house / villa { x, z, rotY, w, d, floors, wall, roof }: walls, windows, gable roof
+        const g = new THREE.Group();
+        g.position.set(pr.x, 0, pr.z); g.rotation.y = pr.rotY || 0; scene.add(g);
+        const w = pr.w || 10, d = pr.d || 9, H = (pr.floors || 2) * 3.1;
+        const walls = new THREE.Mesh(new THREE.BoxGeometry(w, H, d), mat.std(pr.wall ?? 0xf1e6cf, 0.85));
+        walls.position.y = H / 2; walls.castShadow = walls.receiveShadow = true; g.add(walls);
+        const roofShape = new THREE.Shape(); roofShape.moveTo(-w / 2 - 0.6, 0); roofShape.lineTo(w / 2 + 0.6, 0); roofShape.lineTo(0, w * 0.32); roofShape.closePath();
+        const roof = new THREE.Mesh(new THREE.ExtrudeGeometry(roofShape, { depth: d + 1.2, bevelEnabled: false }), mat.std(pr.roof ?? 0x6b4a3a, 0.7));
+        roof.position.set(0, H, -(d + 1.2) / 2); roof.castShadow = true; g.add(roof);
+        const glass = mat.std(0x2f4a5f, 0.15, 0.4), frame = mat.std(0xffffff, 0.6);
+        const nx = Math.max(2, Math.round(w / 3.2));
+        for (let f = 0; f < (pr.floors || 2); f++) for (let i = 0; i < nx; i++) {     // windows on the street side (+Z)
+          const x = -w / 2 + (i + 0.5) * w / nx, y = f * 3.1 + 1.7;
+          const fr = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1.8, 0.08), frame); fr.position.set(x, y, d / 2 + 0.03); g.add(fr);
+          const gl = new THREE.Mesh(new THREE.BoxGeometry(1.35, 1.55, 0.1), glass); gl.position.set(x, y, d / 2 + 0.05); g.add(gl);
+        }
+        const fence = new THREE.Mesh(new THREE.BoxGeometry(w + 6, 1.1, 0.25), mat.std(pr.fence ?? 0xd9d2c2, 0.8));
+        fence.position.set(0, 0.55, d / 2 + 3); fence.castShadow = true; g.add(fence);
+        continue;
+      }
       if (pr.type === 'gas') {                       // filling station beside the road: paved yard, canopy, pumps { x, z, side }
         const s = pr.side || 1;
         const yard = new THREE.Mesh(new THREE.PlaneGeometry(14, 22), mat.std(0x55585e, 0.95));
