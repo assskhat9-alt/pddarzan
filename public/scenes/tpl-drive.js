@@ -576,6 +576,19 @@ export function driveScene(cfg) {
         const f = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.4, 0.05), mat.std(0xd81e1e, 0.7)); f.position.set(pr.x, 0.6, (pr.z0 + pr.z1) / 2); scene.add(f);
         continue;
       }
+      if (pr.type === 'zigzag') {                    // marking 1.17 (bus stop): yellow zigzag along the kerb { x0, x1, z0, z1, step }
+        const ym = mat.std(0xf2c200, 0.7), st = pr.step || 1.8;
+        let k = 0;
+        for (let z = pr.z0; z > pr.z1 + st / 2; z -= st, k++) {
+          const xa = k % 2 ? pr.x1 : pr.x0, xb = k % 2 ? pr.x0 : pr.x1, dx = xb - xa, len = Math.hypot(dx, st);
+          const m = new THREE.Mesh(new THREE.PlaneGeometry(0.16, len + 0.12), ym);
+          m.rotation.set(-Math.PI / 2, Math.atan2(dx, -st), 0, 'YXZ');
+          m.position.set((xa + xb) / 2, 0.04, z - st / 2); scene.add(m);
+        }
+        const e = new THREE.Mesh(new THREE.PlaneGeometry(0.14, Math.abs(pr.z0 - pr.z1)), ym);
+        e.rotation.x = -Math.PI / 2; e.position.set(pr.x1 + 0.1, 0.04, (pr.z0 + pr.z1) / 2); scene.add(e);
+        continue;
+      }
       if (pr.type === 'yellowdash') {                // marking 1.10: broken yellow line along the kerb { x, z0, z1 }
         const ym = mat.std(0xf2c200, 0.7);
         for (let z = pr.z0; z > pr.z1; z -= 2.4) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.012, 1.4), ym); m.position.set(pr.x, 0.04, z - 0.7); scene.add(m); }
@@ -742,7 +755,7 @@ export function driveScene(cfg) {
         const t = tex.asphalt(); t.repeat.set(Math.abs(pr.x1 - pr.x0) / 6, Math.abs(pr.z1 - pr.z0) / 6);
         const lot = new THREE.Mesh(new THREE.PlaneGeometry(Math.abs(pr.x1 - pr.x0), Math.abs(pr.z1 - pr.z0)), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9 }));
         lot.rotation.x = -Math.PI / 2;
-        lot.position.set((pr.x0 + pr.x1) / 2, 0.022, (pr.z0 + pr.z1) / 2);
+        lot.position.set((pr.x0 + pr.x1) / 2, pr.y ?? 0.022, (pr.z0 + pr.z1) / 2);
         lot.receiveShadow = true;
         scene.add(lot);
         continue;
@@ -918,6 +931,7 @@ export function driveScene(cfg) {
       for (const { o, l } of lights) o.set(at(l[phase] ?? l.intro), at(phase === 'answer' ? (l.arrowAnswer ?? false) : l.arrowIntro ?? false));
       for (const { o, l } of laneSignals) o.set(at(l[phase] ?? l.intro));
       for (const p of cfg.peds || []) {
+        if (p.hand) { const tt = phase === 'intro' ? t : T + t, arm = p.m.userData.arms.armR; arm.rotation.x = Math.PI * 0.82; arm.rotation.z = 0.15 + Math.sin(tt * 5 + p.x) * 0.25; }   // hailing a lift
         if (!p.walk) continue;
         const tt = phase === 'intro' ? t : T + t;
         p.m.position.set(p.x + p.walk[0] * tt, p.y ?? H, p.z + p.walk[1] * tt);

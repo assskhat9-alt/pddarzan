@@ -229,6 +229,7 @@ export function makePedestrian({ top = 0x2f5d9e, bottom = 0x2b2b30, skin = 0xd9b
   const armL = limb(0.05 * s, 0.5 * s, topM), armR = limb(0.05 * s, 0.5 * s, topM);
   armL.position.set(-0.23 * s, 1.42 * s, 0); armR.position.set(0.23 * s, 1.42 * s, 0);
   g.add(legL, legR, armL, armR);
+  g.userData.arms = { armL, armR };
   torso.castShadow = head.castShadow = true;
   g.userData.walk = (p) => {
     const a = Math.sin(p) * 0.45;
