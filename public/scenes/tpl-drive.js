@@ -196,7 +196,7 @@ function addRoundabout(scene, { Ri = 11, ringW = 8, armHalf = 7, laneW = 3.5, ex
  * Straight road along Z with arbitrary lanes from left (−X) to right (+X).
  * lanes: array of 'down' (we drive −Z) | 'up' (oncoming) | 'rev' (reversible). laneW per lane.
  */
-function addMultiLane(scene, { lanes = ['up', 'up', 'down', 'down'], laneW = 3.6, extent = 500, seed = 5, wet = false, center = 'double', yellow = null, city = false, medianGap = null }) {
+function addMultiLane(scene, { lanes = ['up', 'up', 'down', 'down'], laneW = 3.6, extent = 500, seed = 5, wet = false, center = 'double', yellow = null, city = false, medianGap = null, ramp = null }) {
   const n = lanes.length, W = n * laneW, x0 = -W / 2;
   const a = tex.asphalt(); a.repeat.set(W / 6, extent * 2 / 6);
   const road = new THREE.Mesh(new THREE.PlaneGeometry(W + 0.6, extent * 2),
@@ -251,8 +251,44 @@ function addMultiLane(scene, { lanes = ['up', 'up', 'down', 'down'], laneW = 3.6
     sh.rotation.x = -Math.PI / 2; sh.position.set(sx * (W / 2 + 1.3), 0.012, 0);
     scene.add(sh);
   }
-  addTrees(scene, { count: 600, seed, keepOut: (x) => Math.abs(x) < W / 2 + 6 });
+  if (ramp) addRamp(scene, W / 2, ramp, tex, white);
+  addTrees(scene, { count: 600, seed, keepOut: (x, z) => Math.abs(x) < W / 2 + 6 || (ramp && x > 0 && x < 70 && z > -260 && z < 330) });
   return { H: 0, laneX: (i) => x0 + laneW * (i + 0.5), W };
+}
+
+// Separate slip road joining the right side of a motorway: curves in from far right, runs parallel as an acceleration lane
+// (marked with a broken line next to the main carriageway), then tapers into the main road.
+// ramp: { pts: [[x,z,halfWidth],...] centre line, curved by Catmull-Rom }
+function addRamp(scene, edgeX, ramp, tex, whiteMat) {
+  const curve = new THREE.CatmullRomCurve3(ramp.pts.map(([x, z]) => new THREE.Vector3(x, 0, z)), false, 'centripetal');
+  const N = 260, hws = ramp.pts.map(p => p[2]);
+  const pos = [], uv = [], idx = [], L = [], R = [];
+  for (let i = 0; i <= N; i++) {
+    const t = i / N, c = curve.getPoint(t), tg = curve.getTangent(t);
+    const f = t * (ramp.pts.length - 1), k = Math.min(Math.floor(f), ramp.pts.length - 2), hw = hws[k] + (hws[k + 1] - hws[k]) * (f - k);
+    const nx = -tg.z, nz = tg.x;                                   // normal
+    const l = [c.x + nx * hw, c.z + nz * hw], r = [c.x - nx * hw, c.z - nz * hw];
+    L.push(l); R.push(r);
+    pos.push(l[0], 0.036, l[1], r[0], 0.036, r[1]); uv.push(0, i * 0.5, 1, i * 0.5);
+    if (i < N) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
+  const a = tex.asphalt(); a.repeat.set(1, 1);
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: a, roughness: 0.92, side: THREE.DoubleSide }));
+  m.receiveShadow = true; scene.add(m);
+  // solid white edge on the outer side, broken line on the motorway side
+  const strip = (pts, w, y, dash) => {
+    for (let i = 0; i < pts.length - 1; i++) {
+      if (dash && (Math.floor(i / 4) % 3 !== 0)) continue;
+      const [x1, z1] = pts[i], [x2, z2] = pts[i + 1], len = Math.hypot(x2 - x1, z2 - z1);
+      const q = new THREE.Mesh(new THREE.PlaneGeometry(w, len + 0.05), whiteMat);
+      q.rotation.set(-Math.PI / 2, Math.atan2(x2 - x1, z2 - z1), 0, 'YXZ');
+      q.position.set((x1 + x2) / 2, y, (z1 + z2) / 2); scene.add(q);
+    }
+  };
+  const edgeOuter = L, edgeInner = R;                           // path runs towards -Z, so L is the far (right-hand) edge
+  strip(edgeOuter, 0.14, 0.05, false); strip(edgeInner, 0.14, 0.05, true);
 }
 
 export function driveScene(cfg) {
