@@ -288,6 +288,15 @@ export function driveScene(cfg) {
       if (l.mirror) o.group.scale.x *= -1;          // arrow section on the left side
       o.group.rotation.y = l.rotY || 0;
       scene.add(o.group);
+      if (l.mount) {                                 // light hung on an arm from another pole: no own pole
+        const own = o.group.children.find(c => c.geometry && c.geometry.type === 'CylinderGeometry');
+        if (own) o.group.remove(own);
+        const ay = (l.y ?? H) + (l.poleH ?? 3.3) + 0.5, dx = l.mount[0] - l.x, dz = l.mount[1] - l.z, L = Math.hypot(dx, dz);
+        const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, L, 8), mat.std(0x3a3d41, 0.5, 0.5));
+        arm.rotation.z = Math.PI / 2; arm.rotation.y = -Math.atan2(dz, dx);
+        arm.position.set(l.x + dx / 2, ay, l.z + dz / 2 - 0.08);
+        scene.add(arm);
+      }
       return { o, l };
     });
     const laneSignals = (cfg.laneSignals || []).map(l => {
