@@ -447,6 +447,16 @@ export function driveScene(cfg) {
         for (const s of [-1, 1]) box(0.05, 0.5, 11, 0x3f8f3a, s * 9, 0.25, 0);
         continue;
       }
+      if (pr.type === 'dimension') {                 // yellow double-headed measuring arrow painted on the road { x0, x1, z, color }
+        const x0 = Math.min(pr.x0, pr.x1), x1 = Math.max(pr.x0, pr.x1), hl = 0.9, hw = 0.75, bw = 0.3;
+        const s = new THREE.Shape();
+        s.moveTo(x0, 0); s.lineTo(x0 + hl, hw); s.lineTo(x0 + hl, bw); s.lineTo(x1 - hl, bw); s.lineTo(x1 - hl, hw);
+        s.lineTo(x1, 0); s.lineTo(x1 - hl, -hw); s.lineTo(x1 - hl, -bw); s.lineTo(x0 + hl, -bw); s.lineTo(x0 + hl, -hw); s.closePath();
+        const m = new THREE.Mesh(new THREE.ShapeGeometry(s), new THREE.MeshBasicMaterial({ color: pr.color ?? 0xffe600 }));
+        m.rotation.x = -Math.PI / 2; m.position.set(0, 0.07, pr.z); m.renderOrder = 3;
+        scene.add(m);
+        continue;
+      }
       if (pr.type === 'house') {                     // private house / villa { x, z, rotY, w, d, floors, wall, roof }: walls, windows, gable roof
         const g = new THREE.Group();
         g.position.set(pr.x, 0, pr.z); g.rotation.y = pr.rotY || 0; scene.add(g);
