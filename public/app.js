@@ -1583,7 +1583,12 @@ const app = {
   sceneIds: null,
   sceneIdsPromise: null,
 
+  // 3D video-questions are switched off for now: every question shows its photo.
+  // Set to true to bring the scenes back (files in public/scenes are kept).
+  SCENES_ENABLED: false,
+
   initScenes() {
+    if (!this.SCENES_ENABLED) { this.sceneIds = new Set(); return; }
     this.sceneIdsPromise = fetch('/scenes/list.json?v=' + Date.now())
       .then(r => (r.ok ? r.json() : []))
       .catch(() => [])
