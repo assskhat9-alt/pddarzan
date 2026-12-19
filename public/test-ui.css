@@ -78,15 +78,30 @@
   text-align: center;
 }
 
-#testView .q-text {
+/* ---------------------------------------------------------------------
+   Shared by test, trainer, study list and result review:
+   question centred, picture left, answer cards right
+   --------------------------------------------------------------------- */
+#testView .q-text,
+#studyView .trainer-q-text,
+#studyView .study-card-q,
+#resultView .review-q-text {
   font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.35;
   color: #1b1736;
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 1.5rem;
 }
 
-/* Picture | answers */
-#testView .q-stage {
+#studyView .study-card-q,
+#resultView .review-q-text {
+  font-size: 1.3rem;
+  margin-bottom: 1.25rem;
+}
+
+.q-stage {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   gap: 1.75rem;
@@ -94,7 +109,7 @@
   margin-bottom: 1.5rem;
 }
 
-#testView .q-stage.no-media {
+.q-stage.no-media {
   grid-template-columns: minmax(0, 1fr);
   max-width: 760px;
   width: 100%;
@@ -102,12 +117,13 @@
   margin-right: auto;
 }
 
-#testView .q-stage.no-media .q-stage-media {
+.q-stage.no-media .q-stage-media {
   display: none;
 }
 
-#testView .q-image-box {
+.q-stage .q-image-box {
   margin: 0;
+  max-width: none;
   padding: 0;
   background: transparent;
   border: 0;
@@ -115,7 +131,7 @@
   overflow: hidden;
 }
 
-#testView .q-image-box img {
+.q-stage .q-image-box img {
   display: block;
   width: 100%;
   max-height: none;
@@ -123,77 +139,136 @@
   border-radius: 14px;
 }
 
-#testView .q-image-box:hover img {
+.q-stage .q-image-box:hover img {
   transform: none;
 }
 
-#testView .q-image-hint {
+.q-stage .q-image-hint {
   margin-top: 6px;
   text-align: center;
 }
 
-#testView .q-scene-box {
+.q-stage .q-scene-box {
   margin: 0;
 }
 
-/* Answer cards */
-#testView .q-options {
+/* Answer columns */
+.q-stage .q-options,
+.q-stage .trainer-options,
+.q-stage .study-options,
+.q-stage .review-options {
   display: flex;
   flex-direction: column;
   gap: 1rem;
   margin: 0;
 }
 
-#testView .option-item {
+/* Answer cards */
+.q-stage .option-item,
+.q-stage .trainer-opt,
+.q-stage .study-opt,
+.q-stage .review-opt {
   background: #fff;
   border: 2px solid transparent;
   border-radius: 16px;
   padding: 1.25rem 1.4rem;
   min-height: 0;
+  display: flex;
   align-items: center;
   gap: 0.9rem;
+  color: #1b1736;
+  font-size: 1rem;
+  font-weight: 400;
   box-shadow: 0 2px 14px rgba(27, 23, 54, 0.09);
 }
 
-#testView .option-item:hover {
+.q-stage .option-item:hover,
+.q-stage .trainer-opt:hover:not(.revealed) {
   border-color: rgba(108, 71, 255, 0.35);
   background: #fff;
 }
 
-#testView .option-item.selected {
+.q-stage .option-item.selected {
   border-color: var(--primary);
   background: #f4f1ff;
 }
 
-#testView .opt-index {
+.q-stage .opt-index {
   width: auto;
   height: auto;
   border: 0;
   border-radius: 0;
   background: transparent !important;
-  color: #1b1736;
+  color: inherit;
   font-size: 1rem;
   font-weight: 500;
+  flex-shrink: 0;
 }
 
-#testView .option-item.selected .opt-index {
+.q-stage .option-item.selected .opt-index {
   color: var(--primary);
   font-weight: 700;
 }
 
-#testView .opt-text {
+.q-stage .opt-text {
   font-size: 1rem;
   line-height: 1.45;
   padding-top: 0;
+  color: inherit;
+}
+
+/* Right answer: green card, wrong pick: red card (same as the test's instant mode) */
+.q-stage .trainer-opt.correct-choice,
+.q-stage .study-opt.is-correct,
+.q-stage .review-opt.opt-correct {
+  background: #22a06b;
+  border-color: #1f8f5f;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(34, 160, 107, 0.25);
+}
+
+.q-stage .trainer-opt.wrong-choice,
+.q-stage .review-opt.opt-user-wrong {
+  background: #cf462d;
+  border-color: #b83b24;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(207, 70, 45, 0.25);
+}
+
+.q-stage .study-correct-tag,
+.q-stage .review-opt.opt-correct .review-opt-tag,
+.q-stage .review-opt.opt-user-wrong .review-opt-tag {
+  background: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+
+/* Cards that hold a question */
+#resultView .review-item {
+  background: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius-lg);
+}
+
+#studyView .study-card {
+  padding: 1.5rem 2rem;
+}
+
+#studyView .trainer-body {
+  padding-top: 0.25rem;
 }
 
 /* Tablet & phone: picture above, answers below */
 @media (max-width: 900px) {
-  #testView .q-stage {
+  .q-stage {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
-  #testView .q-text {
+  #testView .q-text,
+  #studyView .trainer-q-text,
+  #studyView .study-card-q,
+  #resultView .review-q-text {
     font-size: 1.2rem;
   }
 }
@@ -205,9 +280,19 @@
   #testView .q-body {
     margin-bottom: 1rem;
   }
-  #testView .q-text {
+  #testView .q-text,
+  #studyView .trainer-q-text,
+  #studyView .study-card-q,
+  #resultView .review-q-text {
     font-size: 1.0625rem;
-    margin: 0;
+    margin-bottom: 1rem;
+  }
+  #resultView .review-item,
+  #studyView .study-card {
+    padding: 1rem;
+  }
+  #resultView .section-block {
+    padding: 0.75rem;
   }
   #testView .palette-grid {
     flex-wrap: nowrap;
@@ -224,16 +309,28 @@
     border-radius: 10px;
     font-size: 0.9375rem;
   }
-  #testView .q-image-box img {
+  .q-stage .q-image-box img {
     max-height: 240px;
     object-fit: contain;
     background: #f1eefb;
   }
-  #testView .q-options {
+  .q-stage .q-options,
+  .q-stage .trainer-options,
+  .q-stage .study-options,
+  .q-stage .review-options {
     gap: 0.625rem;
   }
-  #testView .option-item {
+  .q-stage .option-item,
+  .q-stage .trainer-opt,
+  .q-stage .study-opt,
+  .q-stage .review-opt {
     padding: 0.9rem 1rem;
     border-radius: 14px;
   }
+}
+
+/* Trainer "go to question" box: the number was white on a light field */
+#studyView .trainer-jump input {
+  color: #1b1736;
+  background: #fff;
 }

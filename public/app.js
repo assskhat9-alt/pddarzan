@@ -1995,6 +1995,14 @@ const app = {
     this.renderReviewList();
   },
 
+  // Question picture for list cards (study, review), same look as the test screen
+  stageImageHtml(url) {
+    return `<div class="q-image-box" onclick="app.openImageModal('${url}')">
+            <img src="${url}" alt="Жол ситуациясы" loading="lazy">
+            <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
+          </div>`;
+  },
+
   renderReviewList() {
     if (!this.lastResult || !this.lastResult.answers) return;
     const container = document.getElementById('reviewQuestionsList');
@@ -2025,7 +2033,7 @@ const app = {
       if (this.hasScene(sceneQ)) {
         imgHtml = this.sceneSlotHtml(sceneQ, true);
       } else if (item.hasImage && item.imageUrl) {
-        imgHtml = `<img src="${item.imageUrl}" class="review-img" onclick="app.openImageModal(this.src)" alt="Жол ситуациясы">`;
+        imgHtml = this.stageImageHtml(item.imageUrl);
       }
 
       const langData = item[this.questionLang] || item.kk || item.ru || item;
@@ -2074,10 +2082,12 @@ const app = {
             ${item.isCorrect ? 'ДҰРЫС ✓' : 'ҚАТЕ ✗'}
           </span>
         </div>
-        ${imgHtml}
         <div class="review-q-text">${questionText}</div>
-        <div class="review-options">
-          ${optionsHtml}
+        <div class="q-stage${imgHtml ? '' : ' no-media'}">
+          <div class="q-stage-media">${imgHtml}</div>
+          <div class="review-options">
+            ${optionsHtml}
+          </div>
         </div>
         ${explanationHtml}
       `;
@@ -2207,12 +2217,7 @@ const app = {
       if (this.hasScene(q.id)) {
         imgHtml = this.sceneSlotHtml(q.id, this.showCorrectAnswers);
       } else if (q.hasImage && q.imageUrl) {
-        imgHtml = `
-          <div class="q-image-box" style="margin-bottom: 1rem; max-width: 420px;" onclick="app.openImageModal('${q.imageUrl}')">
-            <img src="${q.imageUrl}" alt="Жол ситуациясы">
-            <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
-          </div>
-        `;
+        imgHtml = this.stageImageHtml(q.imageUrl);
       }
 
       const langData = q[this.questionLang] || q.kk || q.ru || q;
@@ -2250,10 +2255,12 @@ const app = {
             <span>Тренажерде ашу 🎯</span>
           </button>
         </div>
-        ${imgHtml}
         <div class="study-card-q">${questionText}</div>
-        <div class="study-options">
-          ${optionsHtml}
+        <div class="q-stage${imgHtml ? '' : ' no-media'}">
+          <div class="q-stage-media">${imgHtml}</div>
+          <div class="study-options">
+            ${optionsHtml}
+          </div>
         </div>
         ${explanationHtml}
       `;
@@ -2426,6 +2433,8 @@ const app = {
         imgBox.classList.add('hidden');
       }
       this.showScene('trainerSceneBox', 'trainerImgBox', qId, false);
+      const trainerStage = document.getElementById('trainerStage');
+      if (trainerStage) trainerStage.classList.toggle('no-media', imgBox.classList.contains('hidden'));
 
       const langData = q[this.questionLang] || q.kk || q.ru || q;
       document.getElementById('trainerQText').textContent = langData.question;
@@ -2441,7 +2450,7 @@ const app = {
         item.onclick = () => this.selectTrainerOption(optIdx);
 
         item.innerHTML = `
-          <div class="opt-index">${optIdx + 1}</div>
+          <div class="opt-index">${'ABCDEF'[optIdx] || optIdx + 1}.</div>
           <div class="opt-text">${optText}</div>
         `;
         list.appendChild(item);
@@ -2484,7 +2493,7 @@ const app = {
       feedbackBox.innerHTML = `<div>🎉 <strong>Дұрыс!</strong> Сіз сұрақтың дұрыс жауабын таптыңыз.</div>${expBlock}`;
     } else {
       feedbackBox.className = 'trainer-feedback wrong';
-      feedbackBox.innerHTML = `<div>❌ <strong>Қате!</strong> Дұрыс жауап: <strong>№ ${correctIndex + 1}</strong> (${currentOptions[correctIndex]}).</div>${expBlock}`;
+      feedbackBox.innerHTML = `<div>❌ <strong>Қате!</strong> Дұрыс жауап: <strong>${'ABCDEF'[correctIndex] || correctIndex + 1}</strong> (${currentOptions[correctIndex]}).</div>${expBlock}`;
     }
   },
 

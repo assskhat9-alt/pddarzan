@@ -148,7 +148,7 @@
   <link rel="stylesheet" href="style.css?v=20261219">
   <link rel="stylesheet" href="theme.css?v=20261111">
   <link rel="stylesheet" href="layout.css?v=20261111">
-  <link rel="stylesheet" href="test-ui.css?v=20261219">
+  <link rel="stylesheet" href="test-ui.css?v=20261219d">
 </head>
 <body>
 
@@ -1131,19 +1131,23 @@
             </div>
 
             <div class="trainer-body">
-              <!-- Trainer Image -->
-              <div id="trainerImgBox" class="q-image-box hidden" onclick="app.openImageModal(document.getElementById('trainerImg').src)">
-                <img id="trainerImg" src="" alt="Жол ситуациясы">
-                <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
-              </div>
-              <div id="trainerSceneBox" class="q-scene-box hidden"></div>
-
-              <!-- Question Text -->
+              <!-- Question Text (above the picture and the answers) -->
               <h2 class="trainer-q-text" id="trainerQText">Сұрақ жүктелуде...</h2>
 
-              <!-- Options -->
-              <div class="trainer-options" id="trainerOptionsList">
-                <!-- Populated via JS -->
+              <!-- Picture on the left, answer cards on the right -->
+              <div class="q-stage" id="trainerStage">
+                <div class="q-stage-media">
+                  <div id="trainerImgBox" class="q-image-box hidden" onclick="app.openImageModal(document.getElementById('trainerImg').src)">
+                    <img id="trainerImg" src="" alt="Жол ситуациясы">
+                    <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
+                  </div>
+                  <div id="trainerSceneBox" class="q-scene-box hidden"></div>
+                </div>
+
+                <!-- Options -->
+                <div class="trainer-options" id="trainerOptionsList">
+                  <!-- Populated via JS -->
+                </div>
               </div>
 
               <!-- Feedback Box -->
@@ -1744,6 +1748,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261219b"></script>
+  <script src="app.js?v=20261219c"></script>
 </body>
 </html>
