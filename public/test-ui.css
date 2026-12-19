@@ -1,0 +1,239 @@
+/* =====================================================================
+   TEST SCREEN — exam-style layout
+   numbers on top, question centred, picture left, answer cards right
+   ===================================================================== */
+
+/* Question numbers become a centred row of tiles above the card */
+#testView .test-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#testView .test-sidebar {
+  order: -1;
+  width: 100%;
+}
+
+#testView .palette-card {
+  position: static;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0.25rem 0;
+}
+
+#testView .palette-title,
+#testView .palette-legend,
+#testView .palette-finish {
+  display: none;
+}
+
+#testView .palette-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+}
+
+#testView .pal-btn {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  aspect-ratio: auto;
+  border-radius: 12px;
+  border: 0;
+  background: #e3e9f5;
+  color: #1b1736;
+  font-size: 1.05rem;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+#testView .pal-btn:hover {
+  background: #d3dcef;
+  color: #1b1736;
+}
+
+#testView .pal-btn.answered {
+  background: #cdeedd;
+  color: #12734a;
+}
+
+#testView .pal-btn.active {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(108, 71, 255, 0.35);
+}
+
+/* Card */
+#testView .test-main-card {
+  padding: 1.5rem 2rem 2rem;
+}
+
+#testView .q-body {
+  margin: 0 auto 1.5rem;
+  max-width: 820px;
+  text-align: center;
+}
+
+#testView .q-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1b1736;
+}
+
+/* Picture | answers */
+#testView .q-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: start;
+  margin-bottom: 1.5rem;
+}
+
+#testView .q-stage.no-media {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 760px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#testView .q-stage.no-media .q-stage-media {
+  display: none;
+}
+
+#testView .q-image-box {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+#testView .q-image-box img {
+  display: block;
+  width: 100%;
+  max-height: none;
+  height: auto;
+  border-radius: 14px;
+}
+
+#testView .q-image-box:hover img {
+  transform: none;
+}
+
+#testView .q-image-hint {
+  margin-top: 6px;
+  text-align: center;
+}
+
+#testView .q-scene-box {
+  margin: 0;
+}
+
+/* Answer cards */
+#testView .q-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+}
+
+#testView .option-item {
+  background: #fff;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  padding: 1.25rem 1.4rem;
+  min-height: 0;
+  align-items: center;
+  gap: 0.9rem;
+  box-shadow: 0 2px 14px rgba(27, 23, 54, 0.09);
+}
+
+#testView .option-item:hover {
+  border-color: rgba(108, 71, 255, 0.35);
+  background: #fff;
+}
+
+#testView .option-item.selected {
+  border-color: var(--primary);
+  background: #f4f1ff;
+}
+
+#testView .opt-index {
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  color: #1b1736;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+#testView .option-item.selected .opt-index {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+#testView .opt-text {
+  font-size: 1rem;
+  line-height: 1.45;
+  padding-top: 0;
+}
+
+/* Tablet & phone: picture above, answers below */
+@media (max-width: 900px) {
+  #testView .q-stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  #testView .q-text {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px), (pointer: coarse) and (max-height: 500px) {
+  #testView .test-main-card {
+    padding: 1rem;
+  }
+  #testView .q-body {
+    margin-bottom: 1rem;
+  }
+  #testView .q-text {
+    font-size: 1.0625rem;
+    margin: 0;
+  }
+  #testView .palette-grid {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 6px;
+    padding: 2px 2px 6px;
+    scrollbar-width: none;
+  }
+  #testView .pal-btn {
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 0.9375rem;
+  }
+  #testView .q-image-box img {
+    max-height: 240px;
+    object-fit: contain;
+    background: #f1eefb;
+  }
+  #testView .q-options {
+    gap: 0.625rem;
+  }
+  #testView .option-item {
+    padding: 0.9rem 1rem;
+    border-radius: 14px;
+  }
+}

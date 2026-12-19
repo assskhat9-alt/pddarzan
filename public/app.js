@@ -1699,6 +1699,8 @@ const app = {
       showInstant && this.currentTest.userAnswers[index] !== undefined);
 
     document.getElementById('qText').textContent = langData.question;
+    const stage = document.getElementById('qStage');
+    if (stage) stage.classList.toggle('no-media', imgContainer.classList.contains('hidden'));
 
     const optionsList = document.getElementById('qOptionsList');
     optionsList.innerHTML = '';

@@ -148,6 +148,7 @@
   <link rel="stylesheet" href="style.css?v=20261219">
   <link rel="stylesheet" href="theme.css?v=20261111">
   <link rel="stylesheet" href="layout.css?v=20261111">
+  <link rel="stylesheet" href="test-ui.css?v=20261219">
 </head>
 <body>
 
@@ -855,21 +856,25 @@
               </button>
             </div>
 
-            <!-- Question Image (if any) -->
-            <div id="qImageContainer" class="q-image-box hidden" onclick="app.openImageModal(document.getElementById('qImage').src)">
-              <img id="qImage" src="" alt="Жол ситуациясы">
-              <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
-            </div>
-            <div id="qSceneBox" class="q-scene-box hidden"></div>
-
-            <!-- Question Text -->
+            <!-- Question Text (above the picture and the answers) -->
             <div class="q-body">
               <h2 class="q-text" id="qText">Сұрақ жүктелуде...</h2>
             </div>
 
-            <!-- Options List -->
-            <div class="q-options" id="qOptionsList">
-              <!-- Dynamically populated options -->
+            <!-- Picture on the left, answer cards on the right -->
+            <div class="q-stage" id="qStage">
+              <div class="q-stage-media">
+                <div id="qImageContainer" class="q-image-box hidden" onclick="app.openImageModal(document.getElementById('qImage').src)">
+                  <img id="qImage" src="" alt="Жол ситуациясы">
+                  <div class="q-image-hint">🔍 Үлкейтіп көру үшін суретті басыңыз</div>
+                </div>
+                <div id="qSceneBox" class="q-scene-box hidden"></div>
+              </div>
+
+              <!-- Options List -->
+              <div class="q-options" id="qOptionsList">
+                <!-- Dynamically populated options -->
+              </div>
             </div>
 
             <!-- Instant Explanation Block (shown immediately after selecting an answer when Instant Check mode is active) -->
@@ -1739,6 +1744,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261219"></script>
+  <script src="app.js?v=20261219b"></script>
 </body>
 </html>
